@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T13:08:21.497Z",
+  "generatedAt": "2026-12-01T16:11:57.273Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 11
+      "itemCount": 10
     },
     {
       "sourceName": "Lobsters",
@@ -26,9 +26,151 @@
       "sourceName": "arXiv",
       "succeeded": true,
       "itemCount": 10
+    },
+    {
+      "sourceName": "React Blog",
+      "succeeded": true,
+      "itemCount": 0
+    },
+    {
+      "sourceName": "Smashing Magazine",
+      "succeeded": true,
+      "itemCount": 2
+    },
+    {
+      "sourceName": "Frontend Focus",
+      "succeeded": true,
+      "itemCount": 1
+    },
+    {
+      "sourceName": "DEV Community",
+      "succeeded": true,
+      "itemCount": 5
     }
   ],
   "items": [
+    {
+      "title": "Writing a primitive Forth in JavaScript (2024)",
+      "url": "https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-01T00:45:25.392-06:00",
+      "score": 2,
+      "discussionUrl": "https://lobste.rs/s/sc4p3j/writing_primitive_forth_javascript_2024",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-01T15:56:55.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-01T15:50:26.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "The things you can now do directly in the browser",
+      "url": "https://frontendfoc.us/issues/768",
+      "sourceName": "Frontend Focus",
+      "publishedAt": "2026-11-25T00:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥",
+      "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-11-25T17:15:25Z",
+      "score": 102,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "Cute Animals Made with Pure CSS 🐾",
+      "url": "https://dev.to/startupcafe/cute-animals-made-with-pure-css-5fdh",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-11-25T07:00:37Z",
+      "score": 79,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "My second project",
+      "url": "https://dev.to/necoz/my-second-project-1fed",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-11-30T18:32:23Z",
+      "score": 59,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "Do You Remember Our Past Projects?",
+      "url": "https://dev.to/necoz/do-you-remember-our-past-projects-gf1",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-11-29T19:13:43Z",
+      "score": 39,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
+    {
+      "title": "BeeLadybug: born from a daydream",
+      "url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-11-29T16:33:02Z",
+      "score": 33,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-01T16:11:57.273Z"
+    },
     {
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "url": "https://cirg.org/statements/1/",

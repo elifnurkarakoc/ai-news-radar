@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T13:08:21.497Z",
+  "generatedAt": "2026-12-01T16:11:57.273Z",
   "topics": [
     {
       "id": "ai",
@@ -30,12 +30,28 @@
     {
       "sourceName": "arXiv",
       "online": true
+    },
+    {
+      "sourceName": "React Blog",
+      "online": true
+    },
+    {
+      "sourceName": "Smashing Magazine",
+      "online": true
+    },
+    {
+      "sourceName": "Frontend Focus",
+      "online": true
+    },
+    {
+      "sourceName": "DEV Community",
+      "online": true
     }
   ],
   "days": [
     {
       "date": "2026-12-01",
-      "itemCount": 47
+      "itemCount": 58
     }
   ]
 }

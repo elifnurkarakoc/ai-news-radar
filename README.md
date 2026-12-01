@@ -4,9 +4,9 @@
 
 An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, the Hugging Face blog, Simon Willison's Weblog, the React blog, Smashing Magazine, Frontend Focus and DEV Community, updated every 6 hours by GitHub Actions.
 
-**Last updated:** Dec 1, 2026, 1:08 PM UTC · **Last 24 hours:** 47 items
+**Last updated:** Dec 1, 2026, 4:11 PM UTC · **Last 24 hours:** 58 items
 
-## AI (47)
+## AI (49)
 
 ### Hacker News (11)
 
@@ -44,8 +44,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)
 - [GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/)
 
-### Hugging Face Blog (10)
+### Hugging Face Blog (12)
 
+- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2)
+- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra)
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
 - [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
@@ -70,15 +72,42 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108)
 - [Towards Test-Time Adaptation for Emergent Language under Complexity Shifts](https://arxiv.org/abs/2611.37985)
 
+## Frontend (9)
+
+### Lobsters (1)
+
+- [Writing a primitive Forth in JavaScript (2024)](https://www.onirom.fr/wiki/blog/16-11-2024_writing_a_primitive_forth_in_javascript/) · 2 points · [discussion](https://lobste.rs/s/sc4p3j/writing_primitive_forth_javascript_2024)
+
+### Smashing Magazine (2)
+
+- [Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/)
+- [A Little Magic In December’s Hustle (2026 Wallpapers Edition)](https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/)
+
+### Frontend Focus (1)
+
+- [The things you can now do directly in the browser](https://frontendfoc.us/issues/768)
+
+### DEV Community (5)
+
+- [Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥](https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c) · 102 reactions
+- [Cute Animals Made with Pure CSS 🐾](https://dev.to/startupcafe/cute-animals-made-with-pure-css-5fdh) · 79 reactions
+- [My second project](https://dev.to/necoz/my-second-project-1fed) · 59 reactions
+- [Do You Remember Our Past Projects?](https://dev.to/necoz/do-you-remember-our-past-projects-gf1) · 39 reactions
+- [BeeLadybug: born from a daydream](https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7) · 33 reactions
+
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 11 items |
+| Hacker News | ✅ 10 items |
 | Lobsters | ✅ 1 item |
 | Simon Willison's Weblog | ✅ 15 items |
 | Hugging Face Blog | ✅ 10 items |
 | arXiv | ✅ 10 items |
+| React Blog | ✅ 0 items |
+| Smashing Magazine | ✅ 2 items |
+| Frontend Focus | ✅ 1 item |
+| DEV Community | ✅ 5 items |
 
 ---
 
