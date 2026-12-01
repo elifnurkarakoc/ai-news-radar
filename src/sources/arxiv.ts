@@ -1,7 +1,7 @@
 import { arxivCategories, arxivMaximumItems } from "../config";
 import { convertFeedEntriesToNewsItems, fetchFeedEntries } from "../feed";
 import { normalizeUrl } from "../pipeline/normalizeUrl";
-import type { NewsItem, NewsSource } from "../types";
+import type { NewsSource, SourceNewsItem } from "../types";
 
 const sourceName = "arXiv";
 
@@ -18,9 +18,9 @@ export function interleaveLists<Element>(lists: Element[][]): Element[] {
   return interleaved;
 }
 
-export function selectArxivItems(itemsPerCategory: NewsItem[][], maximumItems: number): NewsItem[] {
+export function selectArxivItems(itemsPerCategory: SourceNewsItem[][], maximumItems: number): SourceNewsItem[] {
   const includedUrls = new Set<string>();
-  const selectedItems: NewsItem[] = [];
+  const selectedItems: SourceNewsItem[] = [];
   for (const item of interleaveLists(itemsPerCategory)) {
     const normalizedUrl = normalizeUrl(item.url);
     if (includedUrls.has(normalizedUrl)) {

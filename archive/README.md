@@ -1,7 +1,7 @@
-# Arşiv
+# Archive
 
-[← Ana sayfa](../README.md)
+[← Home](../README.md)
 
-## Aralık 2026
+## December 2026
 
-- [2026-12-01](2026-12-01.md) · 47 haber
+- [December 1, 2026](2026-12-01.md) · 47 items

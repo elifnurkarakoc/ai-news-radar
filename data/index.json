@@ -1,5 +1,15 @@
 {
   "generatedAt": "2026-12-01T13:08:21.497Z",
+  "topics": [
+    {
+      "id": "ai",
+      "label": "AI"
+    },
+    {
+      "id": "frontend",
+      "label": "Frontend"
+    }
+  ],
   "sourceStatuses": [
     {
       "sourceName": "Hacker News",

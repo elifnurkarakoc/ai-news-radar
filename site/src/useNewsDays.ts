@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { fetchDailyNews, fetchDaysIndex } from "./newsData";
 import { selectDatesWithinDays, selectNextOlderDates } from "./newsFilters";
-import type { DailyNews, DaySummary, NewsItem, SourceStatus } from "./types";
+import type { DailyNews, DaySummary, NewsItem, SourceStatus, TopicOption } from "./types";
 
 const initialDayCount = 7;
 const olderDaysBatchSize = 7;
@@ -22,6 +22,7 @@ function addDailyNews(
 export function useNewsDays() {
   const [availableDays, setAvailableDays] = useState<DaySummary[]>([]);
   const [lastUpdatedAt, setLastUpdatedAt] = useState("");
+  const [topics, setTopics] = useState<TopicOption[]>([]);
   const [sourceStatuses, setSourceStatuses] = useState<SourceStatus[]>([]);
   const [itemsByLoadedDate, setItemsByLoadedDate] = useState<ReadonlyMap<string, NewsItem[]>>(new Map());
   const [initialLoadState, setInitialLoadState] = useState<InitialLoadState>("loading");
@@ -40,6 +41,7 @@ export function useNewsDays() {
         }
         setAvailableDays(daysIndex.days);
         setLastUpdatedAt(daysIndex.generatedAt);
+        setTopics(daysIndex.topics);
         setSourceStatuses(daysIndex.sourceStatuses);
         setItemsByLoadedDate(addDailyNews(new Map(), recentDailyNews));
         setInitialLoadState("ready");
@@ -82,6 +84,7 @@ export function useNewsDays() {
   return {
     initialLoadState,
     lastUpdatedAt,
+    topics,
     sourceStatuses,
     loadedItems,
     loadedDayCount: loadedDates.size,

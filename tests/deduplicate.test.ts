@@ -7,7 +7,7 @@ import type { DiscoveredNewsItem, NewsItem } from "../src/types";
 const now = new Date("2026-12-01T12:00:00Z");
 
 function buildItem(url: string, sourceName = "Test"): NewsItem {
-  return { title: `Story at ${url}`, url, sourceName, publishedAt: now.toISOString() };
+  return { title: `Story at ${url}`, url, sourceName, publishedAt: now.toISOString(), topics: ["ai"] };
 }
 
 describe("selectUnseenItems", () => {

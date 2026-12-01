@@ -1,6 +1,6 @@
 import Parser from "rss-parser";
 import { fetchText } from "./http";
-import type { NewsItem } from "./types";
+import type { SourceNewsItem } from "./types";
 
 const feedParser = new Parser();
 
@@ -12,7 +12,7 @@ export async function fetchFeedEntries(feedUrl: string): Promise<FeedEntry[]> {
   return parsedFeed.items;
 }
 
-export function convertFeedEntryToNewsItem(feedEntry: FeedEntry, sourceName: string): NewsItem | undefined {
+export function convertFeedEntryToNewsItem(feedEntry: FeedEntry, sourceName: string): SourceNewsItem | undefined {
   const title = feedEntry.title?.replace(/\s+/g, " ").trim();
   const url = feedEntry.link?.trim();
   if (!title || !url) {
@@ -26,6 +26,6 @@ export function convertFeedEntryToNewsItem(feedEntry: FeedEntry, sourceName: str
   };
 }
 
-export function convertFeedEntriesToNewsItems(feedEntries: FeedEntry[], sourceName: string): NewsItem[] {
+export function convertFeedEntriesToNewsItems(feedEntries: FeedEntry[], sourceName: string): SourceNewsItem[] {
   return feedEntries.flatMap((feedEntry) => convertFeedEntryToNewsItem(feedEntry, sourceName) ?? []);
 }

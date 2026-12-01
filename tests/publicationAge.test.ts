@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { keepItemsPublishedWithinDays } from "../src/pipeline/publicationAge";
-import type { NewsItem } from "../src/types";
+import type { SourceNewsItem } from "../src/types";
 
 const now = new Date("2026-12-01T12:00:00Z");
 
-function buildItemPublishedAt(publishedAt: string): NewsItem {
+function buildItemPublishedAt(publishedAt: string): SourceNewsItem {
   return { title: `Post from ${publishedAt}`, url: `https://example.com/${publishedAt}`, sourceName: "Test", publishedAt };
 }
 

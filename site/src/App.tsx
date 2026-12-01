@@ -6,11 +6,14 @@ import { SiteHeader } from "./components/SiteHeader";
 import { describeShortcutTarget, isSearchFocusShortcut } from "./keyboardShortcuts";
 import {
   countItemsBySource,
+  filterItemsByTopic,
   filterItemsByView,
   filterNewsItems,
   groupItemsByDiscoveryDate,
+  keepAvailableSources,
   listSourceNames,
 } from "./newsFilters";
+import { buildSearchWithTopic, readRequestedTopic, resolveSelectedTopic } from "./topicQuery";
 import type { NewsView } from "./types";
 import { useColorTheme } from "./useColorTheme";
 import { useNewsDays } from "./useNewsDays";
@@ -31,6 +34,7 @@ export function App() {
   const { activeTheme, toggleColorTheme } = useColorTheme();
   const newsDays = useNewsDays();
   const searchInputRef = useRef<HTMLInputElement>(null);
+  const [requestedTopic, setRequestedTopic] = useState(() => readRequestedTopic(window.location.search));
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedSourceNames, setSelectedSourceNames] = useState<ReadonlySet<string>>(new Set());
   const [activeView, setActiveView] = useState<NewsView>("last24Hours");
@@ -52,22 +56,41 @@ export function App() {
     return () => document.removeEventListener("keydown", focusSearchOnShortcut);
   }, []);
 
-  const itemsInActiveView = useMemo(
-    () => filterItemsByView(newsDays.loadedItems, activeView, referenceTime),
-    [newsDays.loadedItems, activeView, referenceTime],
+  const selectedTopic = resolveSelectedTopic(requestedTopic, newsDays.topics);
+  const itemsInSelectedTopic = useMemo(
+    () => filterItemsByTopic(newsDays.loadedItems, selectedTopic),
+    [newsDays.loadedItems, selectedTopic],
   );
-  const availableSourceNames = useMemo(() => listSourceNames(newsDays.loadedItems), [newsDays.loadedItems]);
+  const itemsInActiveView = useMemo(
+    () => filterItemsByView(itemsInSelectedTopic, activeView, referenceTime),
+    [itemsInSelectedTopic, activeView, referenceTime],
+  );
+  const availableSourceNames = useMemo(() => listSourceNames(itemsInSelectedTopic), [itemsInSelectedTopic]);
   const itemCountsBySource = useMemo(() => countItemsBySource(itemsInActiveView), [itemsInActiveView]);
   const visibleDayGroups = useMemo(
     () =>
       groupItemsByDiscoveryDate(
-        filterNewsItems(newsDays.loadedItems, { searchQuery, selectedSourceNames, view: activeView, referenceTime }),
+        filterNewsItems(newsDays.loadedItems, {
+          selectedTopic,
+          searchQuery,
+          selectedSourceNames,
+          view: activeView,
+          referenceTime,
+        }),
       ),
-    [newsDays.loadedItems, searchQuery, selectedSourceNames, activeView, referenceTime],
+    [newsDays.loadedItems, selectedTopic, searchQuery, selectedSourceNames, activeView, referenceTime],
   );
   const visibleItemCount = visibleDayGroups.reduce((total, dayGroup) => total + dayGroup.items.length, 0);
   const isFilteringLoadedDaysOnly =
     activeView === "all" && newsDays.hasOlderDays && (searchQuery.trim() !== "" || selectedSourceNames.size > 0);
+
+  function changeSelectedTopic(topic: string) {
+    setRequestedTopic(topic);
+    setSelectedSourceNames((currentSelection) =>
+      keepAvailableSources(currentSelection, listSourceNames(filterItemsByTopic(newsDays.loadedItems, topic))),
+    );
+    window.history.replaceState(window.history.state, "", buildSearchWithTopic(window.location.search, topic));
+  }
 
   function toggleSourceSelection(sourceName: string) {
     setSelectedSourceNames((currentSelection) => {
@@ -97,6 +120,9 @@ export function App() {
         onSearchQueryChange={setSearchQuery}
         activeView={activeView}
         onViewChange={setActiveView}
+        topics={newsDays.topics}
+        selectedTopic={selectedTopic}
+        onTopicChange={changeSelectedTopic}
         availableSourceNames={availableSourceNames}
         itemCountsBySource={itemCountsBySource}
         selectedSourceNames={selectedSourceNames}

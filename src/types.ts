@@ -1,4 +1,20 @@
-export interface NewsItem {
+import type { topicDefinitions } from "./config";
+
+export type Topic = keyof typeof topicDefinitions;
+
+export interface KeywordRule {
+  terms: readonly string[];
+  caseSensitive: boolean;
+  allowPlural: boolean;
+}
+
+export interface TopicDefinition {
+  label: string;
+  keywordRules: readonly KeywordRule[];
+  dedicatedSourceNames: readonly string[];
+}
+
+export interface SourceNewsItem {
   title: string;
   url: string;
   sourceName: string;
@@ -7,13 +23,17 @@ export interface NewsItem {
   discussionUrl?: string;
 }
 
+export interface NewsItem extends SourceNewsItem {
+  topics: Topic[];
+}
+
 export interface DiscoveredNewsItem extends NewsItem {
   discoveredAt: string;
 }
 
 export interface NewsSource {
   name: string;
-  fetchItems: () => Promise<NewsItem[]>;
+  fetchItems: () => Promise<SourceNewsItem[]>;
 }
 
 export type SourceOutcome =
@@ -44,8 +64,14 @@ export interface SourceStatus {
   online: boolean;
 }
 
+export interface TopicSummary {
+  id: Topic;
+  label: string;
+}
+
 export interface DaysIndexFile {
   generatedAt: string;
+  topics: TopicSummary[];
   sourceStatuses: SourceStatus[];
   days: ArchiveDaySummary[];
 }

@@ -36,7 +36,10 @@
       "publishedAt": "2026-11-30T22:55:32Z",
       "score": 716,
       "discussionUrl": "https://news.ycombinator.com/item?id=50707834",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
@@ -45,7 +48,10 @@
       "publishedAt": "2026-11-30T15:41:36Z",
       "score": 552,
       "discussionUrl": "https://news.ycombinator.com/item?id=50701252",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "CrowdGPT – A Collaboratively Trained AI",
@@ -54,7 +60,10 @@
       "publishedAt": "2026-11-30T19:48:01Z",
       "score": 511,
       "discussionUrl": "https://news.ycombinator.com/item?id=50705136",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
@@ -63,7 +72,10 @@
       "publishedAt": "2026-11-30T18:11:45Z",
       "score": 235,
       "discussionUrl": "https://news.ycombinator.com/item?id=50703563",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
@@ -72,7 +84,10 @@
       "publishedAt": "2026-11-30T22:27:19Z",
       "score": 210,
       "discussionUrl": "https://news.ycombinator.com/item?id=50707490",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "GPT-6 Astra sabotages AI safety efforts",
@@ -81,7 +96,10 @@
       "publishedAt": "2026-12-01T00:22:15Z",
       "score": 88,
       "discussionUrl": "https://news.ycombinator.com/item?id=50708911",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Squashfs: Fix a lot of AI issues and AI style issues",
@@ -90,7 +108,10 @@
       "publishedAt": "2026-12-01T12:13:00Z",
       "score": 55,
       "discussionUrl": "https://news.ycombinator.com/item?id=50713966",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Anthropic to announce it cracked quantum-resistant ML-KEM encryption",
@@ -99,7 +120,10 @@
       "publishedAt": "2026-11-30T18:46:45Z",
       "score": 55,
       "discussionUrl": "https://news.ycombinator.com/item?id=50704044",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "From one Claude Code session to a team of agents",
@@ -108,7 +132,10 @@
       "publishedAt": "2026-12-01T02:30:07Z",
       "score": 52,
       "discussionUrl": "https://news.ycombinator.com/item?id=50710011",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Compare AI models side by side in a spreadsheet format",
@@ -117,7 +144,10 @@
       "publishedAt": "2026-11-30T17:47:14Z",
       "score": 50,
       "discussionUrl": "https://news.ycombinator.com/item?id=50703208",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Anthropic is pausing the release of advanced AI models to improve safety",
@@ -126,7 +156,10 @@
       "publishedAt": "2026-11-30T17:23:22Z",
       "score": 50,
       "discussionUrl": "https://news.ycombinator.com/item?id=50702803",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "AI is Now Smarter than Me",
@@ -135,252 +168,360 @@
       "publishedAt": "2026-12-01T04:39:13.435-06:00",
       "score": 0,
       "discussionUrl": "https://lobste.rs/s/toizt7/ai_is_now_smarter_than_me",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Week Progress",
       "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-30T19:57:27.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
       "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-29T23:58:09.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "sqlite-utils 4.2.2",
       "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-29T22:28:22.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-28T17:45:40.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "datasette-charts-pie 0.1a0",
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-28T06:28:23.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "datasette-charts 0.5a0",
       "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-28T02:50:55.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-27T23:57:17.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "datasette-mcp 0.4",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-27T00:26:17.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Quoting Jack Despain Zhou",
       "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-26T15:09:31.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
       "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-26T06:08:25.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "The New York Times warns photographers not to update Photoshop over AI features",
       "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-26T05:08:46.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Quoting Scott Aaronson",
       "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-25T23:26:32.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "datasette-charts 0.3a0",
       "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-25T18:16:50.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Three LLM inflection points in twelve months",
       "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-24T23:02:07.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "GPT 6.2 Astra Solves a Historical Mystery",
       "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
       "sourceName": "Simon Willison's Weblog",
       "publishedAt": "2026-11-24T16:53:59.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "State of Open Source on Hugging Face: Fall 2026",
       "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-30T22:15:02.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
       "url": "https://huggingface.co/blog/allenai/olmicro",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-30T16:17:39.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
       "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-30T15:10:01.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "AutoFA: Towards Targeted AI Improvement",
       "url": "https://huggingface.co/blog/nvidia/autofa",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-30T13:56:10.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Edge AI in wonderland",
       "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-30T11:16:32.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "url": "https://huggingface.co/blog/video-trainium3",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-27T00:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-26T11:37:17.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "url": "https://huggingface.co/blog/training-swarms",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-26T00:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "An Indic Voice Agent with CUGA",
       "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-25T10:22:09.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
       "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
       "sourceName": "Hugging Face Blog",
       "publishedAt": "2026-11-25T00:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
       "url": "https://arxiv.org/abs/2611.38066",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Time in the Residual Stream: How Language Models Encode Temporal Horizon",
       "url": "https://arxiv.org/abs/2611.37970",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
       "url": "https://arxiv.org/abs/2611.38092",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal",
       "url": "https://arxiv.org/abs/2611.37980",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
       "url": "https://arxiv.org/abs/2611.38105",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Undercurrent: Production-Grade Activation Probing for Live LLM Inference",
       "url": "https://arxiv.org/abs/2611.37983",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
       "url": "https://arxiv.org/abs/2611.38107",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Interactions with large language models increase support for refugees",
       "url": "https://arxiv.org/abs/2611.37984",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
       "url": "https://arxiv.org/abs/2611.38108",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     },
     {
       "title": "Towards Test-Time Adaptation for Emergent Language under Complexity Shifts",
       "url": "https://arxiv.org/abs/2611.37985",
       "sourceName": "arXiv",
       "publishedAt": "2026-12-01T05:00:00.000Z",
-      "discoveredAt": "2026-12-01T13:08:21.497Z"
+      "discoveredAt": "2026-12-01T13:08:21.497Z",
+      "topics": [
+        "ai"
+      ]
     }
   ]
 }

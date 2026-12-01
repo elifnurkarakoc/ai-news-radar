@@ -69,4 +69,23 @@ describe("news data parsing", () => {
     expect(dailyNews.items[0]!.title).toBe("<img src=x onerror=alert(1)>");
     expect(dailyNews.items[0]!.publishedAt).toBe("2026-12-01T10:00:00.000Z");
   });
+
+  it("reads item topics, keeping only non-empty strings and defaulting to none", () => {
+    const dailyNews = parseDailyNews(
+      {
+        items: [
+          { title: "Tagged", url: "https://example.com/a", sourceName: "Hacker News", discoveredAt: "2026-12-01T10:00:00.000Z", topics: ["ai", "", 3, "frontend"] },
+          { title: "Untagged", url: "https://example.com/b", sourceName: "Hacker News", discoveredAt: "2026-12-01T10:00:00.000Z" },
+        ],
+      },
+      "2026-12-01",
+    );
+    expect(dailyNews.items.map((item) => item.topics)).toEqual([["ai", "frontend"], []]);
+  });
+
+  it("reads the topic list from the index and drops malformed entries", () => {
+    const daysIndex = parseDaysIndex({ generatedAt: "", days: [], topics: [{ id: "ai", label: "AI" }, { id: "frontend" }] });
+    expect(daysIndex.topics).toEqual([{ id: "ai", label: "AI" }]);
+    expect(parseDaysIndex({ generatedAt: "", days: [] }).topics).toEqual([]);
+  });
 });

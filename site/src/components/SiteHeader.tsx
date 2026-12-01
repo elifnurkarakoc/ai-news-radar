@@ -1,13 +1,20 @@
 import type { ReactNode, RefObject } from "react";
 import { formatFullTimestamp, formatUtcClockTime } from "../dateFormatting";
-import type { NewsView, SourceStatus } from "../types";
+import { allTopicsSelection } from "../newsFilters";
+import type { NewsView, SourceStatus, TopicOption } from "../types";
 import type { ColorTheme } from "../useColorTheme";
 import { RadarLogo } from "./RadarLogo";
 import { SearchField } from "./SearchField";
+import { type SegmentOption, SegmentedControl } from "./SegmentedControl";
 import styles from "./SiteHeader.module.css";
 import { SourceFilterChips } from "./SourceFilterChips";
 import { ThemeToggle } from "./ThemeToggle";
-import { ViewSwitcher } from "./ViewSwitcher";
+
+const viewOptions: ReadonlyArray<SegmentOption<NewsView>> = [
+  { value: "last24Hours", label: "24h" },
+  { value: "lastWeek", label: "7d" },
+  { value: "all", label: "all" },
+];
 
 interface SiteHeaderProps {
   lastUpdatedAt: string;
@@ -20,6 +27,9 @@ interface SiteHeaderProps {
   onSearchQueryChange: (searchQuery: string) => void;
   activeView: NewsView;
   onViewChange: (view: NewsView) => void;
+  topics: TopicOption[];
+  selectedTopic: string;
+  onTopicChange: (topic: string) => void;
   availableSourceNames: string[];
   itemCountsBySource: ReadonlyMap<string, number>;
   selectedSourceNames: ReadonlySet<string>;
@@ -72,7 +82,7 @@ export function SiteHeader(props: SiteHeaderProps) {
           <div className={styles.brand}>
             <RadarLogo />
             <div className={styles.brandText}>
-              <h1 className={styles.title}>AI News Radar</h1>
+              <h1 className={styles.title}>Dev Radar</h1>
               <ScanStatusLine
                 lastUpdatedAt={props.lastUpdatedAt}
                 signalCountLabel={props.signalCountLabel}
@@ -89,8 +99,26 @@ export function SiteHeader(props: SiteHeaderProps) {
               searchQuery={props.searchQuery}
               onSearchQueryChange={props.onSearchQueryChange}
             />
-            <ViewSwitcher activeView={props.activeView} onViewChange={props.onViewChange} />
+            <SegmentedControl
+              legend="Time range"
+              options={viewOptions}
+              selectedValue={props.activeView}
+              onChange={props.onViewChange}
+            />
           </div>
+          {props.topics.length > 0 && (
+            <div className={styles.topicRow}>
+              <SegmentedControl
+                legend="Topic"
+                options={[
+                  ...props.topics.map((topic) => ({ value: topic.id, label: topic.label })),
+                  { value: allTopicsSelection, label: "All" },
+                ]}
+                selectedValue={props.selectedTopic}
+                onChange={props.onTopicChange}
+              />
+            </div>
+          )}
           <SourceFilterChips
             availableSourceNames={props.availableSourceNames}
             itemCountsBySource={props.itemCountsBySource}

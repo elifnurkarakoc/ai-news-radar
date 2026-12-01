@@ -1,12 +1,15 @@
 import { describe, expect, it } from "vitest";
 import {
   countItemsBySource,
+  filterItemsByTopic,
   filterNewsItems,
   groupItemsByDiscoveryDate,
   isWithinView,
+  keepAvailableSources,
   listSourceNames,
   matchesSearchQuery,
   matchesSelectedSources,
+  matchesSelectedTopic,
   selectDatesWithinDays,
   selectNextOlderDates,
 } from "../src/newsFilters";
@@ -21,6 +24,7 @@ function buildItem(overrides: Partial<NewsItem> = {}): NewsItem {
     sourceName: "Hacker News",
     publishedAt: "2026-12-01T10:00:00.000Z",
     discoveredAt: "2026-12-01T10:00:00.000Z",
+    topics: ["ai"],
     ...overrides,
   };
 }
@@ -89,12 +93,56 @@ describe("filterNewsItems", () => {
       buildItem({ title: "Diffusion art", url: "https://example.com/4" }),
     ];
     const visibleItems = filterNewsItems(items, {
+      selectedTopic: "ai",
       searchQuery: "llm",
       selectedSourceNames: new Set(["Hacker News"]),
       view: "lastWeek",
       referenceTime,
     });
     expect(visibleItems.map((item) => item.url)).toEqual(["https://example.com/1"]);
+  });
+});
+
+describe("topic filtering", () => {
+  const aiItem = buildItem({ url: "https://example.com/ai", topics: ["ai"] });
+  const frontendItem = buildItem({ url: "https://example.com/fe", sourceName: "Smashing Magazine", topics: ["frontend"] });
+  const sharedItem = buildItem({ url: "https://example.com/both", topics: ["ai", "frontend"] });
+  const items = [aiItem, frontendItem, sharedItem];
+
+  it("keeps items tagged with the selected topic, including multi-topic items", () => {
+    expect(filterItemsByTopic(items, "frontend").map((item) => item.url)).toEqual([
+      "https://example.com/fe",
+      "https://example.com/both",
+    ]);
+    expect(matchesSelectedTopic(aiItem, "frontend")).toBe(false);
+  });
+
+  it("keeps every item for the all selection", () => {
+    expect(filterItemsByTopic(items, "all")).toHaveLength(3);
+  });
+
+  it("combines the topic with source and search criteria", () => {
+    const visibleItems = filterNewsItems(items, {
+      selectedTopic: "frontend",
+      searchQuery: "",
+      selectedSourceNames: new Set(["Hacker News"]),
+      view: "all",
+      referenceTime,
+    });
+    expect(visibleItems.map((item) => item.url)).toEqual(["https://example.com/both"]);
+  });
+
+  it("lists and counts only the sources present in the selected topic", () => {
+    expect(listSourceNames(filterItemsByTopic(items, "ai"))).toEqual(["Hacker News"]);
+    expect(Object.fromEntries(countItemsBySource(filterItemsByTopic(items, "frontend")))).toEqual({
+      "Hacker News": 1,
+      "Smashing Magazine": 1,
+    });
+  });
+
+  it("drops selected sources that the new topic does not offer", () => {
+    const keptSources = keepAvailableSources(new Set(["Smashing Magazine", "Hacker News"]), ["Hacker News", "arXiv"]);
+    expect([...keptSources]).toEqual(["Hacker News"]);
   });
 });
 

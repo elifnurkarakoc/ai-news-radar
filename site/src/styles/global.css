@@ -18,6 +18,10 @@
   --color-source-hugging-face: #fbbf24;
   --color-source-arxiv: #f87171;
   --color-source-lobsters: #c084fc;
+  --color-source-react-blog: #22d3ee;
+  --color-source-smashing-magazine: #fb7185;
+  --color-source-frontend-focus: #a3e635;
+  --color-source-dev-community: #e5e7eb;
   --color-source-other: #8b98a5;
   --font-family-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-family-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -47,6 +51,10 @@
   --color-source-hugging-face: #a15c07;
   --color-source-arxiv: #c81e1e;
   --color-source-lobsters: #8b2fc9;
+  --color-source-react-blog: #0e7490;
+  --color-source-smashing-magazine: #be123c;
+  --color-source-frontend-focus: #4d7c0f;
+  --color-source-dev-community: #1f2937;
   --color-source-other: #56616d;
 }
 
@@ -71,6 +79,10 @@
     --color-source-hugging-face: #a15c07;
     --color-source-arxiv: #c81e1e;
     --color-source-lobsters: #8b2fc9;
+    --color-source-react-blog: #0e7490;
+    --color-source-smashing-magazine: #be123c;
+    --color-source-frontend-focus: #4d7c0f;
+    --color-source-dev-community: #1f2937;
     --color-source-other: #56616d;
   }
 }
@@ -93,6 +105,22 @@
 
 [data-source="lobsters"] {
   --source-color: var(--color-source-lobsters);
+}
+
+[data-source="react-blog"] {
+  --source-color: var(--color-source-react-blog);
+}
+
+[data-source="smashing-magazine"] {
+  --source-color: var(--color-source-smashing-magazine);
+}
+
+[data-source="frontend-focus"] {
+  --source-color: var(--color-source-frontend-focus);
+}
+
+[data-source="dev-community"] {
+  --source-color: var(--color-source-dev-community);
 }
 
 [data-source="other"] {

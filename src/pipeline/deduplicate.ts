@@ -1,4 +1,4 @@
-import type { NewsItem, SeenUrlRegistry } from "../types";
+import type { SeenUrlRegistry } from "../types";
 import { normalizeUrl } from "./normalizeUrl";
 
 const millisecondsPerDay = 24 * 60 * 60 * 1000;
@@ -10,13 +10,13 @@ export function removeExpiredSeenUrls(seenUrls: SeenUrlRegistry, now: Date, rete
   );
 }
 
-export function selectUnseenItems(
-  candidateItems: NewsItem[],
+export function selectUnseenItems<Item extends { url: string }>(
+  candidateItems: Item[],
   seenUrls: SeenUrlRegistry,
   now: Date,
-): { unseenItems: NewsItem[]; updatedSeenUrls: SeenUrlRegistry } {
+): { unseenItems: Item[]; updatedSeenUrls: SeenUrlRegistry } {
   const updatedSeenUrls: SeenUrlRegistry = { ...seenUrls };
-  const unseenItems: NewsItem[] = [];
+  const unseenItems: Item[] = [];
 
   for (const candidateItem of candidateItems) {
     const normalizedUrl = normalizeUrl(candidateItem.url);

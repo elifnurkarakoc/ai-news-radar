@@ -1,4 +1,5 @@
 import type { NewsItem, NewsSource, SourceOutcome } from "../types";
+import { assignTopicsToItems } from "./assignTopics";
 
 function describeError(error: unknown): string {
   return error instanceof Error ? error.message : String(error);
@@ -14,8 +15,9 @@ export async function collectFromSources(
   settledResults.forEach((settledResult, sourceIndex) => {
     const sourceName = sources[sourceIndex]!.name;
     if (settledResult.status === "fulfilled") {
-      collectedItems.push(...settledResult.value);
-      sourceOutcomes.push({ sourceName, succeeded: true, itemCount: settledResult.value.length });
+      const topicItems = assignTopicsToItems(settledResult.value);
+      collectedItems.push(...topicItems);
+      sourceOutcomes.push({ sourceName, succeeded: true, itemCount: topicItems.length });
     } else {
       sourceOutcomes.push({ sourceName, succeeded: false, errorMessage: describeError(settledResult.reason) });
     }

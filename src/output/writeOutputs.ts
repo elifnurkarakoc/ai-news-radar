@@ -1,6 +1,6 @@
 import { access, appendFile, mkdir, readFile, readdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
-import { outputPaths } from "../config";
+import { outputPaths, topicDefinitions, topicIds } from "../config";
 import { readJsonFileOrDefault, writeJsonFile } from "../jsonFile";
 import type {
   ArchiveDaySummary,
@@ -95,6 +95,7 @@ async function summarizeDailyNewsFiles(): Promise<ArchiveDaySummary[]> {
 export async function writeDaysIndex(runTime: Date, sourceOutcomes: SourceOutcome[]): Promise<void> {
   const daysIndex: DaysIndexFile = {
     generatedAt: runTime.toISOString(),
+    topics: topicIds.map((topic) => ({ id: topic, label: topicDefinitions[topic].label })),
     sourceStatuses: sourceOutcomes.map((sourceOutcome) => ({
       sourceName: sourceOutcome.sourceName,
       online: sourceOutcome.succeeded,

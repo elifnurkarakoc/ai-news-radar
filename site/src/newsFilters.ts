@@ -26,6 +26,23 @@ export function matchesSearchQuery(item: NewsItem, searchQuery: string): boolean
   return searchTerms.every((searchTerm) => searchableText.includes(searchTerm));
 }
 
+export const allTopicsSelection = "all";
+
+export function matchesSelectedTopic(item: NewsItem, selectedTopic: string): boolean {
+  return selectedTopic === allTopicsSelection || item.topics.includes(selectedTopic);
+}
+
+export function filterItemsByTopic(items: NewsItem[], selectedTopic: string): NewsItem[] {
+  return items.filter((item) => matchesSelectedTopic(item, selectedTopic));
+}
+
+export function keepAvailableSources(
+  selectedSourceNames: ReadonlySet<string>,
+  availableSourceNames: readonly string[],
+): ReadonlySet<string> {
+  return new Set(availableSourceNames.filter((sourceName) => selectedSourceNames.has(sourceName)));
+}
+
 export function matchesSelectedSources(item: NewsItem, selectedSourceNames: ReadonlySet<string>): boolean {
   return selectedSourceNames.size === 0 || selectedSourceNames.has(item.sourceName);
 }
@@ -45,6 +62,7 @@ export function filterItemsByView(items: NewsItem[], view: NewsView, referenceTi
 export function filterNewsItems(items: NewsItem[], criteria: NewsFilterCriteria): NewsItem[] {
   return items.filter(
     (item) =>
+      matchesSelectedTopic(item, criteria.selectedTopic) &&
       isWithinView(item, criteria.view, criteria.referenceTime) &&
       matchesSelectedSources(item, criteria.selectedSourceNames) &&
       matchesSearchQuery(item, criteria.searchQuery),

@@ -1,7 +1,6 @@
 import { hackerNewsLookbackHours, hackerNewsMinimumPoints } from "../config";
 import { fetchJson } from "../http";
-import { filterByAiKeywords } from "../pipeline/filterByKeywords";
-import type { NewsItem, NewsSource } from "../types";
+import type { NewsSource, SourceNewsItem } from "../types";
 
 const sourceName = "Hacker News";
 
@@ -27,7 +26,7 @@ export function buildHackerNewsSearchUrl(now: Date): string {
   return `https://hn.algolia.com/api/v1/search?${searchParameters}`;
 }
 
-function convertHitToNewsItem(hit: AlgoliaStoryHit): NewsItem | undefined {
+function convertHitToNewsItem(hit: AlgoliaStoryHit): SourceNewsItem | undefined {
   if (!hit.title) {
     return undefined;
   }
@@ -47,6 +46,6 @@ export const hackerNewsSource: NewsSource = {
   async fetchItems() {
     const searchResponse = await fetchJson<AlgoliaSearchResponse>(buildHackerNewsSearchUrl(new Date()));
     const items = searchResponse.hits.flatMap((hit) => convertHitToNewsItem(hit) ?? []);
-    return filterByAiKeywords(items).sort((first, second) => (second.score ?? 0) - (first.score ?? 0));
+    return items.sort((first, second) => (second.score ?? 0) - (first.score ?? 0));
   },
 };

@@ -1,4 +1,4 @@
-import type { DailyNews, DaySummary, DaysIndex, NewsItem, SourceStatus } from "./types";
+import type { DailyNews, DaySummary, DaysIndex, NewsItem, SourceStatus, TopicOption } from "./types";
 
 const newsDatePattern = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -30,6 +30,7 @@ export function parseNewsItem(value: unknown): NewsItem | undefined {
     url: value.url,
     sourceName: value.sourceName,
     discoveredAt: value.discoveredAt,
+    topics: Array.isArray(value.topics) ? value.topics.filter(isNonEmptyString) : [],
     publishedAt: isNonEmptyString(value.publishedAt) ? value.publishedAt : value.discoveredAt,
     score: typeof value.score === "number" ? value.score : undefined,
     discussionUrl: isNonEmptyString(value.discussionUrl) ? value.discussionUrl : undefined,
@@ -52,7 +53,12 @@ export function parseDaysIndex(value: unknown): DaysIndex {
           : [],
       )
     : [];
-  return { generatedAt: isNonEmptyString(value.generatedAt) ? value.generatedAt : "", sourceStatuses, days };
+  const topics = Array.isArray(value.topics)
+    ? value.topics.flatMap((topic): TopicOption[] =>
+        isRecord(topic) && isNonEmptyString(topic.id) && isNonEmptyString(topic.label) ? [{ id: topic.id, label: topic.label }] : [],
+      )
+    : [];
+  return { generatedAt: isNonEmptyString(value.generatedAt) ? value.generatedAt : "", topics, sourceStatuses, days };
 }
 
 export function parseDailyNews(value: unknown, expectedDate: string): DailyNews {

@@ -4,8 +4,14 @@ export interface NewsItem {
   sourceName: string;
   publishedAt: string;
   discoveredAt: string;
+  topics: string[];
   score?: number;
   discussionUrl?: string;
+}
+
+export interface TopicOption {
+  id: string;
+  label: string;
 }
 
 export interface DaySummary {
@@ -20,6 +26,7 @@ export interface SourceStatus {
 
 export interface DaysIndex {
   generatedAt: string;
+  topics: TopicOption[];
   sourceStatuses: SourceStatus[];
   days: DaySummary[];
 }
@@ -32,6 +39,7 @@ export interface DailyNews {
 export type NewsView = "last24Hours" | "lastWeek" | "all";
 
 export interface NewsFilterCriteria {
+  selectedTopic: string;
   searchQuery: string;
   selectedSourceNames: ReadonlySet<string>;
   view: NewsView;

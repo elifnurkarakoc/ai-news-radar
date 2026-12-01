@@ -1,13 +1,12 @@
-import { lobstersMaximumAgeDays } from "../config";
+import { lobstersTags, sourceMaximumAgeDays } from "../config";
 import { fetchJson } from "../http";
-import { filterByAiKeywords } from "../pipeline/filterByKeywords";
 import { keepItemsPublishedWithinDays } from "../pipeline/publicationAge";
-import type { NewsItem, NewsSource } from "../types";
+import type { NewsSource, SourceNewsItem } from "../types";
 
 const sourceName = "Lobsters";
-const lobstersAiTagUrl = "https://lobste.rs/t/ai.json";
 
-interface LobstersStory {
+export interface LobstersStory {
+  short_id: string;
   title: string;
   url: string;
   score: number;
@@ -15,7 +14,7 @@ interface LobstersStory {
   comments_url: string;
 }
 
-function convertStoryToNewsItem(story: LobstersStory): NewsItem {
+function convertStoryToNewsItem(story: LobstersStory): SourceNewsItem {
   return {
     title: story.title.trim(),
     url: story.url || story.comments_url,
@@ -26,11 +25,24 @@ function convertStoryToNewsItem(story: LobstersStory): NewsItem {
   };
 }
 
+export function mergeStoriesAcrossTags(storiesPerTag: LobstersStory[][]): LobstersStory[] {
+  const includedStoryIds = new Set<string>();
+  return storiesPerTag.flat().filter((story) => {
+    if (includedStoryIds.has(story.short_id)) {
+      return false;
+    }
+    includedStoryIds.add(story.short_id);
+    return true;
+  });
+}
+
 export const lobstersSource: NewsSource = {
   name: sourceName,
   async fetchItems() {
-    const stories = await fetchJson<LobstersStory[]>(lobstersAiTagUrl);
-    const recentItems = keepItemsPublishedWithinDays(stories.map(convertStoryToNewsItem), lobstersMaximumAgeDays, new Date());
-    return filterByAiKeywords(recentItems);
+    const storiesPerTag = await Promise.all(
+      lobstersTags.map((tag) => fetchJson<LobstersStory[]>(`https://lobste.rs/t/${tag}.json`)),
+    );
+    const items = mergeStoriesAcrossTags(storiesPerTag).map(convertStoryToNewsItem);
+    return keepItemsPublishedWithinDays(items, sourceMaximumAgeDays, new Date());
   },
 };

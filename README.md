@@ -1,30 +1,32 @@
-# AI News Radar
+# Dev Radar
 
 🌐 **Site:** [https://elifnurkarakoc.github.io/ai-news-radar/](https://elifnurkarakoc.github.io/ai-news-radar/)
 
-Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay zekâ haberlerini toplayan, GitHub Actions ile 6 saatte bir güncellenen otomatik bülten.
+An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, the Hugging Face blog, Simon Willison's Weblog, the React blog, Smashing Magazine, Frontend Focus and DEV Community, updated every 6 hours by GitHub Actions.
 
-**Son güncelleme:** 2026-12-01 13:08 UTC · **Son 24 saatte:** 47 haber
+**Last updated:** Dec 1, 2026, 1:08 PM UTC · **Last 24 hours:** 47 items
 
-## Hacker News (11)
+## AI (47)
 
-- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · 716 puan · [tartışma](https://news.ycombinator.com/item?id=50707834)
-- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) · 552 puan · [tartışma](https://news.ycombinator.com/item?id=50701252)
-- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · 511 puan · [tartışma](https://news.ycombinator.com/item?id=50705136)
-- [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) · 235 puan · [tartışma](https://news.ycombinator.com/item?id=50703563)
-- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) · 210 puan · [tartışma](https://news.ycombinator.com/item?id=50707490)
-- [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) · 88 puan · [tartışma](https://news.ycombinator.com/item?id=50708911)
-- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) · 55 puan · [tartışma](https://news.ycombinator.com/item?id=50713966)
-- [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) · 55 puan · [tartışma](https://news.ycombinator.com/item?id=50704044)
-- [From one Claude Code session to a team of agents](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html) · 52 puan · [tartışma](https://news.ycombinator.com/item?id=50710011)
-- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) · 50 puan · [tartışma](https://news.ycombinator.com/item?id=50703208)
-- [Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns) · 50 puan · [tartışma](https://news.ycombinator.com/item?id=50702803)
+### Hacker News (11)
 
-## Lobsters (1)
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · 716 points · [discussion](https://news.ycombinator.com/item?id=50707834)
+- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) · 552 points · [discussion](https://news.ycombinator.com/item?id=50701252)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · 511 points · [discussion](https://news.ycombinator.com/item?id=50705136)
+- [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) · 235 points · [discussion](https://news.ycombinator.com/item?id=50703563)
+- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) · 210 points · [discussion](https://news.ycombinator.com/item?id=50707490)
+- [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) · 88 points · [discussion](https://news.ycombinator.com/item?id=50708911)
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) · 55 points · [discussion](https://news.ycombinator.com/item?id=50713966)
+- [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) · 55 points · [discussion](https://news.ycombinator.com/item?id=50704044)
+- [From one Claude Code session to a team of agents](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html) · 52 points · [discussion](https://news.ycombinator.com/item?id=50710011)
+- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) · 50 points · [discussion](https://news.ycombinator.com/item?id=50703208)
+- [Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns) · 50 points · [discussion](https://news.ycombinator.com/item?id=50702803)
 
-- [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html) · 0 puan · [tartışma](https://lobste.rs/s/toizt7/ai_is_now_smarter_than_me)
+### Lobsters (1)
 
-## Simon Willison's Weblog (15)
+- [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html) · 0 points · [discussion](https://lobste.rs/s/toizt7/ai_is_now_smarter_than_me)
+
+### Simon Willison's Weblog (15)
 
 - [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)
 - [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
@@ -42,7 +44,7 @@ Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay
 - [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)
 - [GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/)
 
-## Hugging Face Blog (10)
+### Hugging Face Blog (10)
 
 - [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
 - [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
@@ -55,7 +57,7 @@ Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay
 - [An Indic Voice Agent with CUGA](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga)
 - [Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000](https://huggingface.co/blog/inkling-2-mini-inference-hillclimb)
 
-## arXiv (10)
+### arXiv (10)
 
 - [TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation](https://arxiv.org/abs/2611.38066)
 - [Time in the Residual Stream: How Language Models Encode Temporal Horizon](https://arxiv.org/abs/2611.37970)
@@ -68,16 +70,16 @@ Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay
 - [StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108)
 - [Towards Test-Time Adaptation for Emergent Language under Complexity Shifts](https://arxiv.org/abs/2611.37985)
 
-## Son çalışmada kaynak durumu
+## Source status in the last run
 
-| Kaynak | Durum |
+| Source | Status |
 | --- | --- |
-| Hacker News | ✅ 11 öğe |
-| Lobsters | ✅ 1 öğe |
-| Simon Willison's Weblog | ✅ 15 öğe |
-| Hugging Face Blog | ✅ 10 öğe |
-| arXiv | ✅ 10 öğe |
+| Hacker News | ✅ 11 items |
+| Lobsters | ✅ 1 item |
+| Simon Willison's Weblog | ✅ 15 items |
+| Hugging Face Blog | ✅ 10 items |
+| arXiv | ✅ 10 items |
 
 ---
 
-📚 [Tüm arşiv](archive/README.md)
+📚 [Full archive](archive/README.md)
