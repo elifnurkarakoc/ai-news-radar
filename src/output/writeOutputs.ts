@@ -2,12 +2,21 @@ import { access, appendFile, mkdir, readFile, readdir, writeFile } from "node:fs
 import { join } from "node:path";
 import { outputPaths } from "../config";
 import { readJsonFileOrDefault, writeJsonFile } from "../jsonFile";
-import type { ArchiveDaySummary, LatestSnapshot, NewsItem } from "../types";
+import type {
+  ArchiveDaySummary,
+  DailyNewsFile,
+  DaysIndexFile,
+  DiscoveredNewsItem,
+  LatestSnapshot,
+  NewsItem,
+  SourceOutcome,
+} from "../types";
 import { countItemLines, formatUtcDate } from "./markdownFormatting";
 import { renderArchiveIndex, renderDailyArchiveHeader, renderDailyArchiveRunSection } from "./renderArchive";
 import { renderReadme } from "./renderReadme";
 
 const dailyArchiveFileNamePattern = /^(\d{4}-\d{2}-\d{2})\.md$/;
+const dailyNewsFileNamePattern = /^(\d{4}-\d{2}-\d{2})\.json$/;
 
 export function loadLatestSnapshot(): Promise<LatestSnapshot | undefined> {
   return readJsonFileOrDefault<LatestSnapshot | undefined>(outputPaths.latestSnapshot, undefined);
@@ -56,4 +65,41 @@ async function summarizeArchiveDays(): Promise<ArchiveDaySummary[]> {
 
 export async function writeArchiveIndex(): Promise<void> {
   await writeFile(outputPaths.archiveIndex, renderArchiveIndex(await summarizeArchiveDays()), "utf8");
+}
+
+export async function appendToDailyNewsFile(newItems: DiscoveredNewsItem[], runTime: Date): Promise<void> {
+  const newsDate = formatUtcDate(runTime);
+  const dailyNewsPath = join(outputPaths.dailyNewsDirectory, `${newsDate}.json`);
+  const existingDailyNews = await readJsonFileOrDefault<DailyNewsFile>(dailyNewsPath, { date: newsDate, items: [] });
+  const updatedDailyNews: DailyNewsFile = { date: newsDate, items: [...existingDailyNews.items, ...newItems] };
+  await writeJsonFile(dailyNewsPath, updatedDailyNews);
+}
+
+async function summarizeDailyNewsFiles(): Promise<ArchiveDaySummary[]> {
+  const dailyNewsFileNames = await readdir(outputPaths.dailyNewsDirectory);
+  const daySummaries: ArchiveDaySummary[] = [];
+  for (const fileName of dailyNewsFileNames) {
+    const newsDate = dailyNewsFileNamePattern.exec(fileName)?.[1];
+    if (!newsDate) {
+      continue;
+    }
+    const dailyNews = await readJsonFileOrDefault<DailyNewsFile>(join(outputPaths.dailyNewsDirectory, fileName), {
+      date: newsDate,
+      items: [],
+    });
+    daySummaries.push({ date: newsDate, itemCount: dailyNews.items.length });
+  }
+  return daySummaries.sort((first, second) => second.date.localeCompare(first.date));
+}
+
+export async function writeDaysIndex(runTime: Date, sourceOutcomes: SourceOutcome[]): Promise<void> {
+  const daysIndex: DaysIndexFile = {
+    generatedAt: runTime.toISOString(),
+    sourceStatuses: sourceOutcomes.map((sourceOutcome) => ({
+      sourceName: sourceOutcome.sourceName,
+      online: sourceOutcome.succeeded,
+    })),
+    days: await summarizeDailyNewsFiles(),
+  };
+  await writeJsonFile(outputPaths.daysIndex, daysIndex);
 }

@@ -8,7 +8,7 @@
   },
   "scripts": {
     "start": "tsx src/main.ts",
-    "test": "vitest run",
+    "test": "vitest run --dir tests",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {

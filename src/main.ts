@@ -1,9 +1,11 @@
 import { readmeWindowHours, seenUrlRetentionDays } from "./config";
 import {
   appendToDailyArchive,
+  appendToDailyNewsFile,
   loadLatestSnapshot,
   saveLatestSnapshot,
   writeArchiveIndex,
+  writeDaysIndex,
   writeReadme,
 } from "./output/writeOutputs";
 import { collectFromSources } from "./pipeline/collectNews";
@@ -63,6 +65,8 @@ async function runNewsRadar(): Promise<void> {
   await writeReadme(snapshot, sourceNamesInOrder);
   await appendToDailyArchive(unseenItems, sourceNamesInOrder, runTime);
   await writeArchiveIndex();
+  await appendToDailyNewsFile(newlyDiscoveredItems, runTime);
+  await writeDaysIndex(runTime, sourceOutcomes);
 
   console.log(`${unseenItems.length} new items; README shows ${snapshot.items.length} items from the last ${readmeWindowHours} hours.`);
 }

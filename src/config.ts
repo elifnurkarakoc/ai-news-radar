@@ -19,6 +19,8 @@ export const outputPaths = {
   archiveDirectory: "archive",
   archiveIndex: "archive/README.md",
   latestSnapshot: "data/latest.json",
+  dailyNewsDirectory: "data/days",
+  daysIndex: "data/index.json",
   seenUrls: "data/seen.json",
 };
 

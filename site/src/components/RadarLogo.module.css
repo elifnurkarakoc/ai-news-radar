@@ -1,0 +1,31 @@
+.logo {
+  display: block;
+  flex-shrink: 0;
+}
+
+.ring {
+  fill: none;
+  stroke: var(--color-border);
+  stroke-width: 1.5;
+}
+
+.sweep {
+  fill: var(--color-accent);
+  opacity: 0.35;
+}
+
+.center {
+  fill: var(--color-accent);
+}
+
+.dotHackerNews {
+  fill: var(--color-source-hacker-news);
+}
+
+.dotSimonWillison {
+  fill: var(--color-source-simon-willison);
+}
+
+.dotHuggingFace {
+  fill: var(--color-source-hugging-face);
+}

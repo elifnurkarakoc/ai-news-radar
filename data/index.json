@@ -1,0 +1,31 @@
+{
+  "generatedAt": "2026-12-01T13:08:21.497Z",
+  "sourceStatuses": [
+    {
+      "sourceName": "Hacker News",
+      "online": true
+    },
+    {
+      "sourceName": "Lobsters",
+      "online": true
+    },
+    {
+      "sourceName": "Simon Willison's Weblog",
+      "online": true
+    },
+    {
+      "sourceName": "Hugging Face Blog",
+      "online": true
+    },
+    {
+      "sourceName": "arXiv",
+      "online": true
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-01",
+      "itemCount": 47
+    }
+  ]
+}

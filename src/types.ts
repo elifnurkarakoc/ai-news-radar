@@ -33,3 +33,19 @@ export interface ArchiveDaySummary {
   date: string;
   itemCount: number;
 }
+
+export interface DailyNewsFile {
+  date: string;
+  items: DiscoveredNewsItem[];
+}
+
+export interface SourceStatus {
+  sourceName: string;
+  online: boolean;
+}
+
+export interface DaysIndexFile {
+  generatedAt: string;
+  sourceStatuses: SourceStatus[];
+  days: ArchiveDaySummary[];
+}

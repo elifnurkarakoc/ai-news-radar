@@ -1,0 +1,63 @@
+.switcher {
+  flex-shrink: 0;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.segments {
+  display: flex;
+  height: 100%;
+  min-height: 44px;
+  padding: 3px;
+  gap: 3px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-control);
+}
+
+.segment {
+  position: relative;
+  display: flex;
+  flex: 1 1 0;
+  cursor: pointer;
+}
+
+.radio {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.segmentLabel {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-width: 3.25rem;
+  padding: 0 0.85rem;
+  border-radius: var(--radius-small);
+  color: var(--color-text-muted);
+  font-family: var(--font-family-mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.segment:hover .segmentLabel {
+  color: var(--color-text);
+}
+
+.radio:checked + .segmentLabel {
+  background: var(--color-accent);
+  color: var(--color-accent-text);
+}
+
+.radio:focus-visible + .segmentLabel {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
