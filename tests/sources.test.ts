@@ -17,6 +17,7 @@ describe("selectDevToItems", () => {
       7,
       now,
     );
+    expect(items.every((item) => item.scoreUnit === "reactions")).toBe(true);
     expect(items.map((item) => [item.url, item.score])).toEqual([
       ["https://dev.to/c", 80],
       ["https://dev.to/b", 15],

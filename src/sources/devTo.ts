@@ -31,6 +31,7 @@ function convertArticleToNewsItem(article: DevToArticle): SourceNewsItem {
     sourceName,
     publishedAt: article.published_at,
     score: article.public_reactions_count,
+    scoreUnit: "reactions",
   };
 }
 

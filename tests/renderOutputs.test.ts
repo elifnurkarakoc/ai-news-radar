@@ -56,6 +56,21 @@ describe("renderDailyArchiveRunSection", () => {
   });
 });
 
+describe("score labels", () => {
+  it("labels DEV Community scores as reactions and other scores as points", () => {
+    const section = renderDailyArchiveRunSection(
+      [
+        { ...buildItem("Pure CSS animals", "DEV Community", ["frontend"]), score: 79, scoreUnit: "reactions" },
+        { ...buildItem("One upvote", "Hacker News", ["ai"]), score: 1 },
+      ],
+      ["Hacker News", "DEV Community"],
+      new Date("2026-12-01T12:00:00.000Z"),
+    );
+    expect(section).toContain("· 79 reactions ·");
+    expect(section).toContain("· 1 point ·");
+  });
+});
+
 describe("English output text", () => {
   it("uses the display name, English labels and en-US dates in the README", () => {
     const readme = renderReadme(

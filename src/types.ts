@@ -14,12 +14,15 @@ export interface TopicDefinition {
   dedicatedSourceNames: readonly string[];
 }
 
+export type ScoreUnit = "points" | "reactions";
+
 export interface SourceNewsItem {
   title: string;
   url: string;
   sourceName: string;
   publishedAt: string;
   score?: number;
+  scoreUnit?: ScoreUnit;
   discussionUrl?: string;
 }
 

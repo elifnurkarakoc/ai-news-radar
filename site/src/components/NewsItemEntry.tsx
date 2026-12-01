@@ -1,6 +1,7 @@
 import { formatFullTimestamp } from "../dateFormatting";
 import { formatRelativeTime } from "../relativeTime";
 import { toSafeHttpsUrl } from "../safeUrl";
+import { describeScoreUnit } from "../scoreDescription";
 import { readSourceColorKey } from "../sourceAppearance";
 import type { NewsItem } from "../types";
 import styles from "./NewsItemEntry.module.css";
@@ -54,7 +55,10 @@ export function NewsItemEntry({ item, referenceTime }: NewsItemEntryProps) {
           )}
         </p>
       </div>
-      <div className={styles.score}>
+      <div
+        className={styles.score}
+        title={item.score === undefined ? undefined : `${item.score} ${describeScoreUnit(item.score, item.scoreUnit)}`}
+      >
         {item.score === undefined ? (
           <span className={styles.scoreMissing} aria-hidden="true">
             —
@@ -62,7 +66,7 @@ export function NewsItemEntry({ item, referenceTime }: NewsItemEntryProps) {
         ) : (
           <>
             {item.score}
-            <span className="visually-hidden"> points</span>
+            <span className="visually-hidden"> {describeScoreUnit(item.score, item.scoreUnit)}</span>
           </>
         )}
       </div>

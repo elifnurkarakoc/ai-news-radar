@@ -83,6 +83,15 @@ describe("news data parsing", () => {
     expect(dailyNews.items.map((item) => item.topics)).toEqual([["ai", "frontend"], []]);
   });
 
+  it("reads the reactions score unit and treats anything else as points", () => {
+    const base = { url: "https://example.com/a", sourceName: "DEV Community", discoveredAt: "2026-12-01T10:00:00.000Z", score: 20 };
+    const dailyNews = parseDailyNews(
+      { items: [{ ...base, title: "A", scoreUnit: "reactions" }, { ...base, title: "B" }, { ...base, title: "C", scoreUnit: "likes" }] },
+      "2026-12-01",
+    );
+    expect(dailyNews.items.map((item) => item.scoreUnit)).toEqual(["reactions", "points", "points"]);
+  });
+
   it("reads the topic list from the index and drops malformed entries", () => {
     const daysIndex = parseDaysIndex({ generatedAt: "", days: [], topics: [{ id: "ai", label: "AI" }, { id: "frontend" }] });
     expect(daysIndex.topics).toEqual([{ id: "ai", label: "AI" }]);

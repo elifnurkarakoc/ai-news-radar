@@ -1,4 +1,4 @@
-name: Update AI news and deploy site
+name: Update news
 
 on:
   schedule:
@@ -57,7 +57,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update AI news $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git commit -m "chore: update news $(date -u +'%Y-%m-%d %H:%M UTC')"
           if ! git pull --rebase origin main; then
             echo "::error::Rebasing the news update onto origin/main failed; resolve the conflict and re-run."
             git rebase --abort || true

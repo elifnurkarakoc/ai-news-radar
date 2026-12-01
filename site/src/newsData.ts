@@ -33,6 +33,7 @@ export function parseNewsItem(value: unknown): NewsItem | undefined {
     topics: Array.isArray(value.topics) ? value.topics.filter(isNonEmptyString) : [],
     publishedAt: isNonEmptyString(value.publishedAt) ? value.publishedAt : value.discoveredAt,
     score: typeof value.score === "number" ? value.score : undefined,
+    scoreUnit: value.scoreUnit === "reactions" ? "reactions" : "points",
     discussionUrl: isNonEmptyString(value.discussionUrl) ? value.discussionUrl : undefined,
   };
 }

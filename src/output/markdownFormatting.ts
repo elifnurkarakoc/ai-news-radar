@@ -1,5 +1,5 @@
 import { topicDefinitions } from "../config";
-import type { NewsItem, SourceNewsItem, Topic } from "../types";
+import type { NewsItem, ScoreUnit, SourceNewsItem, Topic } from "../types";
 
 export function escapeMarkdownLinkText(text: string): string {
   return text.replace(/\s+/g, " ").replace(/([\\[\]])/g, "\\$1");
@@ -45,10 +45,20 @@ export function renderTopicBadges(topics: Topic[]): string {
   return topics.map((topic) => `\`${topicDefinitions[topic].label}\``).join(" ");
 }
 
+const scoreUnitNames: Record<ScoreUnit, { singular: string; plural: string }> = {
+  points: { singular: "point", plural: "points" },
+  reactions: { singular: "reaction", plural: "reactions" },
+};
+
+export function describeScore(score: number, scoreUnit: ScoreUnit = "points"): string {
+  const unitNames = scoreUnitNames[scoreUnit];
+  return `${score} ${score === 1 ? unitNames.singular : unitNames.plural}`;
+}
+
 export function renderItemLine(item: SourceNewsItem): string {
   const details: string[] = [];
   if (item.score !== undefined) {
-    details.push(`${item.score} points`);
+    details.push(describeScore(item.score, item.scoreUnit));
   }
   if (item.discussionUrl && item.discussionUrl !== item.url) {
     details.push(`[discussion](${item.discussionUrl})`);

@@ -6,8 +6,11 @@ export interface NewsItem {
   discoveredAt: string;
   topics: string[];
   score?: number;
+  scoreUnit?: ScoreUnit;
   discussionUrl?: string;
 }
+
+export type ScoreUnit = "points" | "reactions";
 
 export interface TopicOption {
   id: string;
