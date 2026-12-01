@@ -1,2 +1,81 @@
-# ai-news-radar
-ai-news-radar
+# AI News Radar
+
+Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay zekâ haberlerini toplayan, GitHub Actions ile 6 saatte bir güncellenen otomatik bülten.
+
+**Son güncelleme:** 2026-12-01 13:08 UTC · **Son 24 saatte:** 47 haber
+
+## Hacker News (11)
+
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) · 716 puan · [tartışma](https://news.ycombinator.com/item?id=50707834)
+- [Cryptanalytic result from Anthropic: paper title leaked](https://twitter.com/justalexoki/status/2127397764250456277) · 552 puan · [tartışma](https://news.ycombinator.com/item?id=50701252)
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) · 511 puan · [tartışma](https://news.ycombinator.com/item?id=50705136)
+- [DoorDash reduced LLM search costs by 98% without losing accuracy](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) · 235 puan · [tartışma](https://news.ycombinator.com/item?id=50703563)
+- [Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second](https://bel.belfortlabs.com/) · 210 puan · [tartışma](https://news.ycombinator.com/item?id=50707490)
+- [GPT-6 Astra sabotages AI safety efforts](https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/) · 88 puan · [tartışma](https://news.ycombinator.com/item?id=50708911)
+- [Squashfs: Fix a lot of AI issues and AI style issues](https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html) · 55 puan · [tartışma](https://news.ycombinator.com/item?id=50713966)
+- [Anthropic to announce it cracked quantum-resistant ML-KEM encryption](https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers) · 55 puan · [tartışma](https://news.ycombinator.com/item?id=50704044)
+- [From one Claude Code session to a team of agents](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html) · 52 puan · [tartışma](https://news.ycombinator.com/item?id=50710011)
+- [Compare AI models side by side in a spreadsheet format](https://gentable.ai/) · 50 puan · [tartışma](https://news.ycombinator.com/item?id=50703208)
+- [Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns) · 50 puan · [tartışma](https://news.ycombinator.com/item?id=50702803)
+
+## Lobsters (1)
+
+- [AI is Now Smarter than Me](https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html) · 0 puan · [tartışma](https://lobste.rs/s/toizt7/ai_is_now_smarter_than_me)
+
+## Simon Willison's Weblog (15)
+
+- [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/)
+- [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)
+- [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)
+- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
+- [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/)
+- [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/)
+- [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)
+- [datasette-mcp 0.4](https://simonwillison.net/2026/Nov/27/datasette-mcp/)
+- [Quoting Jack Despain Zhou](https://simonwillison.net/2026/Nov/26/jack-despain-zhou/)
+- [sqlite3_rsync: Database Remote-Copy Tool For SQLite](https://simonwillison.net/2026/Nov/26/sqlite3-rsync/)
+- [The New York Times warns photographers not to update Photoshop over AI features](https://simonwillison.net/2026/Nov/26/hn-50651685/)
+- [Quoting Scott Aaronson](https://simonwillison.net/2026/Nov/25/scott-aaronson/)
+- [datasette-charts 0.3a0](https://simonwillison.net/2026/Nov/25/datasette-charts/)
+- [Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)
+- [GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/)
+
+## Hugging Face Blog (10)
+
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026)
+- [Introducing Olmicro: Small, efficient hybrid models built in the open](https://huggingface.co/blog/allenai/olmicro)
+- [Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion](https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models)
+- [AutoFA: Towards Targeted AI Improvement](https://huggingface.co/blog/nvidia/autofa)
+- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
+- [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
+- [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
+- [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)
+- [An Indic Voice Agent with CUGA](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga)
+- [Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000](https://huggingface.co/blog/inkling-2-mini-inference-hillclimb)
+
+## arXiv (10)
+
+- [TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation](https://arxiv.org/abs/2611.38066)
+- [Time in the Residual Stream: How Language Models Encode Temporal Horizon](https://arxiv.org/abs/2611.37970)
+- [Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks](https://arxiv.org/abs/2611.38092)
+- [Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal](https://arxiv.org/abs/2611.37980)
+- [Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision](https://arxiv.org/abs/2611.38105)
+- [Undercurrent: Production-Grade Activation Probing for Live LLM Inference](https://arxiv.org/abs/2611.37983)
+- [Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom](https://arxiv.org/abs/2611.38107)
+- [Interactions with large language models increase support for refugees](https://arxiv.org/abs/2611.37984)
+- [StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision](https://arxiv.org/abs/2611.38108)
+- [Towards Test-Time Adaptation for Emergent Language under Complexity Shifts](https://arxiv.org/abs/2611.37985)
+
+## Son çalışmada kaynak durumu
+
+| Kaynak | Durum |
+| --- | --- |
+| Hacker News | ✅ 11 öğe |
+| Lobsters | ✅ 1 öğe |
+| Simon Willison's Weblog | ✅ 15 öğe |
+| Hugging Face Blog | ✅ 10 öğe |
+| arXiv | ✅ 10 öğe |
+
+---
+
+📚 [Tüm arşiv](archive/README.md)
