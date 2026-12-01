@@ -1,3 +1,4 @@
+import { siteUrl } from "../config";
 import type { LatestSnapshot, SourceOutcome } from "../types";
 import { formatUtcTimestamp, groupItemsBySourceInOrder, renderItemLine } from "./markdownFormatting";
 
@@ -16,6 +17,8 @@ export function renderReadme(snapshot: LatestSnapshot, sourceNamesInOrder: strin
 
   return [
     "# AI News Radar",
+    "",
+    `🌐 **Site:** [${siteUrl}](${siteUrl})`,
     "",
     "Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay zekâ haberlerini toplayan, GitHub Actions ile 6 saatte bir güncellenen otomatik bülten.",
     "",

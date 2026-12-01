@@ -1,5 +1,7 @@
 # AI News Radar
 
+🌐 **Site:** [https://elifnurkarakoc.github.io/ai-news-radar/](https://elifnurkarakoc.github.io/ai-news-radar/)
+
 Hacker News, Lobsters, arXiv, Hugging Face ve Simon Willison'ın blogundan yapay zekâ haberlerini toplayan, GitHub Actions ile 6 saatte bir güncellenen otomatik bülten.
 
 **Son güncelleme:** 2026-12-01 13:08 UTC · **Son 24 saatte:** 47 haber

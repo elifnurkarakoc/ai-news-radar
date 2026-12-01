@@ -25,9 +25,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -44,8 +46,10 @@ jobs:
       - name: Collect news
         run: npm start
 
-      - name: Commit changes
+      - name: Commit and push changes
+        shell: bash
         run: |
+          set -euo pipefail
           git add README.md archive data
           if git diff --cached --quiet; then
             echo "No changes to commit."
@@ -54,7 +58,12 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "chore: update AI news $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          if ! git pull --rebase origin main; then
+            echo "::error::Rebasing the news update onto origin/main failed; resolve the conflict and re-run."
+            git rebase --abort || true
+            exit 1
+          fi
+          git push origin HEAD:main
 
   deploy:
     needs: update
@@ -68,11 +77,11 @@ jobs:
       run:
         working-directory: site
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref_name }}
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
@@ -87,11 +96,11 @@ jobs:
       - name: Build site
         run: npm run build
 
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: site/dist
 
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

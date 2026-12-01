@@ -11,6 +11,8 @@ export const lobstersMaximumAgeDays = 7;
 export const huggingFaceBlogMaximumAgeDays = 7;
 export const simonWillisonBlogMaximumAgeDays = 7;
 
+export const siteUrl = "https://elifnurkarakoc.github.io/ai-news-radar/";
+
 export const seenUrlRetentionDays = 30;
 export const readmeWindowHours = 24;
 
