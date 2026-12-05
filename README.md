@@ -4,12 +4,24 @@
 
 An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, the Hugging Face blog, Simon Willison's Weblog, the React blog, Smashing Magazine, Frontend Focus and DEV Community, updated every 6 hours by GitHub Actions.
 
-**Last updated:** Dec 5, 2026, 3:29 PM UTC · **Last 24 hours:** 20 items
+**Last updated:** Dec 5, 2026, 11:57 PM UTC · **Last 24 hours:** 34 items
 
-## AI (19)
+## AI (32)
 
-### Hacker News (13)
+### Hacker News (25)
 
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · 818 points · [discussion](https://news.ycombinator.com/item?id=50775641)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) · 297 points · [discussion](https://news.ycombinator.com/item?id=50774578)
+- [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 220 points · [discussion](https://news.ycombinator.com/item?id=50777628)
+- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/) · 152 points · [discussion](https://news.ycombinator.com/item?id=50773686)
+- [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/) · 124 points · [discussion](https://news.ycombinator.com/item?id=50777949)
+- [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs) · 109 points · [discussion](https://news.ycombinator.com/item?id=50773105)
+- [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) · 102 points · [discussion](https://news.ycombinator.com/item?id=50773867)
+- [Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/) · 100 points · [discussion](https://news.ycombinator.com/item?id=50773827)
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/) · 90 points · [discussion](https://news.ycombinator.com/item?id=50775658)
+- [Just know stuff, or how to achieve success in a machine learning Ph.D (2023)](https://kidger.site/thoughts/just-know-stuff/) · 81 points · [discussion](https://news.ycombinator.com/item?id=50773386)
+- [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/) · 77 points · [discussion](https://news.ycombinator.com/item?id=50774533)
+- [Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning](https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50775498)
 - [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · 733 points · [discussion](https://news.ycombinator.com/item?id=50768834)
 - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved \[pdf\]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) · 232 points · [discussion](https://news.ycombinator.com/item?id=50769342)
 - [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) · 229 points · [discussion](https://news.ycombinator.com/item?id=50767519)
@@ -24,8 +36,9 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64) · 96 points · [discussion](https://news.ycombinator.com/item?id=50765708)
 - [Ask HN: What non-AI products are you working on?](https://news.ycombinator.com/item?id=50760079) · 66 points
 
-### Simon Willison's Weblog (4)
+### Simon Willison's Weblog (5)
 
+- [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
 - [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)
 - [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/)
 - [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/)
@@ -39,11 +52,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 - [Frontend in the Age of AI](https://dev.to/erikch/frontend-in-the-age-of-ai-5cc6) · 16 reactions
 
-## Frontend (3)
+## Frontend (4)
 
 ### Hacker News (1)
 
 - [Wax: A User-Friendly Syntax for WebAssembly](https://tarides.com/blog/2026-11-26-wax/) · 168 points · [discussion](https://news.ycombinator.com/item?id=50761885)
+
+### Lobsters (1)
+
+- [Metronomes in JavaScript (2019)](https://meowni.ca/posts/metronomes/) · 3 points · [discussion](https://lobste.rs/s/kywhgy/metronomes_javascript_2019)
 
 ### Simon Willison's Weblog (1)
 
@@ -57,8 +74,8 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 10 items |
-| Lobsters | ✅ 3 items |
+| Hacker News | ✅ 16 items |
+| Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 19 items |
 | Hugging Face Blog | ✅ 11 items |
 | arXiv | ✅ 0 items |

@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-05T15:29:18.966Z",
+  "generatedAt": "2026-12-05T23:57:52.475Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 16
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 3
+      "itemCount": 4
     },
     {
       "sourceName": "Simon Willison's Weblog",
@@ -49,6 +49,172 @@
     }
   ],
   "items": [
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T17:22:31Z",
+      "score": 818,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775641",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T15:38:36Z",
+      "score": 297,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50774578",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Anthropic is not living up to its ideals",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T20:43:01Z",
+      "score": 220,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50777628",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Claude refuses to share information on Dario Amodei's wife",
+      "url": "https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T14:04:26Z",
+      "score": 152,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773686",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T21:20:56Z",
+      "score": 124,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50777949",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "OpenAI mcpfs: MCP Filesystem Tools",
+      "url": "https://github.com/openai/mcpfs",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T13:06:08Z",
+      "score": 109,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773105",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T14:23:49Z",
+      "score": 102,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773867",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+      "url": "https://rlvrbook.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T14:18:04Z",
+      "score": 100,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773827",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T17:24:50Z",
+      "score": 90,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775658",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+      "url": "https://kidger.site/thoughts/just-know-stuff/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T13:36:57Z",
+      "score": 81,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50773386",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T15:34:07Z",
+      "score": 77,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50774533",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T17:04:27Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50775498",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Metronomes in JavaScript (2019)",
+      "url": "https://meowni.ca/posts/metronomes/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-05T11:50:49.901-06:00",
+      "score": 3,
+      "discussionUrl": "https://lobste.rs/s/kywhgy/metronomes_javascript_2019",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
+    {
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T23:57:52.475Z"
+    },
     {
       "title": "My OpenAI Dot made a discovery without me asking",
       "url": "https://echo.ls/dots-cwc/",
