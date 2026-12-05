@@ -125,6 +125,113 @@
         "ai"
       ],
       "discoveredAt": "2026-12-05T00:51:08.720Z"
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T00:32:42Z",
+      "score": 733,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T01:56:13Z",
+      "score": 232,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T22:01:24Z",
+      "score": 229,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T01:02:50Z",
+      "score": 203,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769052",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T01:08:51Z",
+      "score": 97,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769076",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T19:20:57Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50765531",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T18:44:07Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50765013",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Frontend in the Age of AI",
+      "url": "https://dev.to/erikch/frontend-in-the-age-of-ai-5cc6",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-03T18:00:36Z",
+      "score": 16,
+      "scoreUnit": "reactions",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
     }
   ]
 }

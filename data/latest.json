@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:51:08.720Z",
+  "generatedAt": "2026-12-05T15:29:18.966Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 20
+      "itemCount": 19
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -25,7 +25,7 @@
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 0
     },
     {
       "sourceName": "React Blog",
@@ -49,6 +49,113 @@
     }
   ],
   "items": [
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T00:32:42Z",
+      "score": 733,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50768834",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T01:56:13Z",
+      "score": 232,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769342",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T22:01:24Z",
+      "score": 229,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50767519",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T01:02:50Z",
+      "score": 203,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769052",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+      "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T01:08:51Z",
+      "score": 97,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50769076",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Who is accountable for the acts of AI systems?",
+      "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T19:20:57Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50765531",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-04T18:44:07Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50765013",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
+    {
+      "title": "Frontend in the Age of AI",
+      "url": "https://dev.to/erikch/frontend-in-the-age-of-ai-5cc6",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-03T18:00:36Z",
+      "score": 16,
+      "scoreUnit": "reactions",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-05T15:29:18.966Z"
+    },
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "url": "https://an.dywa.ng/ecc.html",
@@ -173,220 +280,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T00:55:48Z",
-      "score": 683,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50754860",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-03T20:30:54Z",
-      "score": 356,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50751970",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-      "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-03T21:41:18Z",
-      "score": 332,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50752861",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T04:14:12Z",
-      "score": 287,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50756365",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-03T20:58:47Z",
-      "score": 252,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50752383",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Intellectual Debt After Generative AI",
-      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T07:24:44Z",
-      "score": 235,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50757517",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Personal Finance in Claude",
-      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T00:23:05Z",
-      "score": 184,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50754549",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-03T23:59:21.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "datasette-graphql 3.1a0",
-      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-03T19:04:57.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Knowledge compression and reuse in AI and human contributions to mathematics",
-      "url": "https://arxiv.org/abs/2612.04372",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
-      "url": "https://arxiv.org/abs/2612.04365",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
-      "url": "https://arxiv.org/abs/2612.04420",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
-      "url": "https://arxiv.org/abs/2612.04461",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
-      "url": "https://arxiv.org/abs/2612.04441",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
-      "url": "https://arxiv.org/abs/2612.04520",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "url": "https://arxiv.org/abs/2612.04464",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "Architectural Limits on Working Memory Make LLMs More Human-Like",
-      "url": "https://arxiv.org/abs/2612.04579",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "TagOut: Safely Restricting Agent Tools Without Over-Refusal or False Promises",
-      "url": "https://arxiv.org/abs/2612.04470",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
-    },
-    {
-      "title": "US Triage Bench: Models Answer the Question Asked and Miss the One That Matters",
-      "url": "https://arxiv.org/abs/2612.04587",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-04T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-04T13:24:23.216Z"
     }
   ]
 }
