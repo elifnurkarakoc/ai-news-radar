@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T23:57:52.475Z",
+  "generatedAt": "2026-12-06T07:13:39.677Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 16
+      "itemCount": 15
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 19
+      "itemCount": 21
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,62 @@
     }
   ],
   "items": [
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-05T23:13:03Z",
+      "score": 150,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50778976",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-06T07:13:39.677Z"
+    },
+    {
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T00:06:27Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50779417",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-06T07:13:39.677Z"
+    },
+    {
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T02:30:00Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50780294",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-06T07:13:39.677Z"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-05T23:57:34.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-06T07:13:39.677Z"
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-05T23:12:52.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-06T07:13:39.677Z"
+    },
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
@@ -321,131 +377,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-05T15:29:18.966Z"
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T16:00:11Z",
-      "score": 735,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50762585",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T13:35:38Z",
-      "score": 562,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50760520",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T18:03:19Z",
-      "score": 284,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50764475",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T13:52:04Z",
-      "score": 243,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50760716",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "url": "https://tarides.com/blog/2026-11-26-wax/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T15:12:21Z",
-      "score": 168,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50761885",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "C64 3D first person game written in assembly by an LLM",
-      "url": "https://github.com/needlestack/lest-c64",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T19:33:25Z",
-      "score": 96,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50765708",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Ask HN: What non-AI products are you working on?",
-      "url": "https://news.ycombinator.com/item?id=50760079",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-04T12:52:27Z",
-      "score": 66,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50760079",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-04T23:54:46.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-04T23:34:10.000Z",
-      "topics": [
-        "ai",
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "November sponsors-only newsletter",
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-04T18:48:52.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-04T15:30:06.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-05T00:51:08.720Z"
     }
   ]
 }
