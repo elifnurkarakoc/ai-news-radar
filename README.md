@@ -4,12 +4,16 @@
 
 An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, the Hugging Face blog, Simon Willison's Weblog, the React blog, Smashing Magazine, Frontend Focus and DEV Community, updated every 6 hours by GitHub Actions.
 
-**Last updated:** Dec 6, 2026, 7:13 AM UTC · **Last 24 hours:** 28 items
+**Last updated:** Dec 6, 2026, 8:20 PM UTC · **Last 24 hours:** 23 items
 
-## AI (27)
+## AI (22)
 
-### Hacker News (22)
+### Hacker News (19)
 
+- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · 452 points · [discussion](https://news.ycombinator.com/item?id=50783703)
+- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) · 382 points · [discussion](https://news.ycombinator.com/item?id=50781297)
+- [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268) · 284 points · [discussion](https://news.ycombinator.com/item?id=50784182)
+- [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) · 58 points · [discussion](https://news.ycombinator.com/item?id=50785466)
 - [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) · 150 points · [discussion](https://news.ycombinator.com/item?id=50778976)
 - [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50779417)
 - [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) · 52 points · [discussion](https://news.ycombinator.com/item?id=50780294)
@@ -25,40 +29,24 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Just know stuff, or how to achieve success in a machine learning Ph.D (2023)](https://kidger.site/thoughts/just-know-stuff/) · 81 points · [discussion](https://news.ycombinator.com/item?id=50773386)
 - [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/) · 77 points · [discussion](https://news.ycombinator.com/item?id=50774533)
 - [Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning](https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50775498)
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) · 733 points · [discussion](https://news.ycombinator.com/item?id=50768834)
-- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved \[pdf\]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) · 232 points · [discussion](https://news.ycombinator.com/item?id=50769342)
-- [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) · 229 points · [discussion](https://news.ycombinator.com/item?id=50767519)
-- [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) · 203 points · [discussion](https://news.ycombinator.com/item?id=50769052)
-- [OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026) · 97 points · [discussion](https://news.ycombinator.com/item?id=50769076)
-- [Who is accountable for the acts of AI systems?](https://www.harvardmagazine.com/ai/ai-legal-responsibility) · 54 points · [discussion](https://news.ycombinator.com/item?id=50765531)
-- [Bitcoin drops below $50k on fears AI will crack its encryption](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) · 52 points · [discussion](https://news.ycombinator.com/item?id=50765013)
 
-### Simon Willison's Weblog (4)
+### Simon Willison's Weblog (3)
 
 - [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)
 - [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)
 - [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
-- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)
 
-### DEV Community (1)
-
-- [Frontend in the Age of AI](https://dev.to/erikch/frontend-in-the-age-of-ai-5cc6) · 16 reactions
-
-## Frontend (2)
+## Frontend (1)
 
 ### Lobsters (1)
 
 - [Metronomes in JavaScript (2019)](https://meowni.ca/posts/metronomes/) · 3 points · [discussion](https://lobste.rs/s/kywhgy/metronomes_javascript_2019)
 
-### DEV Community (1)
-
-- [Frontend in the Age of AI](https://dev.to/erikch/frontend-in-the-age-of-ai-5cc6) · 16 reactions
-
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 15 items |
+| Hacker News | ✅ 9 items |
 | Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 21 items |
 | Hugging Face Blog | ✅ 11 items |
@@ -66,7 +54,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 1 item |
-| DEV Community | ✅ 5 items |
+| DEV Community | ✅ 3 items |
 
 ---
 
