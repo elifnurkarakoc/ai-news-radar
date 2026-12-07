@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-07",
+  "items": [
+    {
+      "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+      "url": "https://twitter.com/game00dev/status/2129709935953076495",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T22:53:09Z",
+      "score": 341,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50788769",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T20:29:13Z",
+      "score": 281,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787397",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "StudyBolt – Every AI study tool combined into one platform",
+      "url": "https://studybolt.ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T20:59:31Z",
+      "score": 102,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787683",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T20:02:17Z",
+      "score": 97,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50787125",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB",
+      "url": "https://cactuscompute.com/blog/mirage",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-06T16:35:19Z",
+      "score": 73,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50785139",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-07T05:33:18.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-06T21:40:29.000Z",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse",
+      "url": "https://arxiv.org/abs/2612.06444",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "url": "https://arxiv.org/abs/2612.06327",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples",
+      "url": "https://arxiv.org/abs/2612.06456",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study",
+      "url": "https://arxiv.org/abs/2612.06464",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable",
+      "url": "https://arxiv.org/abs/2612.06498",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+      "url": "https://arxiv.org/abs/2612.06345",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "What Does Cross-Source On-Policy Distillation Transfer?",
+      "url": "https://arxiv.org/abs/2612.06556",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-07T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    },
+    {
+      "title": "browser() — A React API for Browser-Only UI 🎉",
+      "url": "https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-06T16:49:05Z",
+      "score": 18,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-07T07:49:12.479Z"
+    }
+  ]
+}

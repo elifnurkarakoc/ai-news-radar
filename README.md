@@ -4,57 +4,63 @@
 
 An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, the Hugging Face blog, Simon Willison's Weblog, the React blog, Smashing Magazine, Frontend Focus and DEV Community, updated every 6 hours by GitHub Actions.
 
-**Last updated:** Dec 6, 2026, 8:20 PM UTC · **Last 24 hours:** 23 items
+**Last updated:** Dec 7, 2026, 7:49 AM UTC · **Last 24 hours:** 22 items
 
-## AI (22)
+## AI (21)
 
-### Hacker News (19)
+### Hacker News (9)
 
+- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) · 341 points · [discussion](https://news.ycombinator.com/item?id=50788769)
+- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) · 281 points · [discussion](https://news.ycombinator.com/item?id=50787397)
+- [StudyBolt – Every AI study tool combined into one platform](https://studybolt.ai/) · 102 points · [discussion](https://news.ycombinator.com/item?id=50787683)
+- [Learnings from running an LLM honeypot network](https://vectoral.com/blog/llm-honeypot-network) · 97 points · [discussion](https://news.ycombinator.com/item?id=50787125)
+- [Mirage: VLM and OCR and Detection and Segment and Decide in 22 MB](https://cactuscompute.com/blog/mirage) · 73 points · [discussion](https://news.ycombinator.com/item?id=50785139)
 - [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · 452 points · [discussion](https://news.ycombinator.com/item?id=50783703)
 - [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94) · 382 points · [discussion](https://news.ycombinator.com/item?id=50781297)
 - [OpenAI's CFO reveals "$3B ad run rate" was annualized off ONE DAY](https://twitter.com/ns123abc/status/2128911006709457268) · 284 points · [discussion](https://news.ycombinator.com/item?id=50784182)
 - [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) · 58 points · [discussion](https://news.ycombinator.com/item?id=50785466)
-- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone) · 150 points · [discussion](https://news.ycombinator.com/item?id=50778976)
-- [Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50779417)
-- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key) · 52 points · [discussion](https://news.ycombinator.com/item?id=50780294)
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) · 818 points · [discussion](https://news.ycombinator.com/item?id=50775641)
-- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe/) · 297 points · [discussion](https://news.ycombinator.com/item?id=50774578)
-- [Anthropic is not living up to its ideals](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 220 points · [discussion](https://news.ycombinator.com/item?id=50777628)
-- [Claude refuses to share information on Dario Amodei's wife](https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/) · 152 points · [discussion](https://news.ycombinator.com/item?id=50773686)
-- [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/) · 124 points · [discussion](https://news.ycombinator.com/item?id=50777949)
-- [OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs) · 109 points · [discussion](https://news.ycombinator.com/item?id=50773105)
-- [AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment](https://journals.sagepub.com/doi/10.1177/10949968261487442) · 102 points · [discussion](https://news.ycombinator.com/item?id=50773867)
-- [Reinforcement Learning from Verifiable Rewards (eBook)](https://rlvrbook.com/) · 100 points · [discussion](https://news.ycombinator.com/item?id=50773827)
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography/) · 90 points · [discussion](https://news.ycombinator.com/item?id=50775658)
-- [Just know stuff, or how to achieve success in a machine learning Ph.D (2023)](https://kidger.site/thoughts/just-know-stuff/) · 81 points · [discussion](https://news.ycombinator.com/item?id=50773386)
-- [AI Cyberattack on the Government of Canada has left defence vulnerable](https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/) · 77 points · [discussion](https://news.ycombinator.com/item?id=50774533)
-- [Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning](https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50775498)
 
-### Simon Willison's Weblog (3)
+### Simon Willison's Weblog (2)
 
-- [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/)
-- [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/)
-- [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)
+- [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/)
+- [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)
 
-## Frontend (1)
+### arXiv (10)
 
-### Lobsters (1)
+- [Why Personalized LLM Agents Fail at Implicit Preference Updates](https://arxiv.org/abs/2612.06323)
+- [When Continuous Latent Reasoning Fails: A Controlled Study of Representation Collapse](https://arxiv.org/abs/2612.06444)
+- [How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram](https://arxiv.org/abs/2612.06327)
+- [Evidential Graph Reasoning for LLM Factuality: A Belief-Function Fusion of Retrieved Triples](https://arxiv.org/abs/2612.06456)
+- [SWO: Structured Workflow Optimization for Self-Improving AI Agents](https://arxiv.org/abs/2612.06334)
+- [AutoG2P: Efficient and Automated Sentence-Level Grapheme-to-Phoneme Annotation for Low-Resource Languages with Persian as a Case Study](https://arxiv.org/abs/2612.06464)
+- [OwnPI: Your Own Principal Investigator](https://arxiv.org/abs/2612.06341)
+- [Beyond Translation: Testing When Culturally Adapted Bias and Toxicity Benchmarks Remain Comparable](https://arxiv.org/abs/2612.06498)
+- [Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages](https://arxiv.org/abs/2612.06345)
+- [What Does Cross-Source On-Policy Distillation Transfer?](https://arxiv.org/abs/2612.06556)
 
-- [Metronomes in JavaScript (2019)](https://meowni.ca/posts/metronomes/) · 3 points · [discussion](https://lobste.rs/s/kywhgy/metronomes_javascript_2019)
+## Frontend (2)
+
+### Simon Willison's Weblog (1)
+
+- [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/)
+
+### DEV Community (1)
+
+- [browser() — A React API for Browser-Only UI 🎉](https://dev.to/taqui/browser-a-react-api-for-browser-only-ui-1gi3) · 18 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 9 items |
+| Hacker News | ✅ 8 items |
 | Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 21 items |
 | Hugging Face Blog | ✅ 11 items |
-| arXiv | ✅ 0 items |
+| arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 1 item |
-| DEV Community | ✅ 3 items |
+| DEV Community | ✅ 4 items |
 
 ---
 
