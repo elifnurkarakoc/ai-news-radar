@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-08",
+  "items": [
+    {
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T09:06:27Z",
+      "score": 301,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50792971",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T07:08:03Z",
+      "score": 237,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "url": "https://news.ycombinator.com/item?id=50796504",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T15:39:06Z",
+      "score": 170,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T18:47:02Z",
+      "score": 111,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T08:28:33Z",
+      "score": 106,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-07T23:57:32.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-07T07:03:41.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-07T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+      "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-07T15:10:45Z",
+      "score": 67,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "Rebuilding Amplify for a World Where Everybody Builds",
+      "url": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-07T20:15:18Z",
+      "score": 19,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T01:49:20.715Z"
+    }
+  ]
+}
