@@ -124,6 +124,259 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-08T01:49:20.715Z"
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T07:54:20Z",
+      "score": 138,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Anthropic makes first payment in record £1.1B settlement",
+      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T15:34:23Z",
+      "score": 94,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T11:43:29Z",
+      "score": 87,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
+      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T00:30:19Z",
+      "score": 83,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50802686",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "url": "https://ai-circular-economy.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T00:08:07Z",
+      "score": 58,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50802529",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+      "url": "https://getfrostbyte.dev/?via=hn",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-07T23:38:36Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50802246",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
+      "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-07T05:15:07.929-06:00",
+      "score": 0,
+      "discussionUrl": "https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Formatting code blocks in HTML",
+      "url": "https://ratfactor.com/cards/html-code-blocks",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-08T09:53:10.262-06:00",
+      "score": 3,
+      "discussionUrl": "https://lobste.rs/s/1uvn7d/formatting_code_blocks_html",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+      "url": "https://arxiv.org/abs/2612.08000",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+      "url": "https://arxiv.org/abs/2612.08167",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Corpora Generation for Urdu Grammatical Error Correction",
+      "url": "https://arxiv.org/abs/2612.08272",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
+      "url": "https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-08T11:25:11Z",
+      "score": 54,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
+      "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-08T12:18:45Z",
+      "score": 41,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
+    },
+    {
+      "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-08T14:42:28Z",
+      "score": 31,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-08T18:05:50.162Z"
     }
   ]
 }
