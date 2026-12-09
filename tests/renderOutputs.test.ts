@@ -94,7 +94,7 @@ describe("English output text", () => {
     expect(readme).toContain("| Lobsters | ⚠️ Failed: HTTP 500 |");
     expect(readme).toContain("📚 [Full archive](archive/README.md)");
     expect(readme).toContain('srcset="docs/screenshot-dark.png"');
-    expect(readme).toContain('src="docs/screenshot-light.png"');
+    expect(readme).toContain('src="docs/screenshot-light.png" width="600"');
     expect(readme).toContain("## Setup");
     expect(readme).toContain("<summary><strong>Features</strong></summary>");
     expect(readme.indexOf("<summary><strong>Features</strong></summary>")).toBeGreaterThan(readme.indexOf("docs/screenshot-light.png"));

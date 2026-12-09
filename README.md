@@ -7,7 +7,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 <a href="https://elifnurkarakoc.github.io/ai-news-radar/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
-    <img alt="Dev Radar website: searchable news feed with topic, time range and source filters" src="docs/screenshot-light.png">
+    <img alt="Dev Radar website: searchable news feed with topic, time range and source filters" src="docs/screenshot-light.png" width="600">
   </picture>
 </a>
 

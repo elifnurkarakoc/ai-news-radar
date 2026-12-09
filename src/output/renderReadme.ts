@@ -83,7 +83,7 @@ export function renderReadme(snapshot: LatestSnapshot, sourceNamesInOrder: strin
     `<a href="${siteUrl}">`,
     "  <picture>",
     '    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">',
-    `    <img alt="${siteDisplayName} website: searchable news feed with topic, time range and source filters" src="docs/screenshot-light.png">`,
+    `    <img alt="${siteDisplayName} website: searchable news feed with topic, time range and source filters" src="docs/screenshot-light.png" width="600">`,
     "  </picture>",
     "</a>",
     "",
