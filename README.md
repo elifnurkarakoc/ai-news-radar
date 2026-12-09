@@ -11,88 +11,81 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
   </picture>
 </a>
 
-**Last updated:** Dec 9, 2026, 3:39 AM UTC · **Last 24 hours:** 33 items
+**Last updated:** Dec 9, 2026, 8:36 PM UTC · **Last 24 hours:** 36 items
 
-## AI (28)
+## AI (33)
 
-### Hacker News (11)
+### Hacker News (12)
 
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · 676 points
+- [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · 387 points · [discussion](https://news.ycombinator.com/item?id=50823377)
+- [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o) · 159 points · [discussion](https://news.ycombinator.com/item?id=50825328)
+- [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/) · 107 points · [discussion](https://news.ycombinator.com/item?id=50823054)
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) · 85 points · [discussion](https://news.ycombinator.com/item?id=50826435)
+- [Our policy now prohibits using Claude to research ways to break cryptography](https://www.anthropic.com/legal/aup) · 55 points · [discussion](https://news.ycombinator.com/item?id=50819079)
 - [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · 717 points · [discussion](https://news.ycombinator.com/item?id=50809071)
 - [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) · 552 points · [discussion](https://news.ycombinator.com/item?id=50812001)
 - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · 345 points · [discussion](https://news.ycombinator.com/item?id=50810899)
 - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) · 246 points · [discussion](https://news.ycombinator.com/item?id=50813672)
 - [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) · 169 points · [discussion](https://news.ycombinator.com/item?id=50811663)
 - [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/) · 66 points · [discussion](https://news.ycombinator.com/item?id=50816789)
-- [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/) · 138 points · [discussion](https://news.ycombinator.com/item?id=50805459)
-- [Anthropic makes first payment in record £1.1B settlement](https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html) · 94 points · [discussion](https://news.ycombinator.com/item?id=50809692)
-- [Local LLM Development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/) · 87 points · [discussion](https://news.ycombinator.com/item?id=50806994)
-- [AI circular financing, mapped: is there an AI bubble?](https://ai-circular-economy.com/) · 58 points · [discussion](https://news.ycombinator.com/item?id=50802529)
-- [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn) · 51 points · [discussion](https://news.ycombinator.com/item?id=50802246)
 
-### Lobsters (1)
+### Simon Willison's Weblog (7)
 
-- [Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop](https://blog.goose.love/posts/agents-md-benchmarks/) · 0 points · [discussion](https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md)
-
-### Simon Willison's Weblog (3)
-
+- [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)
+- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)
+- [datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/)
+- [Datasette release notes to Markdown](https://simonwillison.net/2026/Dec/7/datasette-release-notes/)
 - [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)
 - [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)
 - [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
 
-### Hugging Face Blog (2)
+### Hugging Face Blog (4)
 
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
+- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
+- [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
 - [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
-- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum)
 
 ### arXiv (10)
 
-- [TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents](https://arxiv.org/abs/2612.08011)
-- [DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation](https://arxiv.org/abs/2612.07999)
-- [State Tokens for Learning Agents: Steering Values After Training](https://arxiv.org/abs/2612.08012)
-- [Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance](https://arxiv.org/abs/2612.08000)
-- [EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery](https://arxiv.org/abs/2612.08013)
-- [Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution](https://arxiv.org/abs/2612.08167)
-- [Answer Set Programs with Intensional Functions and Aggregates](https://arxiv.org/abs/2612.08207)
-- [What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa](https://arxiv.org/abs/2612.08248)
-- [The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis](https://arxiv.org/abs/2612.08225)
-- [Corpora Generation for Urdu Grammatical Error Correction](https://arxiv.org/abs/2612.08272)
+- [Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759)
+- [Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings](https://arxiv.org/abs/2612.11742)
+- [Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes](https://arxiv.org/abs/2612.11765)
+- [Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation](https://arxiv.org/abs/2612.11743)
+- [Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance](https://arxiv.org/abs/2612.11766)
+- [Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents](https://arxiv.org/abs/2612.11744)
+- [Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking](https://arxiv.org/abs/2612.11771)
+- [Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization](https://arxiv.org/abs/2612.11745)
+- [Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture](https://arxiv.org/abs/2612.11820)
+- [IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents](https://arxiv.org/abs/2612.11747)
+
+## Frontend (3)
 
 ### Smashing Magazine (1)
 
-- [How To Make Your Design System Documentation AI-Ready](https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/)
+- [Meet Maturing Design Systems, A Brand-New Smashing Book](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/)
 
-## Frontend (6)
+### Frontend Focus (1)
 
-### Hacker News (1)
+- [33 CSS and UI features Chrome shipped in 2026](https://frontendfoc.us/issues/770)
 
-- [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis) · 83 points · [discussion](https://news.ycombinator.com/item?id=50802686)
+### DEV Community (1)
 
-### Lobsters (1)
-
-- [Formatting code blocks in HTML](https://ratfactor.com/cards/html-code-blocks) · 3 points · [discussion](https://lobste.rs/s/1uvn7d/formatting_code_blocks_html)
-
-### Smashing Magazine (1)
-
-- [How To Make Your Design System Documentation AI-Ready](https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/)
-
-### DEV Community (3)
-
-- [I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕](https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l) · 54 reactions
-- [Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥](https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck) · 41 reactions
-- [Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd) · 31 reactions
+- [React 19 use(): Why 103 Fetch Requests Never Left Suspense](https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1) · 32 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 9 items |
-| Lobsters | ✅ 6 items |
-| Simon Willison's Weblog | ✅ 20 items |
-| Hugging Face Blog | ✅ 7 items |
+| Hacker News | ✅ 7 items |
+| Lobsters | ✅ 7 items |
+| Simon Willison's Weblog | ✅ 23 items |
+| Hugging Face Blog | ✅ 9 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
-| Smashing Magazine | ✅ 1 item |
-| Frontend Focus | ✅ 0 items |
+| Smashing Magazine | ✅ 2 items |
+| Frontend Focus | ✅ 1 item |
 | DEV Community | ✅ 5 items |
 
 ## Setup

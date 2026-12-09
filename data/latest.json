@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-09T03:39:05.074Z",
+  "generatedAt": "2026-12-09T20:36:20.066Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 9
+      "itemCount": 7
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 6
+      "itemCount": 7
     },
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 20
+      "itemCount": 23
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 7
+      "itemCount": 9
     },
     {
       "sourceName": "arXiv",
@@ -35,12 +35,12 @@
     {
       "sourceName": "Smashing Magazine",
       "succeeded": true,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceName": "Frontend Focus",
       "succeeded": true,
-      "itemCount": 0
+      "itemCount": 1
     },
     {
       "sourceName": "DEV Community",
@@ -49,6 +49,280 @@
     }
   ],
   "items": [
+    {
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T14:23:33Z",
+      "score": 676,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T14:59:58Z",
+      "score": 387,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50823377",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T17:06:21Z",
+      "score": 159,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50825328",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T14:33:33Z",
+      "score": 107,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T18:24:12Z",
+      "score": 85,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+      "url": "https://www.anthropic.com/legal/aup",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T06:18:25Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50819079",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-09T05:52:48.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-09T04:01:29.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "datasette 0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-08T03:34:43.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Datasette release notes to Markdown",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-07T02:22:36.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-09T19:14:53.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-09T17:04:49.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+      "url": "https://arxiv.org/abs/2612.11759",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
+      "url": "https://arxiv.org/abs/2612.11742",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "url": "https://arxiv.org/abs/2612.11765",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
+      "url": "https://arxiv.org/abs/2612.11743",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+      "url": "https://arxiv.org/abs/2612.11766",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
+      "url": "https://arxiv.org/abs/2612.11744",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "url": "https://arxiv.org/abs/2612.11771",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
+      "url": "https://arxiv.org/abs/2612.11745",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+      "url": "https://arxiv.org/abs/2612.11820",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "url": "https://arxiv.org/abs/2612.11747",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "33 CSS and UI features Chrome shipped in 2026",
+      "url": "https://frontendfoc.us/issues/770",
+      "sourceName": "Frontend Focus",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
+    {
+      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
+      "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-09T15:39:30Z",
+      "score": 32,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-09T20:36:20.066Z"
+    },
     {
       "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
       "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
@@ -160,259 +434,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-09T03:39:05.074Z"
-    },
-    {
-      "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
-      "url": "https://carol-lyh.github.io/Jeveration/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-08T07:54:20Z",
-      "score": 138,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50805459",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-08T15:34:23Z",
-      "score": 94,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50809692",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Local LLM Development is here?",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-08T11:43:29Z",
-      "score": 87,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50806994",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-      "url": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-08T00:30:19Z",
-      "score": 83,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50802686",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "AI circular financing, mapped: is there an AI bubble?",
-      "url": "https://ai-circular-economy.com/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-08T00:08:07Z",
-      "score": 58,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50802529",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-07T23:38:36Z",
-      "score": 51,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50802246",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Test of 19 LLMs for compliance with AGENTS.md to stop AI-slop",
-      "url": "https://blog.goose.love/posts/agents-md-benchmarks/",
-      "sourceName": "Lobsters",
-      "publishedAt": "2026-12-07T05:15:07.929-06:00",
-      "score": 0,
-      "discussionUrl": "https://lobste.rs/s/l0g9fr/test_19_llms_for_compliance_with_agents_md",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Formatting code blocks in HTML",
-      "url": "https://ratfactor.com/cards/html-code-blocks",
-      "sourceName": "Lobsters",
-      "publishedAt": "2026-12-08T09:53:10.262-06:00",
-      "score": 3,
-      "discussionUrl": "https://lobste.rs/s/1uvn7d/formatting_code_blocks_html",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Post-quantum SSH on the Hub",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
-      "url": "https://arxiv.org/abs/2612.08011",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
-      "url": "https://arxiv.org/abs/2612.07999",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "State Tokens for Learning Agents: Steering Values After Training",
-      "url": "https://arxiv.org/abs/2612.08012",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
-      "url": "https://arxiv.org/abs/2612.08000",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
-      "url": "https://arxiv.org/abs/2612.08013",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
-      "url": "https://arxiv.org/abs/2612.08167",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Answer Set Programs with Intensional Functions and Aggregates",
-      "url": "https://arxiv.org/abs/2612.08207",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
-      "url": "https://arxiv.org/abs/2612.08248",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
-      "url": "https://arxiv.org/abs/2612.08225",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Corpora Generation for Urdu Grammatical Error Correction",
-      "url": "https://arxiv.org/abs/2612.08272",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "sourceName": "Smashing Magazine",
-      "publishedAt": "2026-12-08T10:00:00.000Z",
-      "topics": [
-        "ai",
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "I Built a Pixel-Art Village for Founders: Meet The Startup Cafe ☕",
-      "url": "https://dev.to/startupcafe/i-built-a-pixel-art-village-for-founders-meet-the-startup-cafe-3j9l",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-08T11:25:11Z",
-      "score": 54,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Show DEV: Building Forxé Cozy Cabin — A Zero-Asset Interactive Christmas-special Holiday Web App (PART 1) 🎄☕🔥",
-      "url": "https://dev.to/necoz/show-dev-building-forxe-cozy-cabin-a-zero-asset-interactive-holiday-web-app-part-1-46ck",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-08T12:18:45Z",
-      "score": 41,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Show DEV: Forxé Cozy Cabin (PART 2) — Realistic River-Stone Fireplace & Layered Christmas Tree 🎄🔥",
-      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-2-dark-spruce-walls-river-stone-fireplace-realistic-2chd",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-08T14:42:28Z",
-      "score": 31,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T18:05:50.162Z"
     }
   ]
 }
