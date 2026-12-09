@@ -4,6 +4,13 @@
 
 An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, the Hugging Face blog, Simon Willison's Weblog, the React blog, Smashing Magazine, Frontend Focus and DEV Community, updated every 6 hours by GitHub Actions.
 
+<a href="https://elifnurkarakoc.github.io/ai-news-radar/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+    <img alt="Dev Radar website: searchable news feed with topic, time range and source filters" src="docs/screenshot-light.png">
+  </picture>
+</a>
+
 **Last updated:** Dec 9, 2026, 3:39 AM UTC · **Last 24 hours:** 33 items
 
 ## AI (28)

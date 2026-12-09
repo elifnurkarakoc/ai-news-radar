@@ -91,6 +91,8 @@ describe("English output text", () => {
     expect(readme).toContain("| Hacker News | ✅ 1 item |");
     expect(readme).toContain("| Lobsters | ⚠️ Failed: HTTP 500 |");
     expect(readme).toContain("📚 [Full archive](archive/README.md)");
+    expect(readme).toContain('srcset="docs/screenshot-dark.png"');
+    expect(readme).toContain('src="docs/screenshot-light.png"');
   });
 
   it("uses the display name and en-US dates in archive pages", () => {
