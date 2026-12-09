@@ -8,6 +8,7 @@
   },
   "scripts": {
     "start": "tsx src/main.ts",
+    "sync-source-issues": "tsx src/syncSourceIssues.ts",
     "test": "vitest run --dir tests",
     "typecheck": "tsc --noEmit"
   },

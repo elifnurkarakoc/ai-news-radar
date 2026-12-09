@@ -32,7 +32,11 @@ export const outputPaths = {
   dailyNewsDirectory: "data/days",
   daysIndex: "data/index.json",
   seenUrls: "data/seen.json",
+  sourceHealth: "data/source-health.json",
 };
+
+export const sourceFailureIssueThreshold = 2;
+export const sourceFailureIssueLabel = "source-failure";
 
 export const topicDefinitions = {
   ai: {

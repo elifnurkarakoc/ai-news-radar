@@ -12,6 +12,7 @@ import { collectFromSources } from "./pipeline/collectNews";
 import { removeExpiredSeenUrls, selectUnseenItems } from "./pipeline/deduplicate";
 import { mergeItemsWithinWindow } from "./pipeline/recentItems";
 import { loadSeenUrls, saveSeenUrls } from "./pipeline/seenStore";
+import { loadSourceHealth, saveSourceHealth, updateSourceHealth } from "./pipeline/sourceHealth";
 import { newsSources } from "./sources";
 import type { DiscoveredNewsItem, LatestSnapshot, SourceOutcome } from "./types";
 
@@ -34,6 +35,7 @@ async function runNewsRadar(): Promise<void> {
   if (sourceOutcomes.every((sourceOutcome) => !sourceOutcome.succeeded)) {
     process.exitCode = 1;
   }
+  await saveSourceHealth(updateSourceHealth(await loadSourceHealth(), sourceOutcomes));
 
   const storedSeenUrls = await loadSeenUrls();
   const retainedSeenUrls = removeExpiredSeenUrls(storedSeenUrls, runTime, seenUrlRetentionDays);

@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -64,6 +65,12 @@ jobs:
             exit 1
           fi
           git push origin HEAD:main
+
+      - name: Open or close source failure issues
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npm run sync-source-issues
 
   deploy:
     needs: update

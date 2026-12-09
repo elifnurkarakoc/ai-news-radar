@@ -45,6 +45,13 @@ export type SourceOutcome =
 
 export type SeenUrlRegistry = Record<string, string>;
 
+export interface SourceHealth {
+  consecutiveFailures: number;
+  lastErrorMessage?: string;
+}
+
+export type SourceHealthRegistry = Record<string, SourceHealth>;
+
 export interface LatestSnapshot {
   generatedAt: string;
   windowHours: number;
