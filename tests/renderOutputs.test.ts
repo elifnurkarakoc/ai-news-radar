@@ -29,8 +29,9 @@ describe("renderReadme", () => {
       ],
     };
     const headings = renderReadme(snapshot, sourceNamesInOrder)
+      .split("## Source status in the last run")[0]!
       .split("\n")
-      .filter((line) => /^#{2,3} /.test(line) && !line.startsWith("## Source status"));
+      .filter((line) => /^#{2,3} /.test(line));
     expect(headings).toEqual([
       "## AI (2)",
       "### Hacker News (2)",
@@ -93,6 +94,8 @@ describe("English output text", () => {
     expect(readme).toContain("📚 [Full archive](archive/README.md)");
     expect(readme).toContain('srcset="docs/screenshot-dark.png"');
     expect(readme).toContain('src="docs/screenshot-light.png"');
+    expect(readme).toContain("## Setup");
+    expect(readme.indexOf("## Setup")).toBeGreaterThan(readme.indexOf("## Source status in the last run"));
   });
 
   it("uses the display name and en-US dates in archive pages", () => {
