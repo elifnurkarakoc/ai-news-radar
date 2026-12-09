@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T18:05:50.162Z",
+  "generatedAt": "2026-12-09T03:39:05.074Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 7
+      "itemCount": 9
     },
     {
       "sourceName": "Lobsters",
@@ -15,12 +15,12 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 21
+      "itemCount": 20
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 8
+      "itemCount": 7
     },
     {
       "sourceName": "arXiv",
@@ -40,7 +40,7 @@
     {
       "sourceName": "Frontend Focus",
       "succeeded": true,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceName": "DEV Community",
@@ -49,6 +49,118 @@
     }
   ],
   "items": [
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T14:48:53Z",
+      "score": 717,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50809071",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T18:09:27Z",
+      "score": 552,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50812001",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T17:00:16Z",
+      "score": 345,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50810899",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T19:57:30Z",
+      "score": 246,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50813672",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "Copilot Fusion",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-08T17:50:55Z",
+      "score": 169,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50811663",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "AI made me quit my developer career",
+      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T00:33:18Z",
+      "score": 66,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50816789",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-08T23:58:28.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-08T22:38:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-08T19:17:25.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
+    {
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-08T20:06:21.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-09T03:39:05.074Z"
+    },
     {
       "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
       "url": "https://carol-lyh.github.io/Jeveration/",
@@ -301,130 +413,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-08T18:05:50.162Z"
-    },
-    {
-      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-      "url": "https://wasmdroid.dev/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-07T09:06:27Z",
-      "score": 301,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50792971",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-      "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-07T07:08:03Z",
-      "score": 237,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50792109",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "url": "https://news.ycombinator.com/item?id=50796504",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-07T15:39:06Z",
-      "score": 170,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50796504",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
-      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-07T18:47:02Z",
-      "score": 111,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50798847",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-      "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-07T08:28:33Z",
-      "score": 106,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50792703",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-07T23:57:32.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-07T21:46:56.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-07T07:03:41.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "Harness Adapters for All, Now!",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
-      "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-07T15:10:45Z",
-      "score": 67,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
-    },
-    {
-      "title": "Rebuilding Amplify for a World Where Everybody Builds",
-      "url": "https://dev.to/aspittel/rebuilding-amplify-for-a-world-where-everybody-builds-1806",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-07T20:15:18Z",
-      "score": 19,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-08T01:49:20.715Z"
     }
   ]
 }
