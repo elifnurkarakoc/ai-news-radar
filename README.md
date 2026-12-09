@@ -11,6 +11,20 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
   </picture>
 </a>
 
+<details>
+<summary><strong>Features</strong></summary>
+
+- **Nine sources, two topics:** AI and frontend news, sorted into topics by keyword rules. A story can belong to both.
+- **Noise filters:** Hacker News stories need at least 50 points and DEV Community posts at least 15 reactions.
+- **No repeats:** links are normalized (tracking parameters, `www.` and trailing slashes removed) and remembered for 30 days.
+- **Fully automated:** GitHub Actions collects the news every 6 hours, commits it and redeploys the site.
+- **Daily archive:** every run is saved as Markdown in `archive/` and as JSON in `data/`.
+- **Website:** search (press `/`), last 24 hours, 7 days or everything, topic and source filters, light and dark themes.
+- **Shareable topic links:** the selected topic is kept in the URL, for example `?topic=frontend`.
+- **No API keys:** it uses only public feeds and APIs.
+
+</details>
+
 **Last updated:** Dec 9, 2026, 8:36 PM UTC · **Last 24 hours:** 36 items
 
 ## AI (33)

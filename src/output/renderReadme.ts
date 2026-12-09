@@ -16,6 +16,22 @@ function renderTopicSection(topic: Topic, topicItems: DiscoveredNewsItem[], sour
   return [`## ${topicDefinitions[topic].label} (${topicItems.length})`, "", sourceSections.join("\n\n")].join("\n");
 }
 
+const featuresSection = [
+  "<details>",
+  "<summary><strong>Features</strong></summary>",
+  "",
+  "- **Nine sources, two topics:** AI and frontend news, sorted into topics by keyword rules. A story can belong to both.",
+  "- **Noise filters:** Hacker News stories need at least 50 points and DEV Community posts at least 15 reactions.",
+  "- **No repeats:** links are normalized (tracking parameters, `www.` and trailing slashes removed) and remembered for 30 days.",
+  "- **Fully automated:** GitHub Actions collects the news every 6 hours, commits it and redeploys the site.",
+  "- **Daily archive:** every run is saved as Markdown in `archive/` and as JSON in `data/`.",
+  "- **Website:** search (press `/`), last 24 hours, 7 days or everything, topic and source filters, light and dark themes.",
+  "- **Shareable topic links:** the selected topic is kept in the URL, for example `?topic=frontend`.",
+  "- **No API keys:** it uses only public feeds and APIs.",
+  "",
+  "</details>",
+].join("\n");
+
 const setupSection = [
   "## Setup",
   "",
@@ -70,6 +86,8 @@ export function renderReadme(snapshot: LatestSnapshot, sourceNamesInOrder: strin
     `    <img alt="${siteDisplayName} website: searchable news feed with topic, time range and source filters" src="docs/screenshot-light.png">`,
     "  </picture>",
     "</a>",
+    "",
+    featuresSection,
     "",
     `**Last updated:** ${formatUtcTimestamp(new Date(snapshot.generatedAt))} · **Last ${snapshot.windowHours} hours:** ${snapshot.items.length} ${snapshot.items.length === 1 ? "item" : "items"}`,
     "",

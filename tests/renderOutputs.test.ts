@@ -28,8 +28,9 @@ describe("renderReadme", () => {
         buildItem("LLM in React", "Hacker News", ["ai", "frontend"]),
       ],
     };
-    const headings = renderReadme(snapshot, sourceNamesInOrder)
-      .split("## Source status in the last run")[0]!
+    const readme = renderReadme(snapshot, sourceNamesInOrder);
+    const headings = readme
+      .slice(readme.indexOf("**Last updated:**"), readme.indexOf("## Source status in the last run"))
       .split("\n")
       .filter((line) => /^#{2,3} /.test(line));
     expect(headings).toEqual([
@@ -95,6 +96,8 @@ describe("English output text", () => {
     expect(readme).toContain('srcset="docs/screenshot-dark.png"');
     expect(readme).toContain('src="docs/screenshot-light.png"');
     expect(readme).toContain("## Setup");
+    expect(readme).toContain("<summary><strong>Features</strong></summary>");
+    expect(readme.indexOf("<summary><strong>Features</strong></summary>")).toBeGreaterThan(readme.indexOf("docs/screenshot-light.png"));
     expect(readme.indexOf("## Setup")).toBeGreaterThan(readme.indexOf("## Source status in the last run"));
   });
 
