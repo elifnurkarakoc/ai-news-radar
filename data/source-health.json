@@ -1,0 +1,29 @@
+{
+  "Hacker News": {
+    "consecutiveFailures": 0
+  },
+  "Lobsters": {
+    "consecutiveFailures": 0
+  },
+  "Simon Willison's Weblog": {
+    "consecutiveFailures": 0
+  },
+  "Hugging Face Blog": {
+    "consecutiveFailures": 0
+  },
+  "arXiv": {
+    "consecutiveFailures": 0
+  },
+  "React Blog": {
+    "consecutiveFailures": 0
+  },
+  "Smashing Magazine": {
+    "consecutiveFailures": 0
+  },
+  "Frontend Focus": {
+    "consecutiveFailures": 0
+  },
+  "DEV Community": {
+    "consecutiveFailures": 0
+  }
+}

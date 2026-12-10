@@ -25,44 +25,60 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 9, 2026, 8:36 PM UTC · **Last 24 hours:** 36 items
+**Last updated:** Dec 10, 2026, 2:16 PM UTC · **Last 24 hours:** 52 items
 
-## AI (33)
+## AI (49)
 
-### Hacker News (12)
+### Hacker News (15)
 
+- [A bill to provide for federal oversight of frontier AI \[pdf\]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) · 387 points · [discussion](https://news.ycombinator.com/item?id=50833479)
+- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) · 248 points · [discussion](https://news.ycombinator.com/item?id=50828791)
+- [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts) · 150 points · [discussion](https://news.ycombinator.com/item?id=50829443)
+- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · 129 points · [discussion](https://news.ycombinator.com/item?id=50837516)
+- [ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting](https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l) · 95 points · [discussion](https://news.ycombinator.com/item?id=50828710)
+- [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/) · 95 points · [discussion](https://news.ycombinator.com/item?id=50835309)
+- [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) · 93 points · [discussion](https://news.ycombinator.com/item?id=50830140)
+- [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8) · 57 points · [discussion](https://news.ycombinator.com/item?id=50824941)
+- [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold) · 53 points · [discussion](https://news.ycombinator.com/item?id=50834275)
 - [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944) · 676 points
 - [Theta – A foundation model trained on neural network weights directly](https://weightspacelabs.ai/theta/) · 387 points · [discussion](https://news.ycombinator.com/item?id=50823377)
 - [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o) · 159 points · [discussion](https://news.ycombinator.com/item?id=50825328)
 - [Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds](https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/) · 107 points · [discussion](https://news.ycombinator.com/item?id=50823054)
 - [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) · 85 points · [discussion](https://news.ycombinator.com/item?id=50826435)
 - [Our policy now prohibits using Claude to research ways to break cryptography](https://www.anthropic.com/legal/aup) · 55 points · [discussion](https://news.ycombinator.com/item?id=50819079)
-- [On Donald Knuth’s lecture “Claude and The Art of Computer Programming”](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · 717 points · [discussion](https://news.ycombinator.com/item?id=50809071)
-- [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) · 552 points · [discussion](https://news.ycombinator.com/item?id=50812001)
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) · 345 points · [discussion](https://news.ycombinator.com/item?id=50810899)
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) · 246 points · [discussion](https://news.ycombinator.com/item?id=50813672)
-- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) · 169 points · [discussion](https://news.ycombinator.com/item?id=50811663)
-- [AI made me quit my developer career](https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/) · 66 points · [discussion](https://news.ycombinator.com/item?id=50816789)
 
-### Simon Willison's Weblog (7)
+### Simon Willison's Weblog (9)
 
+- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)
+- [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)
+- [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)
+- [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)
+- [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)
 - [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/)
 - [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/)
 - [datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/)
 - [Datasette release notes to Markdown](https://simonwillison.net/2026/Dec/7/datasette-release-notes/)
-- [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/)
-- [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/)
-- [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/)
 
-### Hugging Face Blog (4)
+### Hugging Face Blog (5)
 
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)
 - [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx)
 - [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up)
 - [Can Your Agent's Memory Find the Answer? Introducing recall-eval](https://huggingface.co/blog/recall-eval)
-- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3)
 
-### arXiv (10)
+### arXiv (20)
 
+- [A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation](https://arxiv.org/abs/2612.13797)
+- [FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval](https://arxiv.org/abs/2612.13750)
+- [Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations](https://arxiv.org/abs/2612.13798)
+- [Large language models' biased associations towards people with HIV](https://arxiv.org/abs/2612.13754)
+- [SDGYM Benchmarking generative relational models for synthetic data generation](https://arxiv.org/abs/2612.13814)
+- [Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs](https://arxiv.org/abs/2612.13755)
+- [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878)
+- [SeaMem: Structured Evidence Access for Long-Term Agent Memory](https://arxiv.org/abs/2612.13756)
+- [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894)
+- [Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models](https://arxiv.org/abs/2612.13889)
 - [Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759)
 - [Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings](https://arxiv.org/abs/2612.11742)
 - [Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes](https://arxiv.org/abs/2612.11765)
@@ -92,10 +108,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 7 items |
-| Lobsters | ✅ 7 items |
-| Simon Willison's Weblog | ✅ 23 items |
-| Hugging Face Blog | ✅ 9 items |
+| Hacker News | ✅ 14 items |
+| Lobsters | ✅ 6 items |
+| Simon Willison's Weblog | ✅ 26 items |
+| Hugging Face Blog | ✅ 10 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |

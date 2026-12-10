@@ -1,0 +1,283 @@
+{
+  "date": "2026-12-10",
+  "items": [
+    {
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T04:24:35Z",
+      "score": 387,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50833479",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T21:02:22Z",
+      "score": 248,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50828791",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T21:50:25Z",
+      "score": 150,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50829443",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T12:50:21Z",
+      "score": 129,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50837516",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T20:56:23Z",
+      "score": 95,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50828710",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T08:34:00Z",
+      "score": 95,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50835309",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T22:38:06Z",
+      "score": 93,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50830140",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "AI's water use is colossal – scientists are now revealing just how big",
+      "url": "https://www.nature.com/articles/d41586-026-04017-8",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-09T16:43:20Z",
+      "score": 57,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50824941",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T06:20:01Z",
+      "score": 53,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50834275",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-10T07:35:15.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-10T01:39:20.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-09T23:56:27.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-09T22:58:54.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-09T22:49:53.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T09:18:08.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation",
+      "url": "https://arxiv.org/abs/2612.13797",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "url": "https://arxiv.org/abs/2612.13750",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations",
+      "url": "https://arxiv.org/abs/2612.13798",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Large language models' biased associations towards people with HIV",
+      "url": "https://arxiv.org/abs/2612.13754",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "SDGYM Benchmarking generative relational models for synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.13814",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+      "url": "https://arxiv.org/abs/2612.13755",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+      "url": "https://arxiv.org/abs/2612.13878",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "url": "https://arxiv.org/abs/2612.13756",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    },
+    {
+      "title": "Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models",
+      "url": "https://arxiv.org/abs/2612.13889",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-10T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-10T14:16:32.142Z"
+    }
+  ]
+}
