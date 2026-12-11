@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-10T14:16:32.142Z",
+  "generatedAt": "2026-12-11T09:06:53.813Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 14
+      "itemCount": 16
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 6
+      "itemCount": 5
     },
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 26
+      "itemCount": 27
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 12
     },
     {
       "sourceName": "arXiv",
@@ -49,6 +49,356 @@
     }
   ],
   "items": [
+    {
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T02:39:54Z",
+      "score": 548,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847856",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T17:17:34Z",
+      "score": 507,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50841026",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T05:00:21Z",
+      "score": 363,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50848787",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T19:11:45Z",
+      "score": 346,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842707",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T18:59:11Z",
+      "score": 201,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842509",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T01:58:35Z",
+      "score": 178,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50847550",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Does YC still accept non-AI startups since most of the hype is all about AI?",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T16:14:23Z",
+      "score": 138,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50840177",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T00:31:36Z",
+      "score": 132,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50846892",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T18:03:56Z",
+      "score": 123,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50841671",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "How to Make Real Pixel Art Games with AI",
+      "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T06:19:26Z",
+      "score": 95,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50849320",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Claude likes to silently change your contracts",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T18:55:46Z",
+      "score": 92,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842439",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "What 490k people told Anthropic they want from AI",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T17:04:23Z",
+      "score": 91,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50840859",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+      "url": "https://whyileftgoogle.ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T14:57:43Z",
+      "score": 88,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50839045",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "CSS Wrapped 2026",
+      "url": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T18:42:38Z",
+      "score": 85,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50842243",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-10T16:47:56Z",
+      "score": 73,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50840628",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-11T08:30:19.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-10T23:29:13.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-10T23:17:18.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T15:05:52.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "url": "https://arxiv.org/abs/2612.15506",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "ChronoRAG-G: Slot-Grounded Temporal Evidence Resolution With Ordered Obligations Over a Graph-Structured Context Corpus",
+      "url": "https://arxiv.org/abs/2612.15511",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "url": "https://arxiv.org/abs/2612.15514",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
+    {
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "url": "https://arxiv.org/abs/2612.15517",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-11T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-11T09:06:53.813Z"
+    },
     {
       "title": "A bill to provide for federal oversight of frontier AI [pdf]",
       "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
@@ -326,280 +676,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-10T14:16:32.142Z"
-    },
-    {
-      "title": "Why are we taking AI executives seriously?",
-      "url": "https://news.ycombinator.com/item?id=50822944",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T14:23:33Z",
-      "score": 676,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50822944",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "url": "https://weightspacelabs.ai/theta/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T14:59:58Z",
-      "score": 387,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50823377",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T17:06:21Z",
-      "score": 159,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50825328",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T14:33:33Z",
-      "score": 107,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50823054",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T18:24:12Z",
-      "score": 85,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50826435",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "url": "https://www.anthropic.com/legal/aup",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-09T06:18:25Z",
-      "score": 55,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50819079",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-09T05:52:48.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-09T04:01:29.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "datasette 0.65.7",
-      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-08T03:34:43.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Datasette release notes to Markdown",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-07T02:22:36.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-09T19:14:53.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-09T17:04:49.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
-      "url": "https://arxiv.org/abs/2612.11759",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings",
-      "url": "https://arxiv.org/abs/2612.11742",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
-      "url": "https://arxiv.org/abs/2612.11765",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation",
-      "url": "https://arxiv.org/abs/2612.11743",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
-      "url": "https://arxiv.org/abs/2612.11766",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents",
-      "url": "https://arxiv.org/abs/2612.11744",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
-      "url": "https://arxiv.org/abs/2612.11771",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization",
-      "url": "https://arxiv.org/abs/2612.11745",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
-      "url": "https://arxiv.org/abs/2612.11820",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
-      "url": "https://arxiv.org/abs/2612.11747",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-09T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-      "sourceName": "Smashing Magazine",
-      "publishedAt": "2026-12-09T11:00:00.000Z",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "33 CSS and UI features Chrome shipped in 2026",
-      "url": "https://frontendfoc.us/issues/770",
-      "sourceName": "Frontend Focus",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
-    },
-    {
-      "title": "React 19 use(): Why 103 Fetch Requests Never Left Suspense",
-      "url": "https://dev.to/shubhradev/react-19-use-why-103-fetch-requests-never-left-suspense-3ld1",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-09T15:39:30Z",
-      "score": 32,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-09T20:36:20.066Z"
     }
   ]
 }
