@@ -25,12 +25,21 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 11, 2026, 9:06 AM UTC · **Last 24 hours:** 58 items
+**Last updated:** Dec 12, 2026, 5:44 AM UTC · **Last 24 hours:** 53 items
 
-## AI (57)
+## AI (51)
 
 ### Hacker News (23)
 
+- [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) · 1910 points · [discussion](https://news.ycombinator.com/item?id=50852005)
+- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) · 1285 points · [discussion](https://news.ycombinator.com/item?id=50857431)
+- [OpenFace – A permanent archive for open-source AI models](https://openface.co/) · 941 points · [discussion](https://news.ycombinator.com/item?id=50850418)
+- [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) · 405 points · [discussion](https://news.ycombinator.com/item?id=50855390)
+- [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 344 points · [discussion](https://news.ycombinator.com/item?id=50859326)
+- [Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning](https://arxiv.org/abs/2509.24372) · 194 points · [discussion](https://news.ycombinator.com/item?id=50855968)
+- [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831) · 171 points
+- [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) · 122 points · [discussion](https://news.ycombinator.com/item?id=50850547)
+- [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/) · 62 points · [discussion](https://news.ycombinator.com/item?id=50860741)
 - [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) · 548 points · [discussion](https://news.ycombinator.com/item?id=50847856)
 - [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/) · 507 points · [discussion](https://news.ycombinator.com/item?id=50841026)
 - [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) · 363 points · [discussion](https://news.ycombinator.com/item?id=50848787)
@@ -45,38 +54,36 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [What 490k people told Anthropic they want from AI](https://institute.anthropic.com/your-thoughts-on-ai/) · 91 points · [discussion](https://news.ycombinator.com/item?id=50840859)
 - [Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement](https://whyileftgoogle.ai/) · 88 points · [discussion](https://news.ycombinator.com/item?id=50839045)
 - [Show HN: Cekura – Benchmarking emotional intelligence in voice AI](https://news.ycombinator.com/item?id=50840628) · 73 points
-- [A bill to provide for federal oversight of frontier AI \[pdf\]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) · 387 points · [discussion](https://news.ycombinator.com/item?id=50833479)
-- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) · 248 points · [discussion](https://news.ycombinator.com/item?id=50828791)
-- [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts) · 150 points · [discussion](https://news.ycombinator.com/item?id=50829443)
-- [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) · 129 points · [discussion](https://news.ycombinator.com/item?id=50837516)
-- [ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting](https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l) · 95 points · [discussion](https://news.ycombinator.com/item?id=50828710)
-- [Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/) · 95 points · [discussion](https://news.ycombinator.com/item?id=50835309)
-- [Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/) · 93 points · [discussion](https://news.ycombinator.com/item?id=50830140)
-- [AI's water use is colossal – scientists are now revealing just how big](https://www.nature.com/articles/d41586-026-04017-8) · 57 points · [discussion](https://news.ycombinator.com/item?id=50824941)
-- [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold) · 53 points · [discussion](https://news.ycombinator.com/item?id=50834275)
 
-### Simon Willison's Weblog (8)
+### Lobsters (1)
 
+- [Why Agentic Coding Feels More Draining Than Manual Coding](https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/) · 0 points · [discussion](https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining)
+
+### Simon Willison's Weblog (6)
+
+- [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)
+- [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)
+- [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)
 - [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)
 - [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)
 - [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)
-- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)
-- [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/)
-- [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/)
-- [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/)
-- [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/)
 
 ### Hugging Face Blog (6)
 
+- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
+- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
 - [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
 - [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
 - [Phonon TTS now speaks 15 languages](https://huggingface.co/blog/phonon-15-languages)
 - [Accelerating Color’s beta development with open models](https://huggingface.co/blog/color-speech)
-- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
-- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office)
 
-### arXiv (20)
+### arXiv (15)
 
+- [AI Goes Mainstream: The Scaling Era and the Rise of Generative AI](https://arxiv.org/abs/2612.15820)
+- [VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](https://arxiv.org/abs/2612.15841)
+- [Personal Agent Market with Verification](https://arxiv.org/abs/2612.15861)
+- [Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty](https://arxiv.org/abs/2612.15896)
+- [Agentic Skill Attribution via Causal Graph Discovery](https://arxiv.org/abs/2612.15898)
 - [Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening](https://arxiv.org/abs/2612.15599)
 - [Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija](https://arxiv.org/abs/2612.15506)
 - [ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification](https://arxiv.org/abs/2612.15625)
@@ -87,34 +94,28 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication](https://arxiv.org/abs/2612.15514)
 - [Harness/Model Co-Design at the Architectural Level via Programmable Latent Context](https://arxiv.org/abs/2612.15697)
 - [Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks](https://arxiv.org/abs/2612.15517)
-- [A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation](https://arxiv.org/abs/2612.13797)
-- [FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval](https://arxiv.org/abs/2612.13750)
-- [Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations](https://arxiv.org/abs/2612.13798)
-- [Large language models' biased associations towards people with HIV](https://arxiv.org/abs/2612.13754)
-- [SDGYM Benchmarking generative relational models for synthetic data generation](https://arxiv.org/abs/2612.13814)
-- [Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs](https://arxiv.org/abs/2612.13755)
-- [Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference](https://arxiv.org/abs/2612.13878)
-- [SeaMem: Structured Evidence Access for Long-Term Agent Memory](https://arxiv.org/abs/2612.13756)
-- [git-signoff: Bringing Human Accountability Back to Agent-Powered Research](https://arxiv.org/abs/2612.13894)
-- [Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models](https://arxiv.org/abs/2612.13889)
 
-## Frontend (1)
+## Frontend (2)
 
 ### Hacker News (1)
 
 - [CSS Wrapped 2026](https://developer.chrome.com/blog/css-wrapped-2026) · 85 points · [discussion](https://news.ycombinator.com/item?id=50842243)
 
+### Smashing Magazine (1)
+
+- [The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences](https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/)
+
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 16 items |
-| Lobsters | ✅ 5 items |
+| Hacker News | ✅ 10 items |
+| Lobsters | ✅ 7 items |
 | Simon Willison's Weblog | ✅ 27 items |
-| Hugging Face Blog | ✅ 12 items |
+| Hugging Face Blog | ✅ 13 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
-| Smashing Magazine | ✅ 2 items |
+| Smashing Magazine | ✅ 3 items |
 | Frontend Focus | ✅ 1 item |
 | DEV Community | ✅ 5 items |
 

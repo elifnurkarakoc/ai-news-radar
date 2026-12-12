@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-12",
+  "items": [
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T12:28:05Z",
+      "score": 1910,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50852005",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T18:57:48Z",
+      "score": 1285,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50857431",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T08:57:01Z",
+      "score": 941,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50850418",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T16:36:22Z",
+      "score": 405,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50855390",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T21:12:51Z",
+      "score": 344,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50859326",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T17:12:56Z",
+      "score": 194,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50855968",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T15:57:15Z",
+      "score": 171,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50854831",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T09:13:04Z",
+      "score": 122,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50850547",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "TensorFlow Enters Maintenance Mode",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T23:26:07Z",
+      "score": 62,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50860741",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+      "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-11T18:53:08.240-06:00",
+      "score": 0,
+      "discussionUrl": "https://lobste.rs/s/fvxrwl/why_agentic_coding_feels_more_draining",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-11T23:52:35.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-11T22:30:41.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-11T21:16:05.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Personal Agent Market with Verification",
+      "url": "https://arxiv.org/abs/2612.15861",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "url": "https://arxiv.org/abs/2612.15896",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-12T05:44:17.694Z"
+    }
+  ]
+}
