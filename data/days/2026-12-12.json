@@ -230,6 +230,78 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-12T05:44:17.694Z"
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T06:09:21Z",
+      "score": 662,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50863065",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T21:57:48.888Z"
+    },
+    {
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T01:34:36Z",
+      "score": 95,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50861666",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T21:57:48.888Z"
+    },
+    {
+      "title": "Ask HN: Why doesn't Anthropic ship a software factory?",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T22:04:24Z",
+      "score": 73,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50859956",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T21:57:48.888Z"
+    },
+    {
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-11T22:36:40Z",
+      "score": 66,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50860283",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T21:57:48.888Z"
+    },
+    {
+      "title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-12T18:43:23Z",
+      "score": 53,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50868206",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-12T21:57:48.888Z"
+    },
+    {
+      "title": "My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?",
+      "url": "https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-12T10:34:36Z",
+      "score": 55,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-12T21:57:48.888Z"
     }
   ]
 }
