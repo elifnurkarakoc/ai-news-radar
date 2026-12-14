@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-14",
+  "items": [
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T01:37:28Z",
+      "score": 428,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50883914",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-13T19:06:06Z",
+      "score": 405,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50879862",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-13T18:47:49Z",
+      "score": 98,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50879674",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-13T23:45:15.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "url": "https://arxiv.org/abs/2612.17398",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "url": "https://arxiv.org/abs/2612.17405",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+      "url": "https://arxiv.org/abs/2612.17349",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "url": "https://arxiv.org/abs/2612.17422",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks",
+      "url": "https://arxiv.org/abs/2612.17467",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "url": "https://arxiv.org/abs/2612.17425",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Millrace: Efficient Pipelined Training for Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.17468",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "url": "https://arxiv.org/abs/2612.17446",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    },
+    {
+      "title": "Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution",
+      "url": "https://arxiv.org/abs/2612.17469",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-14T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-14T07:41:08.129Z"
+    }
+  ]
+}

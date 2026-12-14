@@ -25,43 +25,55 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 13, 2026, 1:10 PM UTC · **Last 24 hours:** 13 items
+**Last updated:** Dec 14, 2026, 7:41 AM UTC · **Last 24 hours:** 22 items
 
-## AI (11)
+## AI (21)
 
-### Hacker News (9)
+### Hacker News (7)
 
+- [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) · 428 points · [discussion](https://news.ycombinator.com/item?id=50883914)
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) · 405 points · [discussion](https://news.ycombinator.com/item?id=50879862)
+- [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud) · 98 points · [discussion](https://news.ycombinator.com/item?id=50879674)
 - [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) · 183 points · [discussion](https://news.ycombinator.com/item?id=50869544)
 - [OpenAI claims a proof of Schanuel's conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) · 120 points · [discussion](https://news.ycombinator.com/item?id=50869920)
 - [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing) · 64 points · [discussion](https://news.ycombinator.com/item?id=50869666)
 - [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50869673)
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) · 662 points · [discussion](https://news.ycombinator.com/item?id=50863065)
-- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/) · 95 points · [discussion](https://news.ycombinator.com/item?id=50861666)
-- [Ask HN: Why doesn't Anthropic ship a software factory?](https://news.ycombinator.com/item?id=50859956) · 73 points
-- [AI is about to bestow income inequality we've never seen before](https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy) · 66 points · [discussion](https://news.ycombinator.com/item?id=50860283)
-- [Anthropic employees using newfound wealth to build sprawling doomsday compounds](https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds) · 53 points · [discussion](https://news.ycombinator.com/item?id=50868206)
 
-### Simon Willison's Weblog (2)
+### Simon Willison's Weblog (4)
 
+- [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 - [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)
 - [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)
 
-## Frontend (2)
+### arXiv (10)
 
-### DEV Community (2)
+- [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem](https://arxiv.org/abs/2612.17398)
+- [The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2](https://arxiv.org/abs/2612.17348)
+- [LLMs as Automated Trading Strategy Generators](https://arxiv.org/abs/2612.17405)
+- [Not All Linguistic Capabilities Degrade Equally Under Quantization](https://arxiv.org/abs/2612.17349)
+- [Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](https://arxiv.org/abs/2612.17422)
+- [DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks](https://arxiv.org/abs/2612.17467)
+- [Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports](https://arxiv.org/abs/2612.17425)
+- [Millrace: Efficient Pipelined Training for Speculative Decoding](https://arxiv.org/abs/2612.17468)
+- [Proof-carrying hypothesis testing: certified statistical inference by AI](https://arxiv.org/abs/2612.17446)
+- [Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution](https://arxiv.org/abs/2612.17469)
+
+## Frontend (1)
+
+### DEV Community (1)
 
 - [🌈 7 𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐂𝐒𝐒 𝐀𝐫𝐭 🎨❤](https://dev.to/startupcafe/7-1g8j) · 55 reactions
-- [My two DEV badges won’t stop fighting 🥺 Which one is YOUR favourite?](https://dev.to/akhourianmolkumar/my-two-dev-badges-wont-stop-fighting-which-one-is-your-favourite-1g3k) · 55 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 5 items |
+| Hacker News | ✅ 3 items |
 | Lobsters | ✅ 5 items |
-| Simon Willison's Weblog | ✅ 25 items |
-| Hugging Face Blog | ✅ 13 items |
-| arXiv | ✅ 0 items |
+| Simon Willison's Weblog | ✅ 23 items |
+| Hugging Face Blog | ✅ 12 items |
+| arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 3 items |
 | Frontend Focus | ✅ 1 item |
