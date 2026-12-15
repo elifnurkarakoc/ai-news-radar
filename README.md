@@ -25,54 +25,60 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 14, 2026, 7:41 AM UTC · **Last 24 hours:** 22 items
+**Last updated:** Dec 15, 2026, 9:58 AM UTC · **Last 24 hours:** 25 items
 
-## AI (21)
+## AI (24)
 
-### Hacker News (7)
+### Hacker News (10)
 
-- [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) · 428 points · [discussion](https://news.ycombinator.com/item?id=50883914)
-- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) · 405 points · [discussion](https://news.ycombinator.com/item?id=50879862)
-- [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading](https://www.air.security/blog-posts/ai-hulud) · 98 points · [discussion](https://news.ycombinator.com/item?id=50879674)
-- [OpenAI reportedly sees major revenue slowdown](https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98) · 183 points · [discussion](https://news.ycombinator.com/item?id=50869544)
-- [OpenAI claims a proof of Schanuel's conjecture \[pdf\]](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) · 120 points · [discussion](https://news.ycombinator.com/item?id=50869920)
-- [Claude Ultra Plan now only 10x Pro](https://claude.com/pricing) · 64 points · [discussion](https://news.ycombinator.com/item?id=50869666)
-- [AI has cracked Russia's doomsday radio, the most famous numbers station](https://100toolkit.com/blog/uvb-76/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50869673)
+- [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates/) · 2157 points · [discussion](https://news.ycombinator.com/item?id=50889013)
+- [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) · 627 points
+- [Gemini Agent](https://gemini.google/overview/agent/) · 533 points · [discussion](https://news.ycombinator.com/item?id=50893169)
+- [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160) · 193 points · [discussion](https://news.ycombinator.com/item?id=50894420)
+- [DeepSeek v4.1 Flash 1214 after an hour of use](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) · 175 points · [discussion](https://news.ycombinator.com/item?id=50890044)
+- [LLM Memory Calculator](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) · 118 points · [discussion](https://news.ycombinator.com/item?id=50891904)
+- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · 105 points · [discussion](https://news.ycombinator.com/item?id=50899093)
+- [DeepSeek-v4.1-Flash-1214 weights are out](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) · 79 points · [discussion](https://news.ycombinator.com/item?id=50888693)
+- [Radio ga ga replaces screens with analog dials and e-ink display for AI audio](https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/) · 72 points · [discussion](https://news.ycombinator.com/item?id=50888828)
+- [Brazil's Nubank will provide an MCP server for AI agents](https://nu-mcp.nubank.com.br/?lang=en) · 53 points · [discussion](https://news.ycombinator.com/item?id=50899739)
 
-### Simon Willison's Weblog (4)
+### Simon Willison's Weblog (3)
 
-- [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)
-- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)
+- [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/)
+- [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/)
+- [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/)
+
+### Hugging Face Blog (1)
+
+- [Programmatic Inference: Compiling Requests into Self-Verifying Programs](https://huggingface.co/blog/ibm-research/programmatic-inference)
 
 ### arXiv (10)
 
-- [Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem](https://arxiv.org/abs/2612.17398)
-- [The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2](https://arxiv.org/abs/2612.17348)
-- [LLMs as Automated Trading Strategy Generators](https://arxiv.org/abs/2612.17405)
-- [Not All Linguistic Capabilities Degrade Equally Under Quantization](https://arxiv.org/abs/2612.17349)
-- [Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards](https://arxiv.org/abs/2612.17422)
-- [DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks](https://arxiv.org/abs/2612.17467)
-- [Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports](https://arxiv.org/abs/2612.17425)
-- [Millrace: Efficient Pipelined Training for Speculative Decoding](https://arxiv.org/abs/2612.17468)
-- [Proof-carrying hypothesis testing: certified statistical inference by AI](https://arxiv.org/abs/2612.17446)
-- [Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution](https://arxiv.org/abs/2612.17469)
+- [Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning](https://arxiv.org/abs/2612.19048)
+- [The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs](https://arxiv.org/abs/2612.19047)
+- [The Last Mile of Model Safety: Targeted Model Repair](https://arxiv.org/abs/2612.19057)
+- [HOJO-ASR Technical Report](https://arxiv.org/abs/2612.19049)
+- [CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?](https://arxiv.org/abs/2612.19067)
+- [Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation](https://arxiv.org/abs/2612.19050)
+- [ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure](https://arxiv.org/abs/2612.19157)
+- [Source inversion: finding sources through internal language-model representations](https://arxiv.org/abs/2612.19088)
+- [Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures](https://arxiv.org/abs/2612.19200)
+- [RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales](https://arxiv.org/abs/2612.19103)
 
 ## Frontend (1)
 
-### DEV Community (1)
+### Hacker News (1)
 
-- [🌈 7 𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐂𝐒𝐒 𝐀𝐫𝐭 🎨❤](https://dev.to/startupcafe/7-1g8j) · 55 reactions
+- [Recalculating How We Use WebAssembly](https://sarah.dev/blog/recalculating-how-we-use-webassembly/) · 119 points · [discussion](https://news.ycombinator.com/item?id=50891531)
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 3 items |
-| Lobsters | ✅ 5 items |
+| Hacker News | ✅ 12 items |
+| Lobsters | ✅ 3 items |
 | Simon Willison's Weblog | ✅ 23 items |
-| Hugging Face Blog | ✅ 12 items |
+| Hugging Face Blog | ✅ 11 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 3 items |

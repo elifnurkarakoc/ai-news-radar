@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-15",
+  "items": [
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T12:40:17Z",
+      "score": 2157,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50889013",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T14:50:12Z",
+      "score": 627,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50890747",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T17:12:31Z",
+      "score": 533,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50893169",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T18:25:33Z",
+      "score": 193,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50894420",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T13:59:18Z",
+      "score": 175,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50890044",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Recalculating How We Use WebAssembly",
+      "url": "https://sarah.dev/blog/recalculating-how-we-use-webassembly/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T15:39:14Z",
+      "score": 119,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50891531",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "LLM Memory Calculator",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T16:01:18Z",
+      "score": 118,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50891904",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-15T00:05:28Z",
+      "score": 105,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899093",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T12:06:02Z",
+      "score": 79,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50888693",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-14T12:20:10Z",
+      "score": 72,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50888828",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-15T01:24:02Z",
+      "score": 53,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50899739",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-14T23:52:55.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-14T23:01:10.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "sqlite-utils 4.4",
+      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-14T22:41:58.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-14T21:49:44.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "url": "https://arxiv.org/abs/2612.19047",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "HOJO-ASR Technical Report",
+      "url": "https://arxiv.org/abs/2612.19049",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+      "url": "https://arxiv.org/abs/2612.19050",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Source inversion: finding sources through internal language-model representations",
+      "url": "https://arxiv.org/abs/2612.19088",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    },
+    {
+      "title": "RuqLM: What Scales in a Small Arabic Language Model? Surface Form and Lexical Diversity Saturate, Entity Persistence Scales",
+      "url": "https://arxiv.org/abs/2612.19103",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-15T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-15T09:58:41.150Z"
+    }
+  ]
+}
