@@ -25,12 +25,22 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 16, 2026, 5:01 PM UTC · **Last 24 hours:** 47 items
+**Last updated:** Dec 16, 2026, 11:56 PM UTC · **Last 24 hours:** 59 items
 
-## AI (40)
+## AI (52)
 
-### Hacker News (16)
+### Hacker News (26)
 
+- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) · 394 points · [discussion](https://news.ycombinator.com/item?id=50921788)
+- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · 339 points · [discussion](https://news.ycombinator.com/item?id=50921804)
+- [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) · 205 points · [discussion](https://news.ycombinator.com/item?id=50922254)
+- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · 202 points · [discussion](https://news.ycombinator.com/item?id=50925298)
+- [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html) · 189 points · [discussion](https://news.ycombinator.com/item?id=50921838)
+- [Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488) · 133 points
+- [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) · 121 points · [discussion](https://news.ycombinator.com/item?id=50924467)
+- [Why I believe Anthropic is not trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy) · 121 points · [discussion](https://news.ycombinator.com/item?id=50922761)
+- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) · 100 points
+- [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano) · 81 points · [discussion](https://news.ycombinator.com/item?id=50922922)
 - [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) · 541 points · [discussion](https://news.ycombinator.com/item?id=50917761)
 - [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · 177 points · [discussion](https://news.ycombinator.com/item?id=50921547)
 - [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/) · 147 points · [discussion](https://news.ycombinator.com/item?id=50921426)
@@ -52,8 +62,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 - [It's Not Wasted Data: Difference in Training Data for Humans vs. AI](https://www.namtao.com/it-s-not-wasted-data) · 6 points · [discussion](https://lobste.rs/s/wpcr2x/it_s_not_wasted_data_difference_training)
 
-### Simon Willison's Weblog (6)
+### Simon Willison's Weblog (8)
 
+- [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)
+- [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/)
 - [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/)
 - [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/)
 - [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/)
@@ -106,10 +118,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 11 items |
+| Hacker News | ✅ 18 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 24 items |
-| Hugging Face Blog | ✅ 15 items |
+| Simon Willison's Weblog | ✅ 23 items |
+| Hugging Face Blog | ✅ 14 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
