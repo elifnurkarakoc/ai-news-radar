@@ -366,6 +366,154 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-16T05:51:33.554Z"
+    },
+    {
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T11:02:32Z",
+      "score": 541,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50917761",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T16:03:28Z",
+      "score": 177,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50921547",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T15:54:59Z",
+      "score": 147,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50921426",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T15:19:06Z",
+      "score": 114,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50920909",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T09:15:56Z",
+      "score": 104,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50916885",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+      "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T01:02:34Z",
+      "score": 84,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50913292",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "OpenAI: Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T13:05:07Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50919046",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-16T05:30:37.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T12:20:44.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "The story of frontend development in 2026",
+      "url": "https://frontendfoc.us/issues/771",
+      "sourceName": "Frontend Focus",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+      "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-16T14:42:37Z",
+      "score": 33,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
+    },
+    {
+      "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+      "url": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-16T14:20:12Z",
+      "score": 27,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-16T17:01:27.032Z"
     }
   ]
 }
