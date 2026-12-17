@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "items": [
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-16T23:02:25Z",
+      "score": 213,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50927560",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step",
+      "url": "https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-16T19:22:23.365-06:00",
+      "score": 0,
+      "discussionUrl": "https://lobste.rs/s/uouzyx/mirotalk_lk_self_hosted_video_meetings_on",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-16T23:54:15.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "url": "https://arxiv.org/abs/2612.25152",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG",
+      "url": "https://arxiv.org/abs/2612.25259",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "url": "https://arxiv.org/abs/2612.25428",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers",
+      "url": "https://arxiv.org/abs/2612.25438",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "url": "https://arxiv.org/abs/2612.25198",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling",
+      "url": "https://arxiv.org/abs/2612.25443",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "url": "https://arxiv.org/abs/2612.25217",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding",
+      "url": "https://arxiv.org/abs/2612.25450",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-16T16:17:54Z",
+      "score": 30,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-17T05:38:21.457Z"
+    }
+  ]
+}
