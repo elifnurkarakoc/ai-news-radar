@@ -146,6 +146,30 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-17T05:38:21.457Z"
+    },
+    {
+      "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T04:20:49Z",
+      "score": 276,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50930674",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-17T12:50:04.673Z"
+    },
+    {
+      "title": "🎄 Merry Christmas in Advance – Pure CSS Art ✨",
+      "url": "https://dev.to/startupcafe/merry-christmas-in-advance-pure-css-art-90c",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-16T07:30:28Z",
+      "score": 62,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-17T12:50:04.673Z"
     }
   ]
 }
