@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 18, 2026, 5:02 AM UTC · **Last 24 hours:** 36 items
+**Last updated:** Dec 18, 2026, 12:29 PM UTC · **Last 24 hours:** 38 items
 
-## AI (32)
+## AI (35)
 
-### Hacker News (11)
+### Hacker News (13)
 
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) · 154 points · [discussion](https://news.ycombinator.com/item?id=50947359)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) · 133 points · [discussion](https://news.ycombinator.com/item?id=50948647)
+- [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) · 51 points · [discussion](https://news.ycombinator.com/item?id=50948271)
 - [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud) · 130 points · [discussion](https://news.ycombinator.com/item?id=50943084)
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50943885)
 - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · 607 points · [discussion](https://news.ycombinator.com/item?id=50940325)
@@ -41,16 +44,16 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day) · 88 points · [discussion](https://news.ycombinator.com/item?id=50935626)
 - [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) · 80 points · [discussion](https://news.ycombinator.com/item?id=50939643)
 - [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) · 276 points · [discussion](https://news.ycombinator.com/item?id=50930674)
-- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) · 213 points · [discussion](https://news.ycombinator.com/item?id=50927560)
 
-### Simon Willison's Weblog (6)
+### Simon Willison's Weblog (7)
 
+- [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)
+- [llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)
 - [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/)
 - [UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)
 - [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)
 - [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
 - [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/)
-- [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)
 
 ### Hugging Face Blog (5)
 
@@ -62,22 +65,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 ### arXiv (10)
 
-- [RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning](https://arxiv.org/abs/2612.25152)
-- [TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG](https://arxiv.org/abs/2612.25259)
-- [Calibrating Agentic LLMs for Clinical Prediction](https://arxiv.org/abs/2612.25160)
-- [CulTURLU: Learning Turkish Culture, Keeping General Skills](https://arxiv.org/abs/2612.25428)
-- [Does Performance on Educational Tasks Depend on LLMs' Math Ability?](https://arxiv.org/abs/2612.25177)
-- [Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers](https://arxiv.org/abs/2612.25438)
-- [A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction](https://arxiv.org/abs/2612.25198)
-- [Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling](https://arxiv.org/abs/2612.25443)
-- [AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics](https://arxiv.org/abs/2612.25217)
-- [When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding](https://arxiv.org/abs/2612.25450)
+- [A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation](https://arxiv.org/abs/2612.27260)
+- [CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG](https://arxiv.org/abs/2612.27273)
+- [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)
+- [MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages](https://arxiv.org/abs/2612.27322)
+- [From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)
+- [Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews](https://arxiv.org/abs/2612.27329)
+- [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)
+- [Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction](https://arxiv.org/abs/2612.27409)
+- [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](https://arxiv.org/abs/2612.27408)
+- [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)
 
-## Frontend (4)
-
-### Lobsters (1)
-
-- [MiroTalk LK: self-hosted video meetings on LiveKit, in TypeScript with no build step](https://dev.to/miroslavpejic85/i-open-sourced-mirotalk-lk-self-hosted-video-meetings-on-livekit-in-strict-typescript-with-no-jm1) · 0 points · [discussion](https://lobste.rs/s/uouzyx/mirotalk_lk_self_hosted_video_meetings_on)
+## Frontend (3)
 
 ### Smashing Magazine (1)
 
@@ -85,20 +84,20 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 ### DEV Community (2)
 
+- [Frontend JavaScript: Hello World](https://dev.to/steve45/frontend-javascript-hello-world-53m5) · 39 reactions
 - [🎄 Merry Christmas in Advance – Pure CSS Art ✨](https://dev.to/startupcafe/merry-christmas-in-advance-pure-css-art-90c) · 62 reactions
-- [Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8) · 30 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 9 items |
+| Hacker News | ✅ 12 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 26 items |
+| Simon Willison's Weblog | ✅ 27 items |
 | Hugging Face Blog | ✅ 11 items |
-| arXiv | ✅ 0 items |
+| arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
-| Smashing Magazine | ✅ 3 items |
+| Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 1 item |
 | DEV Community | ✅ 5 items |
 

@@ -54,6 +54,174 @@
         "ai"
       ],
       "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T05:30:04Z",
+      "score": 154,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T08:44:07Z",
+      "score": 133,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T07:55:04Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50948271",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T08:03:51.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T07:10:13.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "url": "https://arxiv.org/abs/2612.27260",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+      "url": "https://arxiv.org/abs/2612.27273",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Reliable Activation Steering under Sampling",
+      "url": "https://arxiv.org/abs/2612.27282",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+      "url": "https://arxiv.org/abs/2612.27322",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "url": "https://arxiv.org/abs/2612.27320",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+      "url": "https://arxiv.org/abs/2612.27329",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "url": "https://arxiv.org/abs/2612.27331",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+      "url": "https://arxiv.org/abs/2612.27409",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "url": "https://arxiv.org/abs/2612.27408",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
+      "url": "https://arxiv.org/abs/2612.27474",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Frontend JavaScript: Hello World",
+      "url": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-18T05:50:43Z",
+      "score": 39,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-18T12:29:09.699Z"
     }
   ]
 }
