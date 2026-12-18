@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-18",
+  "items": [
+    {
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T21:33:07Z",
+      "score": 130,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T22:30:17Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50943885",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    }
+  ]
+}

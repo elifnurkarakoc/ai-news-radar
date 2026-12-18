@@ -25,12 +25,14 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 17, 2026, 9:57 PM UTC · **Last 24 hours:** 43 items
+**Last updated:** Dec 18, 2026, 5:02 AM UTC · **Last 24 hours:** 36 items
 
-## AI (39)
+## AI (32)
 
-### Hacker News (19)
+### Hacker News (11)
 
+- [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud) · 130 points · [discussion](https://news.ycombinator.com/item?id=50943084)
+- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50943885)
 - [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · 607 points · [discussion](https://news.ycombinator.com/item?id=50940325)
 - [Claude Conjectures](https://www.anthropic.com/conjectures) · 383 points · [discussion](https://news.ycombinator.com/item?id=50938868)
 - [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) · 366 points · [discussion](https://news.ycombinator.com/item?id=50938539)
@@ -40,28 +42,19 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) · 80 points · [discussion](https://news.ycombinator.com/item?id=50939643)
 - [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) · 276 points · [discussion](https://news.ycombinator.com/item?id=50930674)
 - [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) · 213 points · [discussion](https://news.ycombinator.com/item?id=50927560)
-- [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) · 394 points · [discussion](https://news.ycombinator.com/item?id=50921788)
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) · 339 points · [discussion](https://news.ycombinator.com/item?id=50921804)
-- [New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark](https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark) · 205 points · [discussion](https://news.ycombinator.com/item?id=50922254)
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) · 202 points · [discussion](https://news.ycombinator.com/item?id=50925298)
-- [$799-a-month water heater uses two RTX 4090s to heat your shower and run AI](https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html) · 189 points · [discussion](https://news.ycombinator.com/item?id=50921838)
-- [Ask HN: Why is there such glee for AI subsuming humanity?](https://news.ycombinator.com/item?id=50922488) · 133 points
-- [Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) · 121 points · [discussion](https://news.ycombinator.com/item?id=50924467)
-- [Why I believe Anthropic is not trustworthy](https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy) · 121 points · [discussion](https://news.ycombinator.com/item?id=50922761)
-- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) · 100 points
-- [LoomNano: Three tiny transformers you can train from scratch](https://github.com/kaicianflone/LoomNano) · 81 points · [discussion](https://news.ycombinator.com/item?id=50922922)
 
 ### Simon Willison's Weblog (6)
 
+- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/)
+- [UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)
 - [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)
 - [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
 - [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/)
 - [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)
-- [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/)
-- [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/)
 
-### Hugging Face Blog (4)
+### Hugging Face Blog (5)
 
+- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
 - [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
@@ -99,11 +92,11 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 10 items |
+| Hacker News | ✅ 9 items |
 | Lobsters | ✅ 2 items |
 | Simon Willison's Weblog | ✅ 26 items |
-| Hugging Face Blog | ✅ 13 items |
-| arXiv | ✅ 10 items |
+| Hugging Face Blog | ✅ 11 items |
+| arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 3 items |
 | Frontend Focus | ✅ 1 item |

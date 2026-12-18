@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-17T21:57:47.753Z",
+  "generatedAt": "2026-12-18T05:02:02.495Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 9
     },
     {
       "sourceName": "Lobsters",
@@ -20,12 +20,12 @@
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 13
+      "itemCount": 11
     },
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 0
     },
     {
       "sourceName": "React Blog",
@@ -49,6 +49,60 @@
     }
   ],
   "items": [
+    {
+      "title": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T21:33:07Z",
+      "score": 130,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-17T22:30:17Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50943885",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T00:27:27.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-17T22:32:19.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T05:00:13.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T05:02:02.495Z"
+    },
     {
       "title": "Mistral 5 Nano and Flash",
       "url": "https://mistral.ai/news/mistral-5/",
@@ -382,146 +436,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-17T05:38:21.457Z"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T16:22:03Z",
-      "score": 394,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50921788",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T16:23:17Z",
-      "score": 339,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50921804",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T16:53:55Z",
-      "score": 205,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50922254",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T20:07:25Z",
-      "score": 202,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50925298",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T16:24:50Z",
-      "score": 189,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50921838",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "Ask HN: Why is there such glee for AI subsuming humanity?",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T17:10:35Z",
-      "score": 133,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50922488",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T19:15:05Z",
-      "score": 121,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50924467",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "Why I believe Anthropic is not trustworthy",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T17:29:10Z",
-      "score": 121,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50922761",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T23:28:40Z",
-      "score": 100,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50927814",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "LoomNano: Three tiny transformers you can train from scratch",
-      "url": "https://github.com/kaicianflone/LoomNano",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-16T17:40:07Z",
-      "score": 81,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50922922",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "xkcd 3338: Internet Friends",
-      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-16T22:17:40.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
-    },
-    {
-      "title": "California Brown Pelican",
-      "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-16T16:35:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-16T23:56:59.714Z"
     }
   ]
 }
