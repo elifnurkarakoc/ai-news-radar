@@ -25,12 +25,21 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 18, 2026, 12:29 PM UTC · **Last 24 hours:** 38 items
+**Last updated:** Dec 18, 2026, 9:50 PM UTC · **Last 24 hours:** 47 items
 
-## AI (35)
+## AI (45)
 
-### Hacker News (13)
+### Hacker News (21)
 
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · 497 points · [discussion](https://news.ycombinator.com/item?id=50953587)
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · 464 points · [discussion](https://news.ycombinator.com/item?id=50953345)
+- [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) · 344 points · [discussion](https://news.ycombinator.com/item?id=50953208)
+- [I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936) · 120 points · [discussion](https://news.ycombinator.com/item?id=50956920)
+- [Ask HN: What is the point of LICENCE in the AI age?](https://news.ycombinator.com/item?id=50954030) · 99 points
+- [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp) · 91 points · [discussion](https://news.ycombinator.com/item?id=50956530)
+- [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc) · 84 points · [discussion](https://news.ycombinator.com/item?id=50955160)
+- [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium) · 82 points · [discussion](https://news.ycombinator.com/item?id=50953462)
+- [When the U.S. Military Implemented AI, Civilian Deaths Rose](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/) · 68 points · [discussion](https://news.ycombinator.com/item?id=50949205)
 - [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) · 154 points · [discussion](https://news.ycombinator.com/item?id=50947359)
 - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) · 133 points · [discussion](https://news.ycombinator.com/item?id=50948647)
 - [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) · 51 points · [discussion](https://news.ycombinator.com/item?id=50948271)
@@ -43,10 +52,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201) · 124 points · [discussion](https://news.ycombinator.com/item?id=50937281)
 - [If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day) · 88 points · [discussion](https://news.ycombinator.com/item?id=50935626)
 - [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) · 80 points · [discussion](https://news.ycombinator.com/item?id=50939643)
-- [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) · 276 points · [discussion](https://news.ycombinator.com/item?id=50930674)
 
-### Simon Willison's Weblog (7)
+### Simon Willison's Weblog (8)
 
+- [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)
 - [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)
 - [llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)
 - [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/)
@@ -55,8 +64,9 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
 - [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/)
 
-### Hugging Face Blog (5)
+### Hugging Face Blog (6)
 
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
@@ -76,25 +86,24 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](https://arxiv.org/abs/2612.27408)
 - [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)
 
-## Frontend (3)
+## Frontend (2)
 
 ### Smashing Magazine (1)
 
 - [The Accessibility Debt Of Vibe Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/)
 
-### DEV Community (2)
+### DEV Community (1)
 
 - [Frontend JavaScript: Hello World](https://dev.to/steve45/frontend-javascript-hello-world-53m5) · 39 reactions
-- [🎄 Merry Christmas in Advance – Pure CSS Art ✨](https://dev.to/startupcafe/merry-christmas-in-advance-pure-css-art-90c) · 62 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 12 items |
+| Hacker News | ✅ 13 items |
 | Lobsters | ✅ 2 items |
 | Simon Willison's Weblog | ✅ 27 items |
-| Hugging Face Blog | ✅ 11 items |
+| Hugging Face Blog | ✅ 12 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |

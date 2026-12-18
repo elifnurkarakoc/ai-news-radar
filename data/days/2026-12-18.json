@@ -222,6 +222,134 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-18T12:29:09.699Z"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T16:33:12Z",
+      "score": 497,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953587",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T16:15:01Z",
+      "score": 464,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953345",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T16:04:39Z",
+      "score": 344,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953208",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T20:30:37Z",
+      "score": 120,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50956920",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "Ask HN: What is the point of LICENCE in the AI age?",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T16:59:32Z",
+      "score": 99,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50954030",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T19:57:18Z",
+      "score": 91,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50956530",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T18:16:57Z",
+      "score": 84,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50955160",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "Gemini Helium",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T16:24:46Z",
+      "score": 82,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50953462",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T09:50:47Z",
+      "score": 68,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50949205",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T21:31:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
+    },
+    {
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceName": "Hugging Face Blog",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-18T21:50:56.016Z"
     }
   ]
 }
