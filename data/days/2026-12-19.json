@@ -100,6 +100,18 @@
         "ai"
       ],
       "discoveredAt": "2026-12-19T16:54:44.736Z"
+    },
+    {
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T12:36:06Z",
+      "score": 72,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964415",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T21:09:43.283Z"
     }
   ]
 }

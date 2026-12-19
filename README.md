@@ -25,12 +25,13 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 19, 2026, 4:54 PM UTC · **Last 24 hours:** 20 items
+**Last updated:** Dec 19, 2026, 9:09 PM UTC · **Last 24 hours:** 21 items
 
-## AI (20)
+## AI (21)
 
-### Hacker News (14)
+### Hacker News (15)
 
+- [Claude Conjectures copies unpublished results, and presents them as its own](https://twitter.com/Jwestrob/status/2133940936669581496) · 72 points · [discussion](https://news.ycombinator.com/item?id=50964415)
 - [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · 570 points · [discussion](https://news.ycombinator.com/item?id=50965083)
 - [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) · 170 points · [discussion](https://news.ycombinator.com/item?id=50964854)
 - [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) · 170 points · [discussion](https://news.ycombinator.com/item?id=50966598)
@@ -62,8 +63,8 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 9 items |
-| Lobsters | ✅ 2 items |
+| Hacker News | ✅ 6 items |
+| Lobsters | ✅ 1 item |
 | Simon Willison's Weblog | ✅ 29 items |
 | Hugging Face Blog | ✅ 12 items |
 | arXiv | ✅ 0 items |

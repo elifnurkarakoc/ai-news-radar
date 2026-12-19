@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-19T16:54:44.736Z",
+  "generatedAt": "2026-12-19T21:09:43.283Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 9
+      "itemCount": 6
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceName": "Simon Willison's Weblog",
@@ -49,6 +49,18 @@
     }
   ],
   "items": [
+    {
+      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T12:36:06Z",
+      "score": 72,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964415",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T21:09:43.283Z"
+    },
     {
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
