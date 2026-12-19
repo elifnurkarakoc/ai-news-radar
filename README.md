@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 19, 2026, 4:55 AM UTC · **Last 24 hours:** 38 items
+**Last updated:** Dec 19, 2026, 4:54 PM UTC · **Last 24 hours:** 20 items
 
-## AI (37)
+## AI (20)
 
-### Hacker News (16)
+### Hacker News (14)
 
+- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · 570 points · [discussion](https://news.ycombinator.com/item?id=50965083)
+- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) · 170 points · [discussion](https://news.ycombinator.com/item?id=50964854)
+- [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) · 170 points · [discussion](https://news.ycombinator.com/item?id=50966598)
 - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) · 379 points · [discussion](https://news.ycombinator.com/item?id=50958822)
 - [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) · 190 points · [discussion](https://news.ycombinator.com/item?id=50960304)
 - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · 497 points · [discussion](https://news.ycombinator.com/item?id=50953587)
@@ -42,57 +45,28 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc) · 84 points · [discussion](https://news.ycombinator.com/item?id=50955160)
 - [Gemini Helium](https://docs.cloud.google.com/gemini/platform/models/gemini/helium) · 82 points · [discussion](https://news.ycombinator.com/item?id=50953462)
 - [When the U.S. Military Implemented AI, Civilian Deaths Rose](https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/) · 68 points · [discussion](https://news.ycombinator.com/item?id=50949205)
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup) · 154 points · [discussion](https://news.ycombinator.com/item?id=50947359)
-- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) · 133 points · [discussion](https://news.ycombinator.com/item?id=50948647)
-- [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) · 51 points · [discussion](https://news.ycombinator.com/item?id=50948271)
-- [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud) · 130 points · [discussion](https://news.ycombinator.com/item?id=50943084)
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50943885)
 
-### Simon Willison's Weblog (9)
+### Simon Willison's Weblog (5)
 
 - [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)
 - [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)
 - [ijson-pyodide 3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/)
 - [datasette-unsafe-root-for-all 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/)
 - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)
-- [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)
-- [llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)
-- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/)
-- [UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)
 
-### Hugging Face Blog (2)
+### Hugging Face Blog (1)
 
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
-- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
-
-### arXiv (10)
-
-- [A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation](https://arxiv.org/abs/2612.27260)
-- [CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG](https://arxiv.org/abs/2612.27273)
-- [Reliable Activation Steering under Sampling](https://arxiv.org/abs/2612.27282)
-- [MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages](https://arxiv.org/abs/2612.27322)
-- [From Assistants to Coworkers: AI Agents in the Enterprise](https://arxiv.org/abs/2612.27320)
-- [Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews](https://arxiv.org/abs/2612.27329)
-- [Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation](https://arxiv.org/abs/2612.27331)
-- [Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction](https://arxiv.org/abs/2612.27409)
-- [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](https://arxiv.org/abs/2612.27408)
-- [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)
-
-## Frontend (1)
-
-### DEV Community (1)
-
-- [Frontend JavaScript: Hello World](https://dev.to/steve45/frontend-javascript-hello-world-53m5) · 39 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 14 items |
+| Hacker News | ✅ 9 items |
 | Lobsters | ✅ 2 items |
 | Simon Willison's Weblog | ✅ 29 items |
 | Hugging Face Blog | ✅ 12 items |
-| arXiv | ✅ 10 items |
+| arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 1 item |

@@ -64,6 +64,42 @@
         "ai"
       ],
       "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T14:06:24Z",
+      "score": 570,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T16:54:44.736Z"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T13:39:22Z",
+      "score": 170,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T16:54:44.736Z"
+    },
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "score": 170,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T16:54:44.736Z"
     }
   ]
 }

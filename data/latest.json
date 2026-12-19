@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T04:55:08.553Z",
+  "generatedAt": "2026-12-19T16:54:44.736Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 14
+      "itemCount": 9
     },
     {
       "sourceName": "Lobsters",
@@ -25,7 +25,7 @@
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 0
     },
     {
       "sourceName": "React Blog",
@@ -49,6 +49,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T14:06:24Z",
+      "score": 570,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T16:54:44.736Z"
+    },
+    {
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T13:39:22Z",
+      "score": 170,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T16:54:44.736Z"
+    },
+    {
+      "title": "Mitnc – MIT for everyone except Anthropic license",
+      "url": "https://github.com/the-shop/mitnc",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T16:14:51Z",
+      "score": 170,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T16:54:44.736Z"
+    },
     {
       "title": "Three bugs in Anthropic's verified Rattle parser",
       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
@@ -240,228 +276,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-18T21:50:56.016Z"
-    },
-    {
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-18T05:30:04Z",
-      "score": 154,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50947359",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-18T08:44:07Z",
-      "score": 133,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50948647",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "What Should Students of Machine Learning Still Learn?",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-18T07:55:04Z",
-      "score": 51,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50948271",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-18T08:03:51.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "llm-openai-via-codex 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-18T07:10:13.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
-      "url": "https://arxiv.org/abs/2612.27273",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-      "url": "https://arxiv.org/abs/2612.27322",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
-      "url": "https://arxiv.org/abs/2612.27329",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
-      "url": "https://arxiv.org/abs/2612.27409",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
-      "url": "https://arxiv.org/abs/2612.27474",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-18T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "Frontend JavaScript: Hello World",
-      "url": "https://dev.to/steve45/frontend-javascript-hello-world-53m5",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-18T05:50:43Z",
-      "score": 39,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-18T12:29:09.699Z"
-    },
-    {
-      "title": "AI companies said the quiet part out loud",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T21:33:07Z",
-      "score": 130,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50943084",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T05:02:02.495Z"
-    },
-    {
-      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "url": "https://lukstei.com/dsh-plugins/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T22:30:17Z",
-      "score": 55,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50943885",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T05:02:02.495Z"
-    },
-    {
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-18T00:27:27.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T05:02:02.495Z"
-    },
-    {
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-17T22:32:19.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T05:02:02.495Z"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-18T05:00:13.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-18T05:02:02.495Z"
     }
   ]
 }
