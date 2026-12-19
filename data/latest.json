@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T21:50:56.016Z",
+  "generatedAt": "2026-12-19T04:55:08.553Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 13
+      "itemCount": 14
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 27
+      "itemCount": 29
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,70 @@
     }
   ],
   "items": [
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T23:17:24Z",
+      "score": 379,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T01:45:19Z",
+      "score": 190,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T19:58:31.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T19:54:46.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T17:30:39.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T15:33:37.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
     {
       "title": "Gemini Helium",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
@@ -398,170 +462,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-18T05:02:02.495Z"
-    },
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T18:33:57Z",
-      "score": 607,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50940325",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T17:05:34Z",
-      "score": 383,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50938868",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T16:45:43Z",
-      "score": 366,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50938539",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T16:05:10Z",
-      "score": 305,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50937919",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "New Mistral Model",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T15:30:01Z",
-      "score": 124,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50937281",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T13:40:46Z",
-      "score": 88,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50935626",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Mistral 5 Flash",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-17T17:56:25Z",
-      "score": 80,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50939643",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-17T21:14:21.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-17T01:02:01.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-17T00:42:42.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T19:24:18.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T17:52:43.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
-    },
-    {
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "sourceName": "Smashing Magazine",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-17T21:57:47.753Z"
     }
   ]
 }

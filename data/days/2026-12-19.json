@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-19",
+  "items": [
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-18T23:17:24Z",
+      "score": 379,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50958822",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-19T01:45:19Z",
+      "score": 190,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50960304",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T19:58:31.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T19:54:46.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T17:30:39.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    },
+    {
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-18T15:33:37.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-19T04:55:08.553Z"
+    }
+  ]
+}

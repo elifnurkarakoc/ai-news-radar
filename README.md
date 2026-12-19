@@ -25,12 +25,14 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 18, 2026, 9:50 PM UTC · **Last 24 hours:** 47 items
+**Last updated:** Dec 19, 2026, 4:55 AM UTC · **Last 24 hours:** 38 items
 
-## AI (45)
+## AI (37)
 
-### Hacker News (21)
+### Hacker News (16)
 
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) · 379 points · [discussion](https://news.ycombinator.com/item?id=50958822)
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) · 190 points · [discussion](https://news.ycombinator.com/item?id=50960304)
 - [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) · 497 points · [discussion](https://news.ycombinator.com/item?id=50953587)
 - [Anthropic's Rattle Language](https://github.com/anthropics/rattle) · 464 points · [discussion](https://news.ycombinator.com/item?id=50953345)
 - [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2/) · 344 points · [discussion](https://news.ycombinator.com/item?id=50953208)
@@ -45,33 +47,23 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743) · 51 points · [discussion](https://news.ycombinator.com/item?id=50948271)
 - [AI companies said the quiet part out loud](https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud) · 130 points · [discussion](https://news.ycombinator.com/item?id=50943084)
 - [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/) · 55 points · [discussion](https://news.ycombinator.com/item?id=50943885)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) · 607 points · [discussion](https://news.ycombinator.com/item?id=50940325)
-- [Claude Conjectures](https://www.anthropic.com/conjectures) · 383 points · [discussion](https://news.ycombinator.com/item?id=50938868)
-- [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) · 366 points · [discussion](https://news.ycombinator.com/item?id=50938539)
-- [Mistral 5 Flash and Nano](https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7) · 305 points · [discussion](https://news.ycombinator.com/item?id=50937919)
-- [New Mistral Model](https://twitter.com/MistralAI/status/2133584867233268201) · 124 points · [discussion](https://news.ycombinator.com/item?id=50937281)
-- [If AI takes all the jobs, what will people do all day?](https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day) · 88 points · [discussion](https://news.ycombinator.com/item?id=50935626)
-- [Mistral 5 Flash](https://docs.mistral.ai/models/mistral-5-flash) · 80 points · [discussion](https://news.ycombinator.com/item?id=50939643)
 
-### Simon Willison's Weblog (8)
+### Simon Willison's Weblog (9)
 
+- [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)
+- [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)
+- [ijson-pyodide 3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/)
+- [datasette-unsafe-root-for-all 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/)
 - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)
 - [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/)
 - [llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/)
 - [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/)
 - [UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)
-- [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/)
-- [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
-- [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/)
 
-### Hugging Face Blog (6)
+### Hugging Face Blog (2)
 
 - [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
-- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
-- [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
-- [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
 
 ### arXiv (10)
 
@@ -86,11 +78,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](https://arxiv.org/abs/2612.27408)
 - [Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs](https://arxiv.org/abs/2612.27474)
 
-## Frontend (2)
-
-### Smashing Magazine (1)
-
-- [The Accessibility Debt Of Vibe Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/)
+## Frontend (1)
 
 ### DEV Community (1)
 
@@ -100,9 +88,9 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 13 items |
+| Hacker News | ✅ 14 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 27 items |
+| Simon Willison's Weblog | ✅ 29 items |
 | Hugging Face Blog | ✅ 12 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
