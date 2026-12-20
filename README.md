@@ -25,12 +25,14 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 20, 2026, 11:56 AM UTC · **Last 24 hours:** 17 items
+**Last updated:** Dec 20, 2026, 5:10 PM UTC · **Last 24 hours:** 17 items
 
-## AI (16)
+## AI (15)
 
-### Hacker News (13)
+### Hacker News (12)
 
+- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · 951 points · [discussion](https://news.ycombinator.com/item?id=50976255)
+- [Future of AI](https://news.ycombinator.com/item?id=50977135) · 68 points
 - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) · 570 points · [discussion](https://news.ycombinator.com/item?id=50971112)
 - [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/) · 243 points · [discussion](https://news.ycombinator.com/item?id=50970379)
 - [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) · 176 points · [discussion](https://news.ycombinator.com/item?id=50972693)
@@ -41,9 +43,6 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Young people fear AI taking their jobs. Mounting evidence suggests they're right](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/) · 61 points · [discussion](https://news.ycombinator.com/item?id=50969502)
 - [Why Anthropic is in panic now](https://twitter.com/AryehDubois/status/2134304218479788331) · 50 points · [discussion](https://news.ycombinator.com/item?id=50966878)
 - [Claude Conjectures copies unpublished results, and presents them as its own](https://twitter.com/Jwestrob/status/2133940936669581496) · 72 points · [discussion](https://news.ycombinator.com/item?id=50964415)
-- [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) · 570 points · [discussion](https://news.ycombinator.com/item?id=50965083)
-- [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) · 170 points · [discussion](https://news.ycombinator.com/item?id=50964854)
-- [Mitnc – MIT for everyone except Anthropic license](https://github.com/the-shop/mitnc) · 170 points · [discussion](https://news.ycombinator.com/item?id=50966598)
 
 ### Lobsters (1)
 
@@ -54,18 +53,22 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)
 - [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
 
-## Frontend (1)
+## Frontend (2)
 
 ### Hacker News (1)
 
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) · 213 points · [discussion](https://news.ycombinator.com/item?id=50974454)
 
+### DEV Community (1)
+
+- [Frontend JavaScript: Comments](https://dev.to/steve45/frontend-javascript-comments-2620) · 39 reactions
+
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 14 items |
-| Lobsters | ✅ 2 items |
+| Hacker News | ✅ 10 items |
+| Lobsters | ✅ 1 item |
 | Simon Willison's Weblog | ✅ 29 items |
 | Hugging Face Blog | ✅ 12 items |
 | arXiv | ✅ 0 items |

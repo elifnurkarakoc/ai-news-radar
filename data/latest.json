@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-20T11:56:58.068Z",
+  "generatedAt": "2026-12-20T17:10:19.346Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 14
+      "itemCount": 10
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceName": "Simon Willison's Weblog",
@@ -49,6 +49,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T12:37:23Z",
+      "score": 951,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50976255",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-20T17:10:19.346Z"
+    },
+    {
+      "title": "Future of AI",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T14:12:38Z",
+      "score": 68,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50977135",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-20T17:10:19.346Z"
+    },
+    {
+      "title": "Frontend JavaScript: Comments",
+      "url": "https://dev.to/steve45/frontend-javascript-comments-2620",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-19T18:30:00Z",
+      "score": 39,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-20T17:10:19.346Z"
+    },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
       "url": "https://colinhacks.com/essays/typescript-content-mappers",
@@ -212,42 +248,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-19T21:09:43.283Z"
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T14:06:24Z",
-      "score": 570,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50965083",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-19T16:54:44.736Z"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T13:39:22Z",
-      "score": 170,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50964854",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-19T16:54:44.736Z"
-    },
-    {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "url": "https://github.com/the-shop/mitnc",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T16:14:51Z",
-      "score": 170,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50966598",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-19T16:54:44.736Z"
     }
   ]
 }
