@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 20, 2026, 5:10 PM UTC · **Last 24 hours:** 17 items
+**Last updated:** Dec 20, 2026, 9:26 PM UTC · **Last 24 hours:** 19 items
 
-## AI (15)
+## AI (17)
 
-### Hacker News (12)
+### Hacker News (14)
 
+- [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442) · 78 points · [discussion](https://news.ycombinator.com/item?id=50979301)
+- [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles) · 70 points · [discussion](https://news.ycombinator.com/item?id=50980867)
+- [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/) · 64 points · [discussion](https://news.ycombinator.com/item?id=50974465)
 - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · 951 points · [discussion](https://news.ycombinator.com/item?id=50976255)
 - [Future of AI](https://news.ycombinator.com/item?id=50977135) · 68 points
 - [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) · 570 points · [discussion](https://news.ycombinator.com/item?id=50971112)
@@ -42,7 +45,6 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Linux in the Land of LLMs \[video\]](https://www.youtube.com/watch?v=YGoV73qx12c) · 74 points · [discussion](https://news.ycombinator.com/item?id=50966500)
 - [Young people fear AI taking their jobs. Mounting evidence suggests they're right](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/) · 61 points · [discussion](https://news.ycombinator.com/item?id=50969502)
 - [Why Anthropic is in panic now](https://twitter.com/AryehDubois/status/2134304218479788331) · 50 points · [discussion](https://news.ycombinator.com/item?id=50966878)
-- [Claude Conjectures copies unpublished results, and presents them as its own](https://twitter.com/Jwestrob/status/2133940936669581496) · 72 points · [discussion](https://news.ycombinator.com/item?id=50964415)
 
 ### Lobsters (1)
 
@@ -67,7 +69,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 10 items |
+| Hacker News | ✅ 11 items |
 | Lobsters | ✅ 1 item |
 | Simon Willison's Weblog | ✅ 29 items |
 | Hugging Face Blog | ✅ 12 items |

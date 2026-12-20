@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T17:10:19.346Z",
+  "generatedAt": "2026-12-20T21:26:37.671Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 11
     },
     {
       "sourceName": "Lobsters",
@@ -49,6 +49,42 @@
     }
   ],
   "items": [
+    {
+      "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T17:35:58Z",
+      "score": 78,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50979301",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-20T21:26:37.671Z"
+    },
+    {
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T19:52:05Z",
+      "score": 70,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50980867",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-20T21:26:37.671Z"
+    },
+    {
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T07:51:46Z",
+      "score": 64,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50974465",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-20T21:26:37.671Z"
+    },
     {
       "title": "Block Anthropic traffic from your websites",
       "url": "https://github.com/LEXUGE/robotic",
@@ -236,18 +272,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Claude Conjectures copies unpublished results, and presents them as its own",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T12:36:06Z",
-      "score": 72,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50964415",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-19T21:09:43.283Z"
     }
   ]
 }
