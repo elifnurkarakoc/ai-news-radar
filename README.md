@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 21, 2026, 5:15 AM UTC · **Last 24 hours:** 18 items
+**Last updated:** Dec 21, 2026, 2:54 PM UTC · **Last 24 hours:** 29 items
 
-## AI (15)
+## AI (27)
 
-### Hacker News (13)
+### Hacker News (16)
 
+- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) · 814 points · [discussion](https://news.ycombinator.com/item?id=50988103)
+- [OpenAI Voyager announced](https://openai.com/index/voyager/) · 142 points · [discussion](https://news.ycombinator.com/item?id=50990681)
+- [Epic Games Prohibits AI Models to Train on Their Content](https://legal.epicgames.com/epicgames/tos/preview) · 59 points · [discussion](https://news.ycombinator.com/item?id=50988148)
 - [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · 768 points · [discussion](https://news.ycombinator.com/item?id=50983207)
 - [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) · 374 points · [discussion](https://news.ycombinator.com/item?id=50983657)
 - [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) · 343 points · [discussion](https://news.ycombinator.com/item?id=50983734)
@@ -45,19 +48,24 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · 951 points · [discussion](https://news.ycombinator.com/item?id=50976255)
 - [Future of AI](https://news.ycombinator.com/item?id=50977135) · 68 points
 
-### Lobsters (1)
-
-- [I am an administrator, and I have used an LLM to edit and found it good](https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion) · 1 point · [discussion](https://lobste.rs/s/0llafw/i_am_administrator_i_have_used_llm_edit)
-
 ### Simon Willison's Weblog (1)
 
 - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
 
-## Frontend (4)
+### arXiv (10)
 
-### Hacker News (1)
+- [Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)
+- [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567)
+- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)
+- [LLMs Judge You Harshly When You Speak Figuratively](https://arxiv.org/abs/2612.29571)
+- [Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves](https://arxiv.org/abs/2612.29654)
+- [Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood](https://arxiv.org/abs/2612.29610)
+- [Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics](https://arxiv.org/abs/2612.29685)
+- [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724)
+- [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)
+- [Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate](https://arxiv.org/abs/2612.29853)
 
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) · 213 points · [discussion](https://news.ycombinator.com/item?id=50974454)
+## Frontend (3)
 
 ### Simon Willison's Weblog (1)
 
@@ -72,11 +80,11 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 14 items |
+| Hacker News | ✅ 13 items |
 | Lobsters | ✅ 1 item |
 | Simon Willison's Weblog | ✅ 28 items |
 | Hugging Face Blog | ✅ 12 items |
-| arXiv | ✅ 0 items |
+| arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 1 item |

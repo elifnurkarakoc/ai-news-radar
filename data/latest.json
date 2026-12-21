@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T05:15:57.414Z",
+  "generatedAt": "2026-12-21T14:54:56.672Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 14
+      "itemCount": 13
     },
     {
       "sourceName": "Lobsters",
@@ -25,7 +25,7 @@
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 0
+      "itemCount": 10
     },
     {
       "sourceName": "React Blog",
@@ -49,6 +49,142 @@
     }
   ],
   "items": [
+    {
+      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T09:32:34Z",
+      "score": 814,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50988103",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "OpenAI Voyager announced",
+      "url": "https://openai.com/index/voyager/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T13:58:01Z",
+      "score": 142,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T09:38:13Z",
+      "score": 59,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50988148",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
+      "url": "https://arxiv.org/abs/2612.29567",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "url": "https://arxiv.org/abs/2612.29571",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+      "url": "https://arxiv.org/abs/2612.29610",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+      "url": "https://arxiv.org/abs/2612.29724",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
+    {
+      "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
+      "url": "https://arxiv.org/abs/2612.29853",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-21T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T14:54:56.672Z"
+    },
     {
       "title": "Goodbye, Anthropic",
       "url": "https://verne.sh/goodbye-anthropic/",
@@ -239,30 +375,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-20T17:10:19.346Z"
-    },
-    {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T07:48:49Z",
-      "score": 213,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50974454",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-20T11:56:58.068Z"
-    },
-    {
-      "title": "I am an administrator, and I have used an LLM to edit and found it good",
-      "url": "https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion",
-      "sourceName": "Lobsters",
-      "publishedAt": "2026-12-20T05:53:52.253-06:00",
-      "score": 1,
-      "discussionUrl": "https://lobste.rs/s/0llafw/i_am_administrator_i_have_used_llm_edit",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T11:56:58.068Z"
     }
   ]
 }
