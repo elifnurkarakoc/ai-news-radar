@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-21",
+  "items": [
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T23:50:36Z",
+      "score": 768,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "score": 374,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T00:50:08Z",
+      "score": 343,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "score": 263,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:58:31Z",
+      "score": 131,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T03:09:08Z",
+      "score": 118,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:45:19Z",
+      "score": 117,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T22:37:03Z",
+      "score": 71,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-20T22:50:17.000Z",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Flowers Made with CSS Code",
+      "url": "https://dev.to/startupcafe/flowers-made-with-css-code-4b06",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-20T17:45:52Z",
+      "score": 46,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    }
+  ]
+}

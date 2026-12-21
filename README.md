@@ -25,53 +25,56 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 20, 2026, 9:26 PM UTC · **Last 24 hours:** 19 items
+**Last updated:** Dec 21, 2026, 5:15 AM UTC · **Last 24 hours:** 18 items
 
-## AI (17)
+## AI (15)
 
-### Hacker News (14)
+### Hacker News (13)
 
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) · 768 points · [discussion](https://news.ycombinator.com/item?id=50983207)
+- [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) · 374 points · [discussion](https://news.ycombinator.com/item?id=50983657)
+- [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) · 343 points · [discussion](https://news.ycombinator.com/item?id=50983734)
+- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) · 263 points · [discussion](https://news.ycombinator.com/item?id=50984048)
+- [EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) · 131 points · [discussion](https://news.ycombinator.com/item?id=50984235)
+- [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923) · 118 points · [discussion](https://news.ycombinator.com/item?id=50984921)
+- [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) · 117 points · [discussion](https://news.ycombinator.com/item?id=50984133)
+- [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) · 71 points · [discussion](https://news.ycombinator.com/item?id=50982646)
 - [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442) · 78 points · [discussion](https://news.ycombinator.com/item?id=50979301)
 - [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles) · 70 points · [discussion](https://news.ycombinator.com/item?id=50980867)
 - [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/) · 64 points · [discussion](https://news.ycombinator.com/item?id=50974465)
 - [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · 951 points · [discussion](https://news.ycombinator.com/item?id=50976255)
 - [Future of AI](https://news.ycombinator.com/item?id=50977135) · 68 points
-- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) · 570 points · [discussion](https://news.ycombinator.com/item?id=50971112)
-- [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/) · 243 points · [discussion](https://news.ycombinator.com/item?id=50970379)
-- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/) · 176 points · [discussion](https://news.ycombinator.com/item?id=50972693)
-- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) · 85 points · [discussion](https://news.ycombinator.com/item?id=50972876)
-- [OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ](https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026) · 83 points · [discussion](https://news.ycombinator.com/item?id=50972351)
-- [Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks](https://www.manifold.security/blog/chicane-open-source-web-decoy) · 76 points · [discussion](https://news.ycombinator.com/item?id=50967788)
-- [Linux in the Land of LLMs \[video\]](https://www.youtube.com/watch?v=YGoV73qx12c) · 74 points · [discussion](https://news.ycombinator.com/item?id=50966500)
-- [Young people fear AI taking their jobs. Mounting evidence suggests they're right](https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/) · 61 points · [discussion](https://news.ycombinator.com/item?id=50969502)
-- [Why Anthropic is in panic now](https://twitter.com/AryehDubois/status/2134304218479788331) · 50 points · [discussion](https://news.ycombinator.com/item?id=50966878)
 
 ### Lobsters (1)
 
 - [I am an administrator, and I have used an LLM to edit and found it good](https://en.wikipedia.org/wiki/Wikipedia:Wikipedia_Signpost/2026-12-17/Opinion) · 1 point · [discussion](https://lobste.rs/s/0llafw/i_am_administrator_i_have_used_llm_edit)
 
-### Simon Willison's Weblog (2)
+### Simon Willison's Weblog (1)
 
-- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)
-- [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)
+- [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
 
-## Frontend (2)
+## Frontend (4)
 
 ### Hacker News (1)
 
 - [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) · 213 points · [discussion](https://news.ycombinator.com/item?id=50974454)
 
-### DEV Community (1)
+### Simon Willison's Weblog (1)
 
+- [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
+
+### DEV Community (2)
+
+- [Flowers Made with CSS Code](https://dev.to/startupcafe/flowers-made-with-css-code-4b06) · 46 reactions
 - [Frontend JavaScript: Comments](https://dev.to/steve45/frontend-javascript-comments-2620) · 39 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 11 items |
+| Hacker News | ✅ 14 items |
 | Lobsters | ✅ 1 item |
-| Simon Willison's Weblog | ✅ 29 items |
+| Simon Willison's Weblog | ✅ 28 items |
 | Hugging Face Blog | ✅ 12 items |
 | arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |

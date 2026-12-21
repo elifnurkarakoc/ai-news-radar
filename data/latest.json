@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-20T21:26:37.671Z",
+  "generatedAt": "2026-12-21T05:15:57.414Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 11
+      "itemCount": 14
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 29
+      "itemCount": 28
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,125 @@
     }
   ],
   "items": [
+    {
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T23:50:36Z",
+      "score": 768,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T00:41:17Z",
+      "score": 374,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T00:50:08Z",
+      "score": 343,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:30:52Z",
+      "score": 263,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:58:31Z",
+      "score": 131,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T03:09:08Z",
+      "score": 118,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T01:45:19Z",
+      "score": 117,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-20T22:37:03Z",
+      "score": 71,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-20T22:50:17.000Z",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
+    {
+      "title": "Flowers Made with CSS Code",
+      "url": "https://dev.to/startupcafe/flowers-made-with-css-code-4b06",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-20T17:45:52Z",
+      "score": 46,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-21T05:15:57.414Z"
+    },
     {
       "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
       "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
@@ -144,134 +263,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-20T11:56:58.068Z"
-    },
-    {
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T22:47:07Z",
-      "score": 570,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50971112",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Cancel Claude and Keep AI Research Open",
-      "url": "https://dumpclaude.com/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T21:29:21Z",
-      "score": 243,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50970379",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Claudnt: A chatbot that refuses every request",
-      "url": "https://www.daniellitt.com/research-preview/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T02:16:33Z",
-      "score": 176,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50972693",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T02:44:21Z",
-      "score": 85,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50972876",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T01:22:26Z",
-      "score": 83,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50972351",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T17:41:33Z",
-      "score": 76,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50967788",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Linux in the Land of LLMs [video]",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T16:08:32Z",
-      "score": 74,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50966500",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Young people fear AI taking their jobs. Mounting evidence suggests they're right",
-      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T20:04:52Z",
-      "score": 61,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50969502",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Why Anthropic is in panic now",
-      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-19T16:39:31Z",
-      "score": 50,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50966878",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-19T23:56:01.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
-    },
-    {
-      "title": "Quoting Maciej Cegłowski",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-19T21:53:24.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-20T04:44:18.921Z"
     }
   ]
 }
