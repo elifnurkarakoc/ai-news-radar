@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-22T00:23:10.237Z",
+  "generatedAt": "2026-12-22T13:51:08.964Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 14
+      "itemCount": 19
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceName": "Simon Willison's Weblog",
@@ -35,7 +35,7 @@
     {
       "sourceName": "Smashing Magazine",
       "succeeded": true,
-      "itemCount": 2
+      "itemCount": 1
     },
     {
       "sourceName": "Frontend Focus",
@@ -49,6 +49,250 @@
     }
   ],
   "items": [
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T06:05:14Z",
+      "score": 1023,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T02:18:16Z",
+      "score": 871,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T07:34:38Z",
+      "score": 704,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T07:21:28Z",
+      "score": 640,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T09:36:14Z",
+      "score": 630,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T02:25:42Z",
+      "score": 614,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Sitting Congress members have ties to Anthropic",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T03:33:41Z",
+      "score": 264,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T03:39:25Z",
+      "score": 107,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T22:56:11Z",
+      "score": 101,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T01:24:01Z",
+      "score": 56,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51000342",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-21T20:35:49Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=50996897",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-22T04:13:44.080-06:00",
+      "score": 3,
+      "discussionUrl": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+      "url": "https://arxiv.org/abs/2612.31364",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
+      "url": "https://arxiv.org/abs/2612.31549",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+      "url": "https://arxiv.org/abs/2612.31382",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
+      "url": "https://arxiv.org/abs/2612.31572",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+      "url": "https://arxiv.org/abs/2612.31455",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
+      "url": "https://arxiv.org/abs/2612.31590",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+      "url": "https://arxiv.org/abs/2612.31466",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.31614",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Directed open-endedness: a framework for inhabitable stories",
+      "url": "https://arxiv.org/abs/2612.31511",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+      "url": "https://arxiv.org/abs/2612.31619",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-22T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
     {
       "title": "I hope Anthropic don’t bring an end to our luck",
       "url": "https://simmsreeve.com/blog/lucky/",
@@ -306,125 +550,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Goodbye, Anthropic",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T23:50:36Z",
-      "score": 768,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50983207",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T00:41:17Z",
-      "score": 374,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50983657",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "Anthropic's developer backlash has officially broken a GitHub record",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T00:50:08Z",
-      "score": 343,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50983734",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T01:30:52Z",
-      "score": 263,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50984048",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
-      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T01:58:31Z",
-      "score": 131,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50984235",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "Anthropic designed Rattle to prevent ML research",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T03:09:08Z",
-      "score": 118,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50984921",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T01:45:19Z",
-      "score": 117,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50984133",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-20T22:37:03Z",
-      "score": 71,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50982646",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
-      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-20T22:50:17.000Z",
-      "topics": [
-        "ai",
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
-    },
-    {
-      "title": "Flowers Made with CSS Code",
-      "url": "https://dev.to/startupcafe/flowers-made-with-css-code-4b06",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-20T17:45:52Z",
-      "score": 46,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-21T05:15:57.414Z"
     }
   ]
 }
