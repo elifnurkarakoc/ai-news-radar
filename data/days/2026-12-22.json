@@ -366,6 +366,221 @@
         "ai"
       ],
       "discoveredAt": "2026-12-22T13:51:08.964Z"
+    },
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T15:58:09Z",
+      "score": 1163,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T17:21:32Z",
+      "score": 599,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T18:13:58Z",
+      "score": 456,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "score": 231,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T17:56:45Z",
+      "score": 230,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T19:28:08Z",
+      "score": 177,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T21:02:33Z",
+      "score": 164,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T19:47:35Z",
+      "score": 138,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T19:56:29Z",
+      "score": 112,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T11:50:33Z",
+      "score": 94,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51005287",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T15:33:22Z",
+      "score": 78,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008187",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T14:13:17Z",
+      "score": 73,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51006986",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Does software architecture still matter when AI writes all the code?",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T10:00:52Z",
+      "score": 58,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51004292",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T15:18:47Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51007925",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-22T04:59:44.279-06:00",
+      "score": 40,
+      "discussionUrl": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Designing AI Recommendations Users Can Own",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄",
+      "url": "https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-16T16:18:34Z",
+      "score": 26,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Next.js vs React: Rendering, Routing & Data Fetching Compared",
+      "url": "https://dev.to/wpwebinfotech/nextjs-vs-react-rendering-routing-data-fetching-compared-4gjb",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-22T09:04:04Z",
+      "score": 17,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T13:51:08.964Z",
+  "generatedAt": "2026-12-22T22:56:02.910Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 19
+      "itemCount": 25
     },
     {
       "sourceName": "Lobsters",
@@ -15,12 +15,12 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 28
+      "itemCount": 25
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 11
+      "itemCount": 9
     },
     {
       "sourceName": "arXiv",
@@ -35,7 +35,7 @@
     {
       "sourceName": "Smashing Magazine",
       "succeeded": true,
-      "itemCount": 1
+      "itemCount": 2
     },
     {
       "sourceName": "Frontend Focus",
@@ -49,6 +49,221 @@
     }
   ],
   "items": [
+    {
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T15:58:09Z",
+      "score": 1163,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008586",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T17:21:32Z",
+      "score": 599,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51009951",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Ask HN: Are you going to stop using Claude at work?",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T18:13:58Z",
+      "score": 456,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010756",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T18:00:00Z",
+      "score": 231,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010557",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T17:56:45Z",
+      "score": 230,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51010508",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "I do not consent to be governed by AI corporations",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T19:28:08Z",
+      "score": 177,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51011848",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "AI is worse for the climate than previously known",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T21:02:33Z",
+      "score": 164,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51013474",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T19:47:35Z",
+      "score": 138,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012173",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Anthropic's Crypto-Notes",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T19:56:29Z",
+      "score": 112,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51012335",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "A Language Model Built by Hand",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T11:50:33Z",
+      "score": 94,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51005287",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T15:33:22Z",
+      "score": 78,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51008187",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Please Stop Talking to Me with AI",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T14:13:17Z",
+      "score": 73,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51006986",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Does software architecture still matter when AI writes all the code?",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T10:00:52Z",
+      "score": 58,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51004292",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Andrej Karpathy has deleted his post announcing he joined Anthropic",
+      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T15:18:47Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51007925",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-22T04:59:44.279-06:00",
+      "score": 40,
+      "discussionUrl": "https://lobste.rs/s/azcrgi/ai_programming_languages_theory",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Designing AI Recommendations Users Can Own",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄",
+      "url": "https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-16T16:18:34Z",
+      "score": 26,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
+    {
+      "title": "Next.js vs React: Rendering, Routing & Data Fetching Compared",
+      "url": "https://dev.to/wpwebinfotech/nextjs-vs-react-rendering-routing-data-fetching-compared-4gjb",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-22T09:04:04Z",
+      "score": 17,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-22T22:56:02.910Z"
+    },
     {
       "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
       "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
@@ -414,142 +629,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T09:32:34Z",
-      "score": 814,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50988103",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "OpenAI Voyager announced",
-      "url": "https://openai.com/index/voyager/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T13:58:01Z",
-      "score": 142,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50990681",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Epic Games Prohibits AI Models to Train on Their Content",
-      "url": "https://legal.epicgames.com/epicgames/tos/preview",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T09:38:13Z",
-      "score": 59,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50988148",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "TriAD: A Tri-Mode Autoregressive-Diffusion Language Model",
-      "url": "https://arxiv.org/abs/2612.29567",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "LLMs Judge You Harshly When You Speak Figuratively",
-      "url": "https://arxiv.org/abs/2612.29571",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "url": "https://arxiv.org/abs/2612.29654",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
-      "url": "https://arxiv.org/abs/2612.29610",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "url": "https://arxiv.org/abs/2612.29685",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
-      "url": "https://arxiv.org/abs/2612.29724",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "url": "https://arxiv.org/abs/2612.29693",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
-    },
-    {
-      "title": "Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate",
-      "url": "https://arxiv.org/abs/2612.29853",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-21T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-21T14:54:56.672Z"
     }
   ]
 }

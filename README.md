@@ -25,12 +25,26 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 22, 2026, 1:51 PM UTC · **Last 24 hours:** 46 items
+**Last updated:** Dec 22, 2026, 10:56 PM UTC · **Last 24 hours:** 51 items
 
-## AI (46)
+## AI (49)
 
-### Hacker News (20)
+### Hacker News (31)
 
+- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · 1163 points · [discussion](https://news.ycombinator.com/item?id=51008586)
+- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) · 599 points · [discussion](https://news.ycombinator.com/item?id=51009951)
+- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) · 456 points
+- [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557) · 231 points
+- [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) · 230 points · [discussion](https://news.ycombinator.com/item?id=51010508)
+- [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) · 177 points · [discussion](https://news.ycombinator.com/item?id=51011848)
+- [AI is worse for the climate than previously known](https://skepticalscience.com/ai-worse-for-climate.html) · 164 points · [discussion](https://news.ycombinator.com/item?id=51013474)
+- [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) · 138 points · [discussion](https://news.ycombinator.com/item?id=51012173)
+- [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes) · 112 points · [discussion](https://news.ycombinator.com/item?id=51012335)
+- [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model) · 94 points · [discussion](https://news.ycombinator.com/item?id=51005287)
+- [US hospitals are pushing AI. Nurses say it makes everything worse](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns) · 78 points · [discussion](https://news.ycombinator.com/item?id=51008187)
+- [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/) · 73 points · [discussion](https://news.ycombinator.com/item?id=51006986)
+- [Does software architecture still matter when AI writes all the code?](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code) · 58 points · [discussion](https://news.ycombinator.com/item?id=51004292)
+- [Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608) · 54 points · [discussion](https://news.ycombinator.com/item?id=51007925)
 - [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · 1023 points · [discussion](https://news.ycombinator.com/item?id=51002442)
 - [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · 871 points · [discussion](https://news.ycombinator.com/item?id=51000839)
 - [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) · 704 points
@@ -48,12 +62,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) · 318 points · [discussion](https://news.ycombinator.com/item?id=50996047)
 - [Claude Opus 5.6 and Claude Sonnet 5.6 System Card \[pdf\]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · 175 points · [discussion](https://news.ycombinator.com/item?id=50995436)
 - [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds) · 67 points · [discussion](https://news.ycombinator.com/item?id=50993159)
-- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) · 814 points · [discussion](https://news.ycombinator.com/item?id=50988103)
-- [OpenAI Voyager announced](https://openai.com/index/voyager/) · 142 points · [discussion](https://news.ycombinator.com/item?id=50990681)
-- [Epic Games Prohibits AI Models to Train on Their Content](https://legal.epicgames.com/epicgames/tos/preview) · 59 points · [discussion](https://news.ycombinator.com/item?id=50988148)
 
-### Lobsters (1)
+### Lobsters (2)
 
+- [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) · 40 points · [discussion](https://lobste.rs/s/azcrgi/ai_programming_languages_theory)
 - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) · 3 points · [discussion](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives)
 
 ### Simon Willison's Weblog (3)
@@ -67,7 +79,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
 
-### arXiv (20)
+### arXiv (10)
 
 - [AI-resistance of materials science: the ch\\^ateau fort in the AI era](https://arxiv.org/abs/2612.31364)
 - [Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents](https://arxiv.org/abs/2612.31549)
@@ -79,28 +91,33 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models](https://arxiv.org/abs/2612.31614)
 - [Directed open-endedness: a framework for inhabitable stories](https://arxiv.org/abs/2612.31511)
 - [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](https://arxiv.org/abs/2612.31619)
-- [Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)
-- [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567)
-- [NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)
-- [LLMs Judge You Harshly When You Speak Figuratively](https://arxiv.org/abs/2612.29571)
-- [Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves](https://arxiv.org/abs/2612.29654)
-- [Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood](https://arxiv.org/abs/2612.29610)
-- [Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics](https://arxiv.org/abs/2612.29685)
-- [Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy](https://arxiv.org/abs/2612.29724)
-- [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)
-- [Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate](https://arxiv.org/abs/2612.29853)
+
+### Smashing Magazine (1)
+
+- [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
+
+## Frontend (3)
+
+### Smashing Magazine (1)
+
+- [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
+
+### DEV Community (2)
+
+- [Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄](https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502) · 26 reactions
+- [Next.js vs React: Rendering, Routing & Data Fetching Compared](https://dev.to/wpwebinfotech/nextjs-vs-react-rendering-routing-data-fetching-compared-4gjb) · 17 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 19 items |
+| Hacker News | ✅ 25 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 28 items |
-| Hugging Face Blog | ✅ 11 items |
+| Simon Willison's Weblog | ✅ 25 items |
+| Hugging Face Blog | ✅ 9 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
-| Smashing Magazine | ✅ 1 item |
+| Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 1 item |
 | DEV Community | ✅ 5 items |
 
