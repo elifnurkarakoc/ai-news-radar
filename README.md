@@ -25,12 +25,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 21, 2026, 2:54 PM UTC · **Last 24 hours:** 29 items
+**Last updated:** Dec 22, 2026, 12:23 AM UTC · **Last 24 hours:** 34 items
 
-## AI (27)
+## AI (33)
 
-### Hacker News (16)
+### Hacker News (17)
 
+- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) · 857 points · [discussion](https://news.ycombinator.com/item?id=50991352)
+- [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) · 394 points · [discussion](https://news.ycombinator.com/item?id=50994725)
+- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) · 320 points · [discussion](https://news.ycombinator.com/item?id=50990663)
+- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) · 318 points · [discussion](https://news.ycombinator.com/item?id=50996047)
+- [Claude Opus 5.6 and Claude Sonnet 5.6 System Card \[pdf\]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · 175 points · [discussion](https://news.ycombinator.com/item?id=50995436)
+- [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds) · 67 points · [discussion](https://news.ycombinator.com/item?id=50993159)
 - [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739) · 814 points · [discussion](https://news.ycombinator.com/item?id=50988103)
 - [OpenAI Voyager announced](https://openai.com/index/voyager/) · 142 points · [discussion](https://news.ycombinator.com/item?id=50990681)
 - [Epic Games Prohibits AI Models to Train on Their Content](https://legal.epicgames.com/epicgames/tos/preview) · 59 points · [discussion](https://news.ycombinator.com/item?id=50988148)
@@ -42,15 +48,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923) · 118 points · [discussion](https://news.ycombinator.com/item?id=50984921)
 - [OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/) · 117 points · [discussion](https://news.ycombinator.com/item?id=50984133)
 - [Mixture-of-Loops Transformer](https://arxiv.org/abs/2611.34923) · 71 points · [discussion](https://news.ycombinator.com/item?id=50982646)
-- [Rozz Games quits the game industry after someone used ChatGPT to clone his game](https://twitter.com/IndieGameJoe/status/2134655237818294442) · 78 points · [discussion](https://news.ycombinator.com/item?id=50979301)
-- [I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles) · 70 points · [discussion](https://news.ycombinator.com/item?id=50980867)
-- [Can Archives Remain Open in the Age of AI?](https://publicseminar.org/2026/12/archives-in-the-age-of-ai/) · 64 points · [discussion](https://news.ycombinator.com/item?id=50974465)
-- [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) · 951 points · [discussion](https://news.ycombinator.com/item?id=50976255)
-- [Future of AI](https://news.ycombinator.com/item?id=50977135) · 68 points
 
-### Simon Willison's Weblog (1)
+### Simon Willison's Weblog (4)
 
+- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+- [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)
 - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
+
+### Hugging Face Blog (2)
+
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
 
 ### arXiv (10)
 
@@ -65,25 +74,24 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval](https://arxiv.org/abs/2612.29693)
 - [Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate](https://arxiv.org/abs/2612.29853)
 
-## Frontend (3)
+## Frontend (2)
 
 ### Simon Willison's Weblog (1)
 
 - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)
 
-### DEV Community (2)
+### DEV Community (1)
 
 - [Flowers Made with CSS Code](https://dev.to/startupcafe/flowers-made-with-css-code-4b06) · 46 reactions
-- [Frontend JavaScript: Comments](https://dev.to/steve45/frontend-javascript-comments-2620) · 39 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 13 items |
+| Hacker News | ✅ 14 items |
 | Lobsters | ✅ 1 item |
 | Simon Willison's Weblog | ✅ 28 items |
-| Hugging Face Blog | ✅ 12 items |
+| Hugging Face Blog | ✅ 11 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
