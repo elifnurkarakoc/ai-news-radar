@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T22:56:02.910Z",
+  "generatedAt": "2026-12-23T05:48:54.740Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 25
+      "itemCount": 24
     },
     {
       "sourceName": "Lobsters",
@@ -15,17 +15,17 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 25
+      "itemCount": 27
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 9
+      "itemCount": 8
     },
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 10
+      "itemCount": 0
     },
     {
       "sourceName": "React Blog",
@@ -40,15 +40,137 @@
     {
       "sourceName": "Frontend Focus",
       "succeeded": true,
-      "itemCount": 1
+      "itemCount": 0
     },
     {
       "sourceName": "DEV Community",
       "succeeded": true,
-      "itemCount": 5
+      "itemCount": 4
     }
   ],
   "items": [
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T00:28:03Z",
+      "score": 322,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51016411",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T22:02:33Z",
+      "score": 229,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51014479",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "Ask HN: AI Labs, are there adults in the room?",
+      "url": "https://news.ycombinator.com/item?id=51017485",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T02:26:06Z",
+      "score": 71,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51017485",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T22:40:46Z",
+      "score": 68,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51015090",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "Making AI represent knowledge more accurately using less space",
+      "url": "https://arxiv.org/abs/2612.32595",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T21:20:14Z",
+      "score": 65,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51013783",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+      "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-22T21:31:13Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51013961",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
+    {
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-21T04:55:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T05:48:54.740Z"
+    },
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
@@ -507,128 +629,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T14:47:45Z",
-      "score": 857,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50991352",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Claude sabotaged latest Strata release?",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T18:40:23Z",
-      "score": 394,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50994725",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T13:56:21Z",
-      "score": 320,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50990663",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T19:52:37Z",
-      "score": 318,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50996047",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T19:20:53Z",
-      "score": 175,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50995436",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
-      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T16:49:21Z",
-      "score": 67,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50993159",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Quoting Artificial Analysis",
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-21T23:59:32.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-21T23:47:39.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-21T20:27:51.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-21T18:12:39.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
-    },
-    {
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-21T17:08:49.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T00:23:10.237Z"
     }
   ]
 }

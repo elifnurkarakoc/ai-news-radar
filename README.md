@@ -25,12 +25,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 22, 2026, 10:56 PM UTC · **Last 24 hours:** 51 items
+**Last updated:** Dec 23, 2026, 5:48 AM UTC · **Last 24 hours:** 51 items
 
 ## AI (49)
 
 ### Hacker News (31)
 
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) · 322 points
+- [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) · 229 points · [discussion](https://news.ycombinator.com/item?id=51014479)
+- [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485) · 71 points
+- [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) · 68 points · [discussion](https://news.ycombinator.com/item?id=51015090)
+- [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595) · 65 points · [discussion](https://news.ycombinator.com/item?id=51013783)
+- [Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein](https://twitter.com/VaibhavLab/status/2134883562709303615) · 55 points · [discussion](https://news.ycombinator.com/item?id=51013961)
 - [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · 1163 points · [discussion](https://news.ycombinator.com/item?id=51008586)
 - [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) · 599 points · [discussion](https://news.ycombinator.com/item?id=51009951)
 - [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) · 456 points
@@ -56,28 +62,19 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html) · 101 points · [discussion](https://news.ycombinator.com/item?id=50998800)
 - [With models later than Claude 5.5, structured outputs might never match schema](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches) · 56 points · [discussion](https://news.ycombinator.com/item?id=51000342)
 - [Anthropic Just Exposed the Whole AI Shitshow \[video\]](https://www.youtube.com/watch?v=-x8V1sE9WLc) · 51 points · [discussion](https://news.ycombinator.com/item?id=50996897)
-- [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky/) · 857 points · [discussion](https://news.ycombinator.com/item?id=50991352)
-- [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) · 394 points · [discussion](https://news.ycombinator.com/item?id=50994725)
-- [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics/) · 320 points · [discussion](https://news.ycombinator.com/item?id=50990663)
-- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) · 318 points · [discussion](https://news.ycombinator.com/item?id=50996047)
-- [Claude Opus 5.6 and Claude Sonnet 5.6 System Card \[pdf\]](https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf) · 175 points · [discussion](https://news.ycombinator.com/item?id=50995436)
-- [Japan favoured by AI models when tested on open-ended cultural questions](https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds) · 67 points · [discussion](https://news.ycombinator.com/item?id=50993159)
 
 ### Lobsters (2)
 
 - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) · 40 points · [discussion](https://lobste.rs/s/azcrgi/ai_programming_languages_theory)
 - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) · 3 points · [discussion](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives)
 
-### Simon Willison's Weblog (3)
+### Simon Willison's Weblog (5)
 
-- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)
-- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
-- [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/)
-
-### Hugging Face Blog (2)
-
-- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2)
-- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck)
+- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/)
+- [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)
+- [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)
+- [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
+- [Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)
 
 ### arXiv (10)
 
@@ -111,15 +108,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 25 items |
+| Hacker News | ✅ 24 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 25 items |
-| Hugging Face Blog | ✅ 9 items |
-| arXiv | ✅ 10 items |
+| Simon Willison's Weblog | ✅ 27 items |
+| Hugging Face Blog | ✅ 8 items |
+| arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
-| Frontend Focus | ✅ 1 item |
-| DEV Community | ✅ 5 items |
+| Frontend Focus | ✅ 0 items |
+| DEV Community | ✅ 4 items |
 
 ## Setup
 
