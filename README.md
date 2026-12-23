@@ -25,12 +25,25 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 23, 2026, 1:33 PM UTC · **Last 24 hours:** 67 items
+**Last updated:** Dec 23, 2026, 10:48 PM UTC · **Last 24 hours:** 61 items
 
-## AI (65)
+## AI (56)
 
-### Hacker News (36)
+### Hacker News (38)
 
+- [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) · 564 points · [discussion](https://news.ycombinator.com/item?id=51022703)
+- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) · 287 points · [discussion](https://news.ycombinator.com/item?id=51022963)
+- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) · 283 points · [discussion](https://news.ycombinator.com/item?id=51026332)
+- [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) · 234 points
+- [Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030) · 231 points
+- [The great AI freakout is coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/) · 164 points · [discussion](https://news.ycombinator.com/item?id=51022760)
+- [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/) · 127 points · [discussion](https://news.ycombinator.com/item?id=51027369)
+- [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) · 108 points · [discussion](https://news.ycombinator.com/item?id=51022452)
+- [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085) · 90 points
+- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) · 79 points · [discussion](https://news.ycombinator.com/item?id=51028083)
+- [No human or AI has collected our security bounty yet](https://blog.okturtles.org/2026/12/chelonia-bounty/) · 62 points · [discussion](https://news.ycombinator.com/item?id=51026753)
+- [Anthropic's "shadow company" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/) · 62 points · [discussion](https://news.ycombinator.com/item?id=51028795)
+- [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings) · 57 points · [discussion](https://news.ycombinator.com/item?id=51027798)
 - [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) · 719 points
 - [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) · 225 points
 - [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · 159 points · [discussion](https://news.ycombinator.com/item?id=51019266)
@@ -56,22 +69,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/) · 73 points · [discussion](https://news.ycombinator.com/item?id=51006986)
 - [Does software architecture still matter when AI writes all the code?](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code) · 58 points · [discussion](https://news.ycombinator.com/item?id=51004292)
 - [Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608) · 54 points · [discussion](https://news.ycombinator.com/item?id=51007925)
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27) · 1023 points · [discussion](https://news.ycombinator.com/item?id=51002442)
-- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) · 871 points · [discussion](https://news.ycombinator.com/item?id=51000839)
-- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983) · 704 points
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896) · 640 points
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044) · 630 points
-- [Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903) · 614 points
-- [Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/) · 264 points · [discussion](https://news.ycombinator.com/item?id=51001448)
-- [Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse) · 107 points · [discussion](https://news.ycombinator.com/item?id=51001491)
-- [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html) · 101 points · [discussion](https://news.ycombinator.com/item?id=50998800)
-- [With models later than Claude 5.5, structured outputs might never match schema](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches) · 56 points · [discussion](https://news.ycombinator.com/item?id=51000342)
-- [Anthropic Just Exposed the Whole AI Shitshow \[video\]](https://www.youtube.com/watch?v=-x8V1sE9WLc) · 51 points · [discussion](https://news.ycombinator.com/item?id=50996897)
 
-### Lobsters (2)
+### Lobsters (1)
 
 - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) · 40 points · [discussion](https://lobste.rs/s/azcrgi/ai_programming_languages_theory)
-- [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) · 3 points · [discussion](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives)
 
 ### Simon Willison's Weblog (6)
 
@@ -82,7 +83,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
 - [Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)
 
-### arXiv (20)
+### arXiv (10)
 
 - [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591)
 - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
@@ -94,29 +95,22 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior](https://arxiv.org/abs/2612.35721)
 - [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)
 - [From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review](https://arxiv.org/abs/2612.35723)
-- [AI-resistance of materials science: the ch\\^ateau fort in the AI era](https://arxiv.org/abs/2612.31364)
-- [Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents](https://arxiv.org/abs/2612.31549)
-- [Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review](https://arxiv.org/abs/2612.31382)
-- [Search-Budget Parity Auditing for AutoResearch in Recommender Systems](https://arxiv.org/abs/2612.31572)
-- [DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation](https://arxiv.org/abs/2612.31455)
-- [Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review](https://arxiv.org/abs/2612.31590)
-- [AI Harms: Taxonomy, Dataset and Real-World Map](https://arxiv.org/abs/2612.31466)
-- [A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models](https://arxiv.org/abs/2612.31614)
-- [Directed open-endedness: a framework for inhabitable stories](https://arxiv.org/abs/2612.31511)
-- [Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents](https://arxiv.org/abs/2612.31619)
 
 ### Smashing Magazine (1)
 
 - [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
 
-## Frontend (3)
+## Frontend (6)
 
 ### Smashing Magazine (1)
 
 - [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
 
-### DEV Community (2)
+### DEV Community (5)
 
+- [is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!](https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe) · 43 reactions
+- [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn) · 36 reactions
+- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p) · 33 reactions
 - [Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄](https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502) · 26 reactions
 - [Next.js vs React: Rendering, Routing & Data Fetching Compared](https://dev.to/wpwebinfotech/nextjs-vs-react-rendering-routing-data-fetching-compared-4gjb) · 17 reactions
 
@@ -124,9 +118,9 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 23 items |
+| Hacker News | ✅ 21 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 28 items |
+| Simon Willison's Weblog | ✅ 25 items |
 | Hugging Face Blog | ✅ 7 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |

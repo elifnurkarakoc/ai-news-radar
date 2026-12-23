@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T13:33:53.895Z",
+  "generatedAt": "2026-12-23T22:48:48.732Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 23
+      "itemCount": 21
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 28
+      "itemCount": 25
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,198 @@
     }
   ],
   "items": [
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T13:19:20Z",
+      "score": 564,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022703",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T13:43:24Z",
+      "score": 287,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022963",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T17:46:50Z",
+      "score": 283,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51026332",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T19:26:21Z",
+      "score": 234,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027707",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Tell HN: Anthropic doesn't need you forever",
+      "url": "https://news.ycombinator.com/item?id=51025030",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T16:13:27Z",
+      "score": 231,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025030",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "The great AI freakout is coming",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T13:24:42Z",
+      "score": 164,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022760",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T19:02:35Z",
+      "score": 127,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027369",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Making sense of Anthropic's crypto dump",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T12:58:14Z",
+      "score": 108,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51022452",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "OpenAI also becomes unusable – what next?",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T16:17:24Z",
+      "score": 90,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51025085",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T19:56:25Z",
+      "score": 79,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028083",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "No human or AI has collected our security bounty yet",
+      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T18:20:05Z",
+      "score": 62,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51026753",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T20:58:30Z",
+      "score": 62,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028795",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+      "url": "https://gpumart.com/listings",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T19:34:22Z",
+      "score": 57,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51027798",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+      "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-23T17:20:29Z",
+      "score": 43,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-23T14:20:45Z",
+      "score": 36,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
+    {
+      "title": "React ref is null but the element is in the DOM?",
+      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-23T14:36:36Z",
+      "score": 33,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-23T22:48:48.732Z"
+    },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
@@ -555,250 +747,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-22T22:56:02.910Z"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T06:05:14Z",
-      "score": 1023,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51002442",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T02:18:16Z",
-      "score": 871,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51000839",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T07:34:38Z",
-      "score": 704,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51002983",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T07:21:28Z",
-      "score": 640,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51002896",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T09:36:14Z",
-      "score": 630,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51004044",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T02:25:42Z",
-      "score": 614,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51000903",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Sitting Congress members have ties to Anthropic",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T03:33:41Z",
-      "score": 264,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51001448",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T03:39:25Z",
-      "score": 107,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51001491",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-      "url": "https://iacr.org/policy/ai_statement.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T22:56:11Z",
-      "score": 101,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50998800",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "With models later than Claude 5.5, structured outputs might never match schema",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-22T01:24:01Z",
-      "score": 56,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51000342",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-21T20:35:49Z",
-      "score": 51,
-      "discussionUrl": "https://news.ycombinator.com/item?id=50996897",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Investigating Pangram's false positives and building my own AI detector",
-      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-      "sourceName": "Lobsters",
-      "publishedAt": "2026-12-22T04:13:44.080-06:00",
-      "score": 3,
-      "discussionUrl": "https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
-      "url": "https://arxiv.org/abs/2612.31364",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents",
-      "url": "https://arxiv.org/abs/2612.31549",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
-      "url": "https://arxiv.org/abs/2612.31382",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Search-Budget Parity Auditing for AutoResearch in Recommender Systems",
-      "url": "https://arxiv.org/abs/2612.31572",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
-      "url": "https://arxiv.org/abs/2612.31455",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review",
-      "url": "https://arxiv.org/abs/2612.31590",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
-      "url": "https://arxiv.org/abs/2612.31466",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "A Problem-Level View of Perturbation Robustness Prediction in Reasoning Models",
-      "url": "https://arxiv.org/abs/2612.31614",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Directed open-endedness: a framework for inhabitable stories",
-      "url": "https://arxiv.org/abs/2612.31511",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
-    },
-    {
-      "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
-      "url": "https://arxiv.org/abs/2612.31619",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-22T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-22T13:51:08.964Z"
     }
   ]
 }
