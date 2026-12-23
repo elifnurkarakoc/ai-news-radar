@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T05:48:54.740Z",
+  "generatedAt": "2026-12-23T13:33:53.895Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 24
+      "itemCount": 23
     },
     {
       "sourceName": "Lobsters",
@@ -15,17 +15,17 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 27
+      "itemCount": 28
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 8
+      "itemCount": 7
     },
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 0
+      "itemCount": 10
     },
     {
       "sourceName": "React Blog",
@@ -45,10 +45,180 @@
     {
       "sourceName": "DEV Community",
       "succeeded": true,
-      "itemCount": 4
+      "itemCount": 5
     }
   ],
   "items": [
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T08:07:08Z",
+      "score": 719,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51019938",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T08:57:45Z",
+      "score": 225,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51020354",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T06:40:37Z",
+      "score": 159,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51019266",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+      "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T05:33:56Z",
+      "score": 129,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51018766",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T11:29:39Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51021542",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "url": "https://arxiv.org/abs/2612.35591",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "url": "https://arxiv.org/abs/2612.35593",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "url": "https://arxiv.org/abs/2612.35695",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "What the Weights Say and What the Model Knows",
+      "url": "https://arxiv.org/abs/2612.35664",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "url": "https://arxiv.org/abs/2612.35709",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+      "url": "https://arxiv.org/abs/2612.35696",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "url": "https://arxiv.org/abs/2612.35713",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior",
+      "url": "https://arxiv.org/abs/2612.35721",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.35728",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
+    {
+      "title": "From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review",
+      "url": "https://arxiv.org/abs/2612.35723",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-23T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-23T13:33:53.895Z"
+    },
     {
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",

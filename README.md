@@ -25,12 +25,17 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 23, 2026, 5:48 AM UTC · **Last 24 hours:** 51 items
+**Last updated:** Dec 23, 2026, 1:33 PM UTC · **Last 24 hours:** 67 items
 
-## AI (49)
+## AI (65)
 
-### Hacker News (31)
+### Hacker News (36)
 
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) · 719 points
+- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) · 225 points
+- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · 159 points · [discussion](https://news.ycombinator.com/item?id=51019266)
+- [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) · 129 points · [discussion](https://news.ycombinator.com/item?id=51018766)
+- [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) · 52 points
 - [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) · 322 points
 - [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) · 229 points · [discussion](https://news.ycombinator.com/item?id=51014479)
 - [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485) · 71 points
@@ -68,16 +73,27 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) · 40 points · [discussion](https://lobste.rs/s/azcrgi/ai_programming_languages_theory)
 - [Investigating Pangram's false positives and building my own AI detector](https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/) · 3 points · [discussion](https://lobste.rs/s/efuanp/investigating_pangram_s_false_positives)
 
-### Simon Willison's Weblog (5)
+### Simon Willison's Weblog (6)
 
+- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)
 - [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/)
 - [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)
 - [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)
 - [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
 - [Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)
 
-### arXiv (10)
+### arXiv (20)
 
+- [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591)
+- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
+- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)
+- [What the Weights Say and What the Model Knows](https://arxiv.org/abs/2612.35664)
+- [HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709)
+- [Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling](https://arxiv.org/abs/2612.35696)
+- [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713)
+- [Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior](https://arxiv.org/abs/2612.35721)
+- [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)
+- [From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review](https://arxiv.org/abs/2612.35723)
 - [AI-resistance of materials science: the ch\\^ateau fort in the AI era](https://arxiv.org/abs/2612.31364)
 - [Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents](https://arxiv.org/abs/2612.31549)
 - [Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review](https://arxiv.org/abs/2612.31382)
@@ -108,15 +124,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 24 items |
+| Hacker News | ✅ 23 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 27 items |
-| Hugging Face Blog | ✅ 8 items |
-| arXiv | ✅ 0 items |
+| Simon Willison's Weblog | ✅ 28 items |
+| Hugging Face Blog | ✅ 7 items |
+| arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 0 items |
-| DEV Community | ✅ 4 items |
+| DEV Community | ✅ 5 items |
 
 ## Setup
 
