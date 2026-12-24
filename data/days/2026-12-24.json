@@ -122,6 +122,66 @@
         "ai"
       ],
       "discoveredAt": "2026-12-24T05:52:02.226Z"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T11:33:09Z",
+      "score": 281,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T13:40:11.196Z"
+    },
+    {
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T05:23:39Z",
+      "score": 139,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T13:40:11.196Z"
+    },
+    {
+      "title": "Tell HN: You can't use Claude to improve your SaaS security",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-23T20:23:53Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51028412",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T13:40:11.196Z"
+    },
+    {
+      "title": "Rendering HTML with SXML and GNU Guile (2015)",
+      "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-24T07:05:37.274-06:00",
+      "score": 2,
+      "discussionUrl": "https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-24T13:40:11.196Z"
+    },
+    {
+      "title": "42 CSS ART🤩",
+      "url": "https://dev.to/startupcafe/50-css-art-11fb",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-21T14:49:51Z",
+      "score": 41,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-24T13:40:11.196Z"
     }
   ]
 }

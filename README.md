@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 24, 2026, 5:52 AM UTC · **Last 24 hours:** 44 items
+**Last updated:** Dec 24, 2026, 1:40 PM UTC · **Last 24 hours:** 33 items
 
-## AI (41)
+## AI (28)
 
-### Hacker News (19)
+### Hacker News (17)
 
+- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · 281 points · [discussion](https://news.ycombinator.com/item?id=51036170)
+- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) · 139 points · [discussion](https://news.ycombinator.com/item?id=51033607)
+- [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) · 55 points
 - [Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) · 89 points · [discussion](https://news.ycombinator.com/item?id=51031390)
 - [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) · 564 points · [discussion](https://news.ycombinator.com/item?id=51022703)
 - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) · 287 points · [discussion](https://news.ycombinator.com/item?id=51022963)
@@ -45,18 +48,12 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [No human or AI has collected our security bounty yet](https://blog.okturtles.org/2026/12/chelonia-bounty/) · 62 points · [discussion](https://news.ycombinator.com/item?id=51026753)
 - [Anthropic's "shadow company" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/) · 62 points · [discussion](https://news.ycombinator.com/item?id=51028795)
 - [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings) · 57 points · [discussion](https://news.ycombinator.com/item?id=51027798)
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938) · 719 points
-- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354) · 225 points
-- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · 159 points · [discussion](https://news.ycombinator.com/item?id=51019266)
-- [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) · 129 points · [discussion](https://news.ycombinator.com/item?id=51018766)
-- [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) · 52 points
 
-### Simon Willison's Weblog (2)
+### Simon Willison's Weblog (1)
 
 - [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)
-- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)
 
-### arXiv (20)
+### arXiv (10)
 
 - [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
 - [Decision Assistants](https://arxiv.org/abs/2612.37771)
@@ -68,21 +65,16 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset](https://arxiv.org/abs/2612.37883)
 - [Rethinking Abstraction in AI](https://arxiv.org/abs/2612.37879)
 - [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](https://arxiv.org/abs/2612.37895)
-- [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591)
-- [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
-- [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)
-- [What the Weights Say and What the Model Knows](https://arxiv.org/abs/2612.35664)
-- [HERMES: A Pre-trained Foundation Model for Intraday Forecasting](https://arxiv.org/abs/2612.35709)
-- [Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling](https://arxiv.org/abs/2612.35696)
-- [Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark](https://arxiv.org/abs/2612.35713)
-- [Not All Safety Failures Are Alike: Dissecting Cross-Lingual Refusal Behavior](https://arxiv.org/abs/2612.35721)
-- [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)
-- [From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review](https://arxiv.org/abs/2612.35723)
 
-## Frontend (3)
+## Frontend (5)
 
-### DEV Community (3)
+### Lobsters (1)
 
+- [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html) · 2 points · [discussion](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015)
+
+### DEV Community (4)
+
+- [42 CSS ART🤩](https://dev.to/startupcafe/50-css-art-11fb) · 41 reactions
 - [is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!](https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe) · 43 reactions
 - [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn) · 36 reactions
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p) · 33 reactions
@@ -91,13 +83,13 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 19 items |
-| Lobsters | ✅ 2 items |
+| Hacker News | ✅ 15 items |
+| Lobsters | ✅ 3 items |
 | Simon Willison's Weblog | ✅ 23 items |
 | Hugging Face Blog | ✅ 5 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
-| Smashing Magazine | ✅ 2 items |
+| Smashing Magazine | ✅ 1 item |
 | Frontend Focus | ✅ 0 items |
 | DEV Community | ✅ 5 items |
 
