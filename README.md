@@ -25,12 +25,13 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 23, 2026, 10:48 PM UTC · **Last 24 hours:** 61 items
+**Last updated:** Dec 24, 2026, 5:52 AM UTC · **Last 24 hours:** 44 items
 
-## AI (56)
+## AI (41)
 
-### Hacker News (38)
+### Hacker News (19)
 
+- [Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) · 89 points · [discussion](https://news.ycombinator.com/item?id=51031390)
 - [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) · 564 points · [discussion](https://news.ycombinator.com/item?id=51022703)
 - [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) · 287 points · [discussion](https://news.ycombinator.com/item?id=51022963)
 - [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) · 283 points · [discussion](https://news.ycombinator.com/item?id=51026332)
@@ -49,42 +50,24 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · 159 points · [discussion](https://news.ycombinator.com/item?id=51019266)
 - [Andreessen Horowitz has invested in 'nudify' apps and sex chatbots](https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03) · 129 points · [discussion](https://news.ycombinator.com/item?id=51018766)
 - [Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542) · 52 points
-- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) · 322 points
-- [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing/) · 229 points · [discussion](https://news.ycombinator.com/item?id=51014479)
-- [Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485) · 71 points
-- [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/) · 68 points · [discussion](https://news.ycombinator.com/item?id=51015090)
-- [Making AI represent knowledge more accurately using less space](https://arxiv.org/abs/2612.32595) · 65 points · [discussion](https://news.ycombinator.com/item?id=51013783)
-- [Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein](https://twitter.com/VaibhavLab/status/2134883562709303615) · 55 points · [discussion](https://news.ycombinator.com/item?id=51013961)
-- [Mistral Discovery: Frontier AI in the hands of scientists](https://mistral.ai/news/mistral-discovery/) · 1163 points · [discussion](https://news.ycombinator.com/item?id=51008586)
-- [Claude Opus 5.6 requires data retention by default](https://claude.com/changelog/claude-opus-5-6-data-retention) · 599 points · [discussion](https://news.ycombinator.com/item?id=51009951)
-- [Ask HN: Are you going to stop using Claude at work?](https://news.ycombinator.com/item?id=51010756) · 456 points
-- [Anthropic is speedrunning the "trust" problem](https://news.ycombinator.com/item?id=51010557) · 231 points
-- [Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?](https://www.garygitton.com/notes/rattle-lineage-audit) · 230 points · [discussion](https://news.ycombinator.com/item?id=51010508)
-- [I do not consent to be governed by AI corporations](https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/) · 177 points · [discussion](https://news.ycombinator.com/item?id=51011848)
-- [AI is worse for the climate than previously known](https://skepticalscience.com/ai-worse-for-climate.html) · 164 points · [discussion](https://news.ycombinator.com/item?id=51013474)
-- [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/) · 138 points · [discussion](https://news.ycombinator.com/item?id=51012173)
-- [Anthropic's Crypto-Notes](https://github.com/anthropics/crypto-notes) · 112 points · [discussion](https://news.ycombinator.com/item?id=51012335)
-- [A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model) · 94 points · [discussion](https://news.ycombinator.com/item?id=51005287)
-- [US hospitals are pushing AI. Nurses say it makes everything worse](https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns) · 78 points · [discussion](https://news.ycombinator.com/item?id=51008187)
-- [Please Stop Talking to Me with AI](https://www.404media.co/please-stop-talking-to-me-with-ai/) · 73 points · [discussion](https://news.ycombinator.com/item?id=51006986)
-- [Does software architecture still matter when AI writes all the code?](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code) · 58 points · [discussion](https://news.ycombinator.com/item?id=51004292)
-- [Andrej Karpathy has deleted his post announcing he joined Anthropic](https://twitter.com/alexmichael/status/2135050860703129608) · 54 points · [discussion](https://news.ycombinator.com/item?id=51007925)
 
-### Lobsters (1)
+### Simon Willison's Weblog (2)
 
-- [AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf) · 40 points · [discussion](https://lobste.rs/s/azcrgi/ai_programming_languages_theory)
-
-### Simon Willison's Weblog (6)
-
+- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)
 - [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)
-- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/)
-- [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)
-- [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)
-- [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
-- [Fetching and streaming user-provided URLs with safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)
 
-### arXiv (10)
+### arXiv (20)
 
+- [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
+- [Decision Assistants](https://arxiv.org/abs/2612.37771)
+- [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)
+- [Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages](https://arxiv.org/abs/2612.37846)
+- [The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs](https://arxiv.org/abs/2612.37840)
+- [Generating Data for Evidence-Grounded Scientific Question Answering](https://arxiv.org/abs/2612.37856)
+- [MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading](https://arxiv.org/abs/2612.37875)
+- [HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset](https://arxiv.org/abs/2612.37883)
+- [Rethinking Abstraction in AI](https://arxiv.org/abs/2612.37879)
+- [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](https://arxiv.org/abs/2612.37895)
 - [Artificial Intelligence in Wargaming and the Future of Operational Planning](https://arxiv.org/abs/2612.35591)
 - [MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://arxiv.org/abs/2612.35593)
 - [CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents](https://arxiv.org/abs/2612.35695)
@@ -96,32 +79,22 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems](https://arxiv.org/abs/2612.35728)
 - [From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review](https://arxiv.org/abs/2612.35723)
 
-### Smashing Magazine (1)
+## Frontend (3)
 
-- [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
-
-## Frontend (6)
-
-### Smashing Magazine (1)
-
-- [Designing AI Recommendations Users Can Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
-
-### DEV Community (5)
+### DEV Community (3)
 
 - [is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!](https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe) · 43 reactions
 - [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn) · 36 reactions
 - [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p) · 33 reactions
-- [Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄](https://dev.to/startupcafe/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-3502) · 26 reactions
-- [Next.js vs React: Rendering, Routing & Data Fetching Compared](https://dev.to/wpwebinfotech/nextjs-vs-react-rendering-routing-data-fetching-compared-4gjb) · 17 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 21 items |
+| Hacker News | ✅ 19 items |
 | Lobsters | ✅ 2 items |
-| Simon Willison's Weblog | ✅ 25 items |
-| Hugging Face Blog | ✅ 7 items |
+| Simon Willison's Weblog | ✅ 23 items |
+| Hugging Face Blog | ✅ 5 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
