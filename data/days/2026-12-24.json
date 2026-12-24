@@ -182,6 +182,66 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-24T13:40:11.196Z"
+    },
+    {
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T20:02:13Z",
+      "score": 372,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51042083",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T22:44:22.075Z"
+    },
+    {
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T12:47:51Z",
+      "score": 337,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51036911",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T22:44:22.075Z"
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T15:58:39Z",
+      "score": 118,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51039208",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T22:44:22.075Z"
+    },
+    {
+      "title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+      "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T22:16:21Z",
+      "score": 61,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51043481",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T22:44:22.075Z"
+    },
+    {
+      "title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T17:17:48Z",
+      "score": 50,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51040212",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-24T22:44:22.075Z"
     }
   ]
 }

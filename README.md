@@ -25,12 +25,17 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 24, 2026, 1:40 PM UTC · **Last 24 hours:** 33 items
+**Last updated:** Dec 24, 2026, 10:44 PM UTC · **Last 24 hours:** 38 items
 
-## AI (28)
+## AI (33)
 
-### Hacker News (17)
+### Hacker News (22)
 
+- [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) · 372 points · [discussion](https://news.ycombinator.com/item?id=51042083)
+- [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) · 337 points · [discussion](https://news.ycombinator.com/item?id=51036911)
+- [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208) · 118 points
+- [Anthropic took $265.62, locked my account 48h later, and refused any refund \[pdf\]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf) · 61 points · [discussion](https://news.ycombinator.com/item?id=51043481)
+- [Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/) · 50 points · [discussion](https://news.ycombinator.com/item?id=51040212)
 - [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · 281 points · [discussion](https://news.ycombinator.com/item?id=51036170)
 - [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) · 139 points · [discussion](https://news.ycombinator.com/item?id=51033607)
 - [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) · 55 points
@@ -83,10 +88,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 15 items |
+| Hacker News | ✅ 8 items |
 | Lobsters | ✅ 3 items |
-| Simon Willison's Weblog | ✅ 23 items |
-| Hugging Face Blog | ✅ 5 items |
+| Simon Willison's Weblog | ✅ 21 items |
+| Hugging Face Blog | ✅ 3 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |
