@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:43:15.054Z",
+  "generatedAt": "2026-12-25T13:31:19.170Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 21
+      "itemCount": 20
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,40 @@
     }
   ],
   "items": [
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T18:55:36Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041330",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T13:31:19.170Z"
+    },
+    {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T15:18:54Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51038697",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T13:31:19.170Z"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T13:31:19.170Z"
+    },
     {
       "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
       "url": "https://github.com/margelo/nitro-ui",
@@ -290,128 +324,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-24T13:40:11.196Z"
-    },
-    {
-      "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-24T00:49:37Z",
-      "score": 89,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51031390",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-23T23:55:15.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "(Why) Are AI Models Dishonest?",
-      "url": "https://arxiv.org/abs/2612.37768",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Decision Assistants",
-      "url": "https://arxiv.org/abs/2612.37771",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-      "url": "https://arxiv.org/abs/2612.37838",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Evaluating Language Instruction Adherence in Open-Weight LLMs for Indic Languages",
-      "url": "https://arxiv.org/abs/2612.37846",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-      "url": "https://arxiv.org/abs/2612.37840",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Generating Data for Evidence-Grounded Scientific Question Answering",
-      "url": "https://arxiv.org/abs/2612.37856",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-      "url": "https://arxiv.org/abs/2612.37875",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "HausaPref: Toward LLM Alignment in Hausa with a Native-Speaker Preference Dataset",
-      "url": "https://arxiv.org/abs/2612.37883",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Rethinking Abstraction in AI",
-      "url": "https://arxiv.org/abs/2612.37879",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
-    },
-    {
-      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
-      "url": "https://arxiv.org/abs/2612.37895",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-24T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T05:52:02.226Z"
     }
   ]
 }

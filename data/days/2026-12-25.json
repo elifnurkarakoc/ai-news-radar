@@ -122,6 +122,40 @@
         "ai"
       ],
       "discoveredAt": "2026-12-25T05:43:15.054Z"
+    },
+    {
+      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T18:55:36Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51041330",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T13:31:19.170Z"
+    },
+    {
+      "title": "I'm an AI Researcher. I Had AI Psychosis",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-24T15:18:54Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51038697",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T13:31:19.170Z"
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T13:31:19.170Z"
     }
   ]
 }
