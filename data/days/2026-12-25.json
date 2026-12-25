@@ -156,6 +156,88 @@
         "ai"
       ],
       "discoveredAt": "2026-12-25T13:31:19.170Z"
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "score": 225,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T19:58:31Z",
+      "score": 94,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T14:59:14Z",
+      "score": 68,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050198",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T16:47:52Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051239",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T17:48:18Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051890",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T16:21:01Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050975",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
     }
   ]
 }

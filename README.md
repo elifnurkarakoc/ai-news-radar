@@ -25,12 +25,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 25, 2026, 1:31 PM UTC · **Last 24 hours:** 25 items
+**Last updated:** Dec 25, 2026, 10:44 PM UTC · **Last 24 hours:** 27 items
 
-## AI (22)
+## AI (26)
 
-### Hacker News (10)
+### Hacker News (13)
 
+- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) · 225 points
+- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · 94 points · [discussion](https://news.ycombinator.com/item?id=51053188)
+- [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) · 68 points · [discussion](https://news.ycombinator.com/item?id=51050198)
+- [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633) · 55 points · [discussion](https://news.ycombinator.com/item?id=51051239)
+- [Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm) · 52 points · [discussion](https://news.ycombinator.com/item?id=51051890)
+- [AI Is an Anti-Tool](https://jairajdevadiga.com/ai-is-an-anti-tool/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51050975)
 - [Silicon Valley Is Debating Whether AI Should Rule Us](https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/) · 54 points · [discussion](https://news.ycombinator.com/item?id=51041330)
 - [I'm an AI Researcher. I Had AI Psychosis](https://thewalrus.ca/ai-psychosis/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51038697)
 - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) · 372 points · [discussion](https://news.ycombinator.com/item?id=51042083)
@@ -38,12 +44,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?](https://news.ycombinator.com/item?id=51039208) · 118 points
 - [Anthropic took $265.62, locked my account 48h later, and refused any refund \[pdf\]](https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf) · 61 points · [discussion](https://news.ycombinator.com/item?id=51043481)
 - [Meta Has Created a Circular Dead Internet of AI Advertising Hell](https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/) · 50 points · [discussion](https://news.ycombinator.com/item?id=51040212)
-- [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) · 281 points · [discussion](https://news.ycombinator.com/item?id=51036170)
-- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) · 139 points · [discussion](https://news.ycombinator.com/item?id=51033607)
-- [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) · 55 points
 
-### Simon Willison's Weblog (2)
+### Simon Willison's Weblog (3)
 
+- [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)
 - [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)
 - [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)
 
@@ -60,33 +64,25 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836)
 - [ALET: Evaluating When and How to Call Tools in Turkish Conversations](https://arxiv.org/abs/2612.39880)
 
-## Frontend (3)
+## Frontend (1)
 
 ### Hacker News (1)
 
 - [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui) · 57 points · [discussion](https://news.ycombinator.com/item?id=51041036)
 
-### Lobsters (1)
-
-- [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html) · 2 points · [discussion](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015)
-
-### DEV Community (1)
-
-- [42 CSS ART🤩](https://dev.to/startupcafe/50-css-art-11fb) · 41 reactions
-
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 7 items |
-| Lobsters | ✅ 3 items |
-| Simon Willison's Weblog | ✅ 20 items |
+| Hacker News | ✅ 6 items |
+| Lobsters | ✅ 4 items |
+| Simon Willison's Weblog | ✅ 16 items |
 | Hugging Face Blog | ✅ 2 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |
 | Frontend Focus | ✅ 0 items |
-| DEV Community | ✅ 4 items |
+| DEV Community | ✅ 5 items |
 
 ## Setup
 

@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-25T13:31:19.170Z",
+  "generatedAt": "2026-12-25T22:44:08.166Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 7
+      "itemCount": 6
     },
     {
       "sourceName": "Lobsters",
       "succeeded": true,
-      "itemCount": 3
+      "itemCount": 4
     },
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 20
+      "itemCount": 16
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -45,10 +45,92 @@
     {
       "sourceName": "DEV Community",
       "succeeded": true,
-      "itemCount": 4
+      "itemCount": 5
     }
   ],
   "items": [
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T15:34:21Z",
+      "score": 225,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050528",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T19:58:31Z",
+      "score": 94,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51053188",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T14:59:14Z",
+      "score": 68,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050198",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "I think I suffer from what I'd call AGI nihilism",
+      "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T16:47:52Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051239",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T17:48:18Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051890",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T16:21:01Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51050975",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-25T22:44:08.166Z"
+    },
     {
       "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
       "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
@@ -264,66 +346,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-24T22:44:22.075Z"
-    },
-    {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-24T11:33:09Z",
-      "score": 281,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51036170",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T13:40:11.196Z"
-    },
-    {
-      "title": "Did OpenAI just ban Codex from composing music through code?",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-24T05:23:39Z",
-      "score": 139,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51033607",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T13:40:11.196Z"
-    },
-    {
-      "title": "Tell HN: You can't use Claude to improve your SaaS security",
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-23T20:23:53Z",
-      "score": 55,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51028412",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-24T13:40:11.196Z"
-    },
-    {
-      "title": "Rendering HTML with SXML and GNU Guile (2015)",
-      "url": "https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html",
-      "sourceName": "Lobsters",
-      "publishedAt": "2026-12-24T07:05:37.274-06:00",
-      "score": 2,
-      "discussionUrl": "https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-24T13:40:11.196Z"
-    },
-    {
-      "title": "42 CSS ART🤩",
-      "url": "https://dev.to/startupcafe/50-css-art-11fb",
-      "sourceName": "DEV Community",
-      "publishedAt": "2026-12-21T14:49:51Z",
-      "score": 41,
-      "scoreUnit": "reactions",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-24T13:40:11.196Z"
     }
   ]
 }
