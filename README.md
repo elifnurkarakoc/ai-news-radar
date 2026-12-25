@@ -25,11 +25,11 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 24, 2026, 10:44 PM UTC · **Last 24 hours:** 38 items
+**Last updated:** Dec 25, 2026, 5:43 AM UTC · **Last 24 hours:** 34 items
 
-## AI (33)
+## AI (31)
 
-### Hacker News (22)
+### Hacker News (9)
 
 - [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) · 372 points · [discussion](https://news.ycombinator.com/item?id=51042083)
 - [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) · 337 points · [discussion](https://news.ycombinator.com/item?id=51036911)
@@ -40,26 +40,24 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/) · 139 points · [discussion](https://news.ycombinator.com/item?id=51033607)
 - [Tell HN: You can't use Claude to improve your SaaS security](https://news.ycombinator.com/item?id=51028412) · 55 points
 - [Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) · 89 points · [discussion](https://news.ycombinator.com/item?id=51031390)
-- [Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html) · 564 points · [discussion](https://news.ycombinator.com/item?id=51022703)
-- [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) · 287 points · [discussion](https://news.ycombinator.com/item?id=51022963)
-- [Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/) · 283 points · [discussion](https://news.ycombinator.com/item?id=51026332)
-- [Tell HN: OpenAI is nerfing their models too, even with Daybreak](https://news.ycombinator.com/item?id=51027707) · 234 points
-- [Tell HN: Anthropic doesn't need you forever](https://news.ycombinator.com/item?id=51025030) · 231 points
-- [The great AI freakout is coming](https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/) · 164 points · [discussion](https://news.ycombinator.com/item?id=51022760)
-- [Auditors Got a Peek Inside Anthropic. They Came Away Spooked](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/) · 127 points · [discussion](https://news.ycombinator.com/item?id=51027369)
-- [Making sense of Anthropic's crypto dump](https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/) · 108 points · [discussion](https://news.ycombinator.com/item?id=51022452)
-- [OpenAI also becomes unusable – what next?](https://news.ycombinator.com/item?id=51025085) · 90 points
-- [Firecracker vs. GVisor for AI Agent Sandboxes](https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes) · 79 points · [discussion](https://news.ycombinator.com/item?id=51028083)
-- [No human or AI has collected our security bounty yet](https://blog.okturtles.org/2026/12/chelonia-bounty/) · 62 points · [discussion](https://news.ycombinator.com/item?id=51026753)
-- [Anthropic's "shadow company" of AI agents](https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/) · 62 points · [discussion](https://news.ycombinator.com/item?id=51028795)
-- [Is the booming of 2nd hand GPU market a sign that AI demand is stalling?](https://gpumart.com/listings) · 57 points · [discussion](https://news.ycombinator.com/item?id=51027798)
 
-### Simon Willison's Weblog (1)
+### Simon Willison's Weblog (2)
 
+- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)
 - [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/)
 
-### arXiv (10)
+### arXiv (20)
 
+- [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780)
+- [PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review](https://arxiv.org/abs/2612.39779)
+- [Safe Automated Research](https://arxiv.org/abs/2612.39815)
+- [HandyMem: A Live Conversational Memory System for Edge Devices](https://arxiv.org/abs/2612.39825)
+- [Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)
+- [Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation](https://arxiv.org/abs/2612.39838)
+- [Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels](https://arxiv.org/abs/2612.39826)
+- [What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds](https://arxiv.org/abs/2612.39864)
+- [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836)
+- [ALET: Evaluating When and How to Call Tools in Turkish Conversations](https://arxiv.org/abs/2612.39880)
 - [(Why) Are AI Models Dishonest?](https://arxiv.org/abs/2612.37768)
 - [Decision Assistants](https://arxiv.org/abs/2612.37771)
 - [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](https://arxiv.org/abs/2612.37838)
@@ -71,32 +69,33 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Rethinking Abstraction in AI](https://arxiv.org/abs/2612.37879)
 - [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](https://arxiv.org/abs/2612.37895)
 
-## Frontend (5)
+## Frontend (3)
+
+### Hacker News (1)
+
+- [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui) · 57 points · [discussion](https://news.ycombinator.com/item?id=51041036)
 
 ### Lobsters (1)
 
 - [Rendering HTML with SXML and GNU Guile (2015)](https://dthompson.dev/posts/rendering-html-with-sxml-and-gnu-guile.html) · 2 points · [discussion](https://lobste.rs/s/re3mmm/rendering_html_with_sxml_gnu_guile_2015)
 
-### DEV Community (4)
+### DEV Community (1)
 
 - [42 CSS ART🤩](https://dev.to/startupcafe/50-css-art-11fb) · 41 reactions
-- [is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!](https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe) · 43 reactions
-- [Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁](https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn) · 36 reactions
-- [React ref is null but the element is in the DOM?](https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p) · 33 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 8 items |
+| Hacker News | ✅ 7 items |
 | Lobsters | ✅ 3 items |
 | Simon Willison's Weblog | ✅ 21 items |
-| Hugging Face Blog | ✅ 3 items |
+| Hugging Face Blog | ✅ 2 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |
 | Frontend Focus | ✅ 0 items |
-| DEV Community | ✅ 5 items |
+| DEV Community | ✅ 4 items |
 
 ## Setup
 
