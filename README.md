@@ -25,12 +25,17 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 26, 2026, 12:49 PM UTC · **Last 24 hours:** 16 items
+**Last updated:** Dec 26, 2026, 9:40 PM UTC · **Last 24 hours:** 19 items
 
-## AI (16)
+## AI (19)
 
-### Hacker News (13)
+### Hacker News (16)
 
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · 569 points · [discussion](https://news.ycombinator.com/item?id=51062875)
+- [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) · 239 points · [discussion](https://news.ycombinator.com/item?id=51062008)
+- [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) · 200 points · [discussion](https://news.ycombinator.com/item?id=51062125)
+- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) · 127 points
+- [Ask HN: When was last time AI answered you honestly "I Don't know"](https://news.ycombinator.com/item?id=51060903) · 51 points
 - [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) · 89 points · [discussion](https://news.ycombinator.com/item?id=51058031)
 - [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/) · 50 points · [discussion](https://news.ycombinator.com/item?id=51051388)
 - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) · 152 points · [discussion](https://news.ycombinator.com/item?id=51054983)
@@ -42,28 +47,26 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633) · 55 points · [discussion](https://news.ycombinator.com/item?id=51051239)
 - [Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm) · 52 points · [discussion](https://news.ycombinator.com/item?id=51051890)
 - [AI Is an Anti-Tool](https://jairajdevadiga.com/ai-is-an-anti-tool/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51050975)
-- [Silicon Valley Is Debating Whether AI Should Rule Us](https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/) · 54 points · [discussion](https://news.ycombinator.com/item?id=51041330)
-- [I'm an AI Researcher. I Had AI Psychosis](https://thewalrus.ca/ai-psychosis/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51038697)
 
 ### Simon Willison's Weblog (3)
 
+- [datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)
 - [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
 - [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)
-- [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 11 items |
+| Hacker News | ✅ 8 items |
 | Lobsters | ✅ 4 items |
-| Simon Willison's Weblog | ✅ 17 items |
+| Simon Willison's Weblog | ✅ 18 items |
 | Hugging Face Blog | ✅ 2 items |
 | arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |
 | Frontend Focus | ✅ 0 items |
-| DEV Community | ✅ 4 items |
+| DEV Community | ✅ 5 items |
 
 ## Setup
 

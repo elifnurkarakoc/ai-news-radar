@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T12:49:51.156Z",
+  "generatedAt": "2026-12-26T21:40:14.475Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 11
+      "itemCount": 8
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 17
+      "itemCount": 18
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -45,10 +45,80 @@
     {
       "sourceName": "DEV Community",
       "succeeded": true,
-      "itemCount": 4
+      "itemCount": 5
     }
   ],
   "items": [
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T16:19:19Z",
+      "score": 569,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51062875",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T21:40:14.475Z"
+    },
+    {
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T15:20:23Z",
+      "score": 239,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51062008",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T21:40:14.475Z"
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T15:29:30Z",
+      "score": 200,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51062125",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T21:40:14.475Z"
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "url": "https://news.ycombinator.com/item?id=51063812",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T17:23:59Z",
+      "score": 127,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51063812",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T21:40:14.475Z"
+    },
+    {
+      "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T13:37:46Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51060903",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T21:40:14.475Z"
+    },
+    {
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T21:40:14.475Z"
+    },
     {
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
@@ -200,40 +270,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-25T22:44:08.166Z"
-    },
-    {
-      "title": "Silicon Valley Is Debating Whether AI Should Rule Us",
-      "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-24T18:55:36Z",
-      "score": 54,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51041330",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-25T13:31:19.170Z"
-    },
-    {
-      "title": "I'm an AI Researcher. I Had AI Psychosis",
-      "url": "https://thewalrus.ca/ai-psychosis/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-24T15:18:54Z",
-      "score": 51,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51038697",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-25T13:31:19.170Z"
-    },
-    {
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-25T11:31:54.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-25T13:31:19.170Z"
     }
   ]
 }
