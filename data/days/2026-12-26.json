@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-26",
+  "items": [
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T23:17:07Z",
+      "score": 152,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51054983",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T05:38:46.402Z"
+    },
+    {
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T01:55:21Z",
+      "score": 77,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51056347",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T05:38:46.402Z"
+    },
+    {
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T17:35:19Z",
+      "score": 60,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051727",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T05:38:46.402Z"
+    },
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T05:38:46.402Z"
+    }
+  ]
+}
