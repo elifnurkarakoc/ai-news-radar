@@ -46,6 +46,30 @@
         "ai"
       ],
       "discoveredAt": "2026-12-26T05:38:46.402Z"
+    },
+    {
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-26T06:21:09Z",
+      "score": 89,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51058031",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T12:49:51.156Z"
+    },
+    {
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-25T17:03:56Z",
+      "score": 50,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51051388",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-26T12:49:51.156Z"
     }
   ]
 }

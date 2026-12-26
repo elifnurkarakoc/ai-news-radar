@@ -25,12 +25,14 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 26, 2026, 5:38 AM UTC · **Last 24 hours:** 26 items
+**Last updated:** Dec 26, 2026, 12:49 PM UTC · **Last 24 hours:** 16 items
 
-## AI (25)
+## AI (16)
 
-### Hacker News (11)
+### Hacker News (13)
 
+- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F) · 89 points · [discussion](https://news.ycombinator.com/item?id=51058031)
+- [Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP](https://microsprite.com/) · 50 points · [discussion](https://news.ycombinator.com/item?id=51051388)
 - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) · 152 points · [discussion](https://news.ycombinator.com/item?id=51054983)
 - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) · 77 points · [discussion](https://news.ycombinator.com/item?id=51056347)
 - [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) · 60 points · [discussion](https://news.ycombinator.com/item?id=51051727)
@@ -43,37 +45,17 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Silicon Valley Is Debating Whether AI Should Rule Us](https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/) · 54 points · [discussion](https://news.ycombinator.com/item?id=51041330)
 - [I'm an AI Researcher. I Had AI Psychosis](https://thewalrus.ca/ai-psychosis/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51038697)
 
-### Simon Willison's Weblog (4)
+### Simon Willison's Weblog (3)
 
 - [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
 - [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)
 - [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)
-- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/)
-
-### arXiv (10)
-
-- [What Language Model Agents Can Infer from the Weights of DNA and Protein Models](https://arxiv.org/abs/2612.39780)
-- [PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review](https://arxiv.org/abs/2612.39779)
-- [Safe Automated Research](https://arxiv.org/abs/2612.39815)
-- [HandyMem: A Live Conversational Memory System for Edge Devices](https://arxiv.org/abs/2612.39825)
-- [Design and Analysis of Nano Medical Foundation Models](https://arxiv.org/abs/2612.39824)
-- [Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation](https://arxiv.org/abs/2612.39838)
-- [Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels](https://arxiv.org/abs/2612.39826)
-- [What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds](https://arxiv.org/abs/2612.39864)
-- [Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves](https://arxiv.org/abs/2612.39836)
-- [ALET: Evaluating When and How to Call Tools in Turkish Conversations](https://arxiv.org/abs/2612.39880)
-
-## Frontend (1)
-
-### Hacker News (1)
-
-- [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui) · 57 points · [discussion](https://news.ycombinator.com/item?id=51041036)
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 9 items |
+| Hacker News | ✅ 11 items |
 | Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 17 items |
 | Hugging Face Blog | ✅ 2 items |
@@ -81,7 +63,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |
 | Frontend Focus | ✅ 0 items |
-| DEV Community | ✅ 5 items |
+| DEV Community | ✅ 4 items |
 
 ## Setup
 
