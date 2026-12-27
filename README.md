@@ -25,34 +25,32 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 27, 2026, 1:00 PM UTC · **Last 24 hours:** 13 items
+**Last updated:** Dec 27, 2026, 10:04 PM UTC · **Last 24 hours:** 11 items
 
-## AI (13)
+## AI (11)
 
-### Hacker News (9)
+### Hacker News (8)
 
+- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) · 305 points · [discussion](https://news.ycombinator.com/item?id=51073598)
+- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) · 160 points · [discussion](https://news.ycombinator.com/item?id=51074534)
+- [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027) · 92 points · [discussion](https://news.ycombinator.com/item?id=51077159)
+- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) · 91 points · [discussion](https://news.ycombinator.com/item?id=51077249)
 - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) · 169 points · [discussion](https://news.ycombinator.com/item?id=51072023)
 - [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) · 72 points · [discussion](https://news.ycombinator.com/item?id=51070459)
 - [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669) · 69 points
 - [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) · 118 points · [discussion](https://news.ycombinator.com/item?id=51068225)
-- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · 569 points · [discussion](https://news.ycombinator.com/item?id=51062875)
-- [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) · 239 points · [discussion](https://news.ycombinator.com/item?id=51062008)
-- [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) · 200 points · [discussion](https://news.ycombinator.com/item?id=51062125)
-- [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) · 127 points
-- [Ask HN: When was last time AI answered you honestly "I Don't know"](https://news.ycombinator.com/item?id=51060903) · 51 points
 
-### Simon Willison's Weblog (4)
+### Simon Willison's Weblog (3)
 
 - [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)
 - [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
 - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/)
-- [datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 9 items |
+| Hacker News | ✅ 8 items |
 | Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 19 items |
 | Hugging Face Blog | ✅ 2 items |
