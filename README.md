@@ -25,12 +25,13 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 26, 2026, 9:40 PM UTC · **Last 24 hours:** 19 items
+**Last updated:** Dec 27, 2026, 5:28 AM UTC · **Last 24 hours:** 13 items
 
-## AI (19)
+## AI (13)
 
-### Hacker News (16)
+### Hacker News (11)
 
+- [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) · 118 points · [discussion](https://news.ycombinator.com/item?id=51068225)
 - [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) · 569 points · [discussion](https://news.ycombinator.com/item?id=51062875)
 - [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) · 239 points · [discussion](https://news.ycombinator.com/item?id=51062008)
 - [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) · 200 points · [discussion](https://news.ycombinator.com/item?id=51062125)
@@ -41,26 +42,19 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms) · 152 points · [discussion](https://news.ycombinator.com/item?id=51054983)
 - [Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) · 77 points · [discussion](https://news.ycombinator.com/item?id=51056347)
 - [How Google builds a data center supply chain AI platform with ADK and MCP](https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/) · 60 points · [discussion](https://news.ycombinator.com/item?id=51051727)
-- [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) · 225 points
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) · 94 points · [discussion](https://news.ycombinator.com/item?id=51053188)
-- [The Grug Brained AI-Developer: An LLM Appendix (2025)](https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a) · 68 points · [discussion](https://news.ycombinator.com/item?id=51050198)
-- [I think I suffer from what I'd call AGI nihilism](https://twitter.com/nicbstme/status/2135928039590805633) · 55 points · [discussion](https://news.ycombinator.com/item?id=51051239)
-- [Show HN: Rogue – Edit open-weight language models without using a refusal vector](https://github.com/italianconcerto/roguelm) · 52 points · [discussion](https://news.ycombinator.com/item?id=51051890)
-- [AI Is an Anti-Tool](https://jairajdevadiga.com/ai-is-an-anti-tool/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51050975)
 
-### Simon Willison's Weblog (3)
+### Simon Willison's Weblog (2)
 
 - [datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/)
 - [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/)
-- [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/)
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 8 items |
+| Hacker News | ✅ 7 items |
 | Lobsters | ✅ 4 items |
-| Simon Willison's Weblog | ✅ 18 items |
+| Simon Willison's Weblog | ✅ 16 items |
 | Hugging Face Blog | ✅ 2 items |
 | arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |
