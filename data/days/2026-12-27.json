@@ -12,6 +12,72 @@
         "ai"
       ],
       "discoveredAt": "2026-12-27T05:28:51.290Z"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T09:16:39Z",
+      "score": 169,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-27T13:00:01.816Z"
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T04:46:00Z",
+      "score": 72,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-27T13:00:01.816Z"
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T02:48:26Z",
+      "score": 69,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51069669",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-27T13:00:01.816Z"
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-27T13:00:01.816Z"
+    },
+    {
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-27T11:54:04.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-27T13:00:01.816Z"
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-27T10:05:56.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-27T13:00:01.816Z"
     }
   ]
 }
