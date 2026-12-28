@@ -25,12 +25,21 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 27, 2026, 10:04 PM UTC · **Last 24 hours:** 11 items
+**Last updated:** Dec 28, 2026, 5:58 AM UTC · **Last 24 hours:** 19 items
 
-## AI (11)
+## AI (19)
 
-### Hacker News (8)
+### Hacker News (16)
 
+- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · 732 points · [discussion](https://news.ycombinator.com/item?id=51080837)
+- [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871) · 286 points
+- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) · 205 points · [discussion](https://news.ycombinator.com/item?id=51079241)
+- [Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) · 151 points · [discussion](https://news.ycombinator.com/item?id=51080089)
+- [Anthropic engineer argues Claude should have conditional lethal authority](https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes) · 150 points · [discussion](https://news.ycombinator.com/item?id=51079731)
+- [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) · 84 points · [discussion](https://news.ycombinator.com/item?id=51079804)
+- [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028) · 68 points · [discussion](https://news.ycombinator.com/item?id=51078365)
+- [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) · 64 points · [discussion](https://news.ycombinator.com/item?id=51080492)
+- [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/) · 63 points · [discussion](https://news.ycombinator.com/item?id=51079811)
 - [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) · 305 points · [discussion](https://news.ycombinator.com/item?id=51073598)
 - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) · 160 points · [discussion](https://news.ycombinator.com/item?id=51074534)
 - [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027) · 92 points · [discussion](https://news.ycombinator.com/item?id=51077159)
@@ -38,7 +47,6 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) · 169 points · [discussion](https://news.ycombinator.com/item?id=51072023)
 - [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) · 72 points · [discussion](https://news.ycombinator.com/item?id=51070459)
 - [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669) · 69 points
-- [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models) · 118 points · [discussion](https://news.ycombinator.com/item?id=51068225)
 
 ### Simon Willison's Weblog (3)
 
@@ -50,9 +58,9 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 8 items |
+| Hacker News | ✅ 14 items |
 | Lobsters | ✅ 4 items |
-| Simon Willison's Weblog | ✅ 19 items |
+| Simon Willison's Weblog | ✅ 17 items |
 | Hugging Face Blog | ✅ 2 items |
 | arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |

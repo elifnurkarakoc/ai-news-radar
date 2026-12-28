@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T22:04:32.267Z",
+  "generatedAt": "2026-12-28T05:58:04.787Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 8
+      "itemCount": 14
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 19
+      "itemCount": 17
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,114 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T02:32:15Z",
+      "score": 732,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T02:37:09Z",
+      "score": 286,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T23:05:55Z",
+      "score": 205,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T01:04:18Z",
+      "score": 151,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T00:07:54Z",
+      "score": 150,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T00:19:36Z",
+      "score": 84,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "US AI Compute to More Than Quintuple by 2028",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T21:24:28Z",
+      "score": 68,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51078365",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T01:49:16Z",
+      "score": 64,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51080492",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T00:21:13Z",
+      "score": 63,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079811",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T05:58:04.787Z"
+    },
     {
       "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
@@ -162,18 +270,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-27T13:00:01.816Z"
-    },
-    {
-      "title": "US bill would require identity checks to download certain AI models",
-      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-26T23:38:35Z",
-      "score": 118,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51068225",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T05:28:51.290Z"
     }
   ]
 }
