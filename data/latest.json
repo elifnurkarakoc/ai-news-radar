@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T05:58:04.787Z",
+  "generatedAt": "2026-12-28T16:16:46.385Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 14
+      "itemCount": 17
     },
     {
       "sourceName": "Lobsters",
@@ -49,6 +49,90 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T12:36:17Z",
+      "score": 611,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51086611",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T12:39:41Z",
+      "score": 244,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51086663",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T12:43:26Z",
+      "score": 80,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51086720",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
+    {
+      "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-27T22:55:25Z",
+      "score": 72,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51079145",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
+    {
+      "title": "Time for Anthropic to Build the Tower",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T03:57:44Z",
+      "score": 60,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51081568",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
+    {
+      "title": "‘The elite who are in control do not need to be human,’ says Anthropic engineer",
+      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T03:56:36Z",
+      "score": 58,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51081563",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
+    {
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-28T02:56:27Z",
+      "score": 21,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-28T16:16:46.385Z"
+    },
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
@@ -204,72 +288,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-27T22:04:32.267Z"
-    },
-    {
-      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T09:16:39Z",
-      "score": 169,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51072023",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T13:00:01.816Z"
-    },
-    {
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T04:46:00Z",
-      "score": 72,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51070459",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T13:00:01.816Z"
-    },
-    {
-      "title": "Ask HN: How Would AI Smell?",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T02:48:26Z",
-      "score": 69,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51069669",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T13:00:01.816Z"
-    },
-    {
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-27T12:25:25.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T13:00:01.816Z"
-    },
-    {
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-27T11:54:04.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T13:00:01.816Z"
-    },
-    {
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-27T10:05:56.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T13:00:01.816Z"
     }
   ]
 }

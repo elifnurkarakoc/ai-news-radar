@@ -4,7 +4,7 @@
 
 ## December 2026
 
-- [December 28, 2026](2026-12-28.md) · 9 items
+- [December 28, 2026](2026-12-28.md) · 16 items
 - [December 27, 2026](2026-12-27.md) · 11 items
 - [December 26, 2026](2026-12-26.md) · 12 items
 - [December 25, 2026](2026-12-25.md) · 22 items

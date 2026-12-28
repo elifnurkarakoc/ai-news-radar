@@ -25,12 +25,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 28, 2026, 5:58 AM UTC · **Last 24 hours:** 19 items
+**Last updated:** Dec 28, 2026, 4:16 PM UTC · **Last 24 hours:** 20 items
 
 ## AI (19)
 
-### Hacker News (16)
+### Hacker News (19)
 
+- [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211) · 611 points · [discussion](https://news.ycombinator.com/item?id=51086611)
+- [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) · 244 points · [discussion](https://news.ycombinator.com/item?id=51086663)
+- [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) · 80 points · [discussion](https://news.ycombinator.com/item?id=51086720)
+- [Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 72 points · [discussion](https://news.ycombinator.com/item?id=51079145)
+- [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/) · 60 points · [discussion](https://news.ycombinator.com/item?id=51081568)
+- [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://twitter.com/mgrczyk/status/2136614860826067238) · 58 points · [discussion](https://news.ycombinator.com/item?id=51081563)
 - [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · 732 points · [discussion](https://news.ycombinator.com/item?id=51080837)
 - [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871) · 286 points
 - [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) · 205 points · [discussion](https://news.ycombinator.com/item?id=51079241)
@@ -44,21 +50,18 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) · 160 points · [discussion](https://news.ycombinator.com/item?id=51074534)
 - [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027) · 92 points · [discussion](https://news.ycombinator.com/item?id=51077159)
 - [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) · 91 points · [discussion](https://news.ycombinator.com/item?id=51077249)
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) · 169 points · [discussion](https://news.ycombinator.com/item?id=51072023)
-- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) · 72 points · [discussion](https://news.ycombinator.com/item?id=51070459)
-- [Ask HN: How Would AI Smell?](https://news.ycombinator.com/item?id=51069669) · 69 points
 
-### Simon Willison's Weblog (3)
+## Frontend (1)
 
-- [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/)
-- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/)
-- [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/)
+### DEV Community (1)
+
+- [Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)](https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3) · 21 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 14 items |
+| Hacker News | ✅ 17 items |
 | Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 17 items |
 | Hugging Face Blog | ✅ 2 items |
