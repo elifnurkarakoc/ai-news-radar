@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T01:44:48.965Z",
+  "generatedAt": "2026-12-29T14:53:44.308Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 15
+      "itemCount": 17
     },
     {
       "sourceName": "Lobsters",
@@ -25,7 +25,7 @@
     {
       "sourceName": "arXiv",
       "succeeded": true,
-      "itemCount": 0
+      "itemCount": 10
     },
     {
       "sourceName": "React Blog",
@@ -49,6 +49,284 @@
     }
   ],
   "items": [
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T01:18:53Z",
+      "score": 916,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51097445",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T04:13:21Z",
+      "score": 403,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51098769",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T11:37:46Z",
+      "score": 347,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51102198",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T11:12:53Z",
+      "score": 282,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51101985",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T14:16:35Z",
+      "score": 178,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51104011",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "AI is making everything sound the same",
+      "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T05:47:47Z",
+      "score": 143,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51099528",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "American companies must protect 'open-weight' AI from regulatory capture",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T23:38:45Z",
+      "score": 89,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51096430",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Anthropic under fire for hoovering up metadata on Claude users",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T05:03:20Z",
+      "score": 64,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51099141",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+      "url": "https://news.ycombinator.com/item?id=51100230",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T07:17:37Z",
+      "score": 63,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51100230",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "UK jobs being 'devoured' by AI",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T10:41:16Z",
+      "score": 58,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51101734",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T10:49:54Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51101800",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Lite XL compiled into WebAssembly",
+      "url": "https://lite-xl.com/playground/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-29T04:44:57.996-06:00",
+      "score": 7,
+      "discussionUrl": "https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "HTML Cheat Sheet",
+      "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-28T23:58:05.621-06:00",
+      "score": 13,
+      "discussionUrl": "https://lobste.rs/s/jqfali/html_cheat_sheet",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "url": "https://arxiv.org/abs/2612.41482",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers",
+      "url": "https://arxiv.org/abs/2612.41478",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Penelope Chess: Two Paths to Victory",
+      "url": "https://arxiv.org/abs/2612.41516",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Compositional Gender Associations in Language Models",
+      "url": "https://arxiv.org/abs/2612.41493",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel",
+      "url": "https://arxiv.org/abs/2612.41536",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "url": "https://arxiv.org/abs/2612.41541",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition",
+      "url": "https://arxiv.org/abs/2612.41526",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "url": "https://arxiv.org/abs/2612.41563",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "TurkicLex: A Lexical Knowledge Graph for the Turkic Languages",
+      "url": "https://arxiv.org/abs/2612.41561",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "10 Dark Toggle Button Design in HTML & CSS",
+      "url": "https://dev.to/startupcafe/10-dark-toggle-button-design-in-html-css-2355",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-28T09:44:03Z",
+      "score": 71,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
     {
       "title": "Check if Claude's trojan ran on your device",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
@@ -216,114 +494,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-28T16:16:46.385Z"
-    },
-    {
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T02:32:15Z",
-      "score": 732,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51080837",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "url": "https://news.ycombinator.com/item?id=51080871",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T02:37:09Z",
-      "score": 286,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51080871",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T23:05:55Z",
-      "score": 205,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51079241",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T01:04:18Z",
-      "score": 151,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51080089",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-      "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T00:07:54Z",
-      "score": 150,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51079731",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "AI in 2050: Three obsessions and a utopia",
-      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T00:19:36Z",
-      "score": 84,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51079804",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "US AI Compute to More Than Quintuple by 2028",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T21:24:28Z",
-      "score": 68,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51078365",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-      "url": "https://arxiv.org/abs/2612.32252",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T01:49:16Z",
-      "score": 64,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51080492",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T00:21:13Z",
-      "score": 63,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51079811",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-28T05:58:04.787Z"
     }
   ]
 }

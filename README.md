@@ -25,12 +25,23 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 29, 2026, 1:44 AM UTC · **Last 24 hours:** 23 items
+**Last updated:** Dec 29, 2026, 2:53 PM UTC · **Last 24 hours:** 39 items
 
-## AI (22)
+## AI (34)
 
-### Hacker News (22)
+### Hacker News (24)
 
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · 916 points · [discussion](https://news.ycombinator.com/item?id=51097445)
+- [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/) · 403 points · [discussion](https://news.ycombinator.com/item?id=51098769)
+- [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) · 347 points · [discussion](https://news.ycombinator.com/item?id=51102198)
+- [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) · 282 points · [discussion](https://news.ycombinator.com/item?id=51101985)
+- [Google says attacker copied Gemini 4 Hydrogen and Carbon code](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · 178 points · [discussion](https://news.ycombinator.com/item?id=51104011)
+- [AI is making everything sound the same](https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/) · 143 points · [discussion](https://news.ycombinator.com/item?id=51099528)
+- [American companies must protect 'open-weight' AI from regulatory capture](https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/) · 89 points · [discussion](https://news.ycombinator.com/item?id=51096430)
+- [Anthropic under fire for hoovering up metadata on Claude users](https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502) · 64 points · [discussion](https://news.ycombinator.com/item?id=51099141)
+- [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230) · 63 points
+- [UK jobs being 'devoured' by AI](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) · 58 points · [discussion](https://news.ycombinator.com/item?id=51101734)
+- [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) · 52 points · [discussion](https://news.ycombinator.com/item?id=51101800)
 - [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) · 671 points · [discussion](https://news.ycombinator.com/item?id=51093851)
 - [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) · 400 points · [discussion](https://news.ycombinator.com/item?id=51093899)
 - [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · 280 points · [discussion](https://news.ycombinator.com/item?id=51093131)
@@ -44,31 +55,45 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 72 points · [discussion](https://news.ycombinator.com/item?id=51079145)
 - [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/) · 60 points · [discussion](https://news.ycombinator.com/item?id=51081568)
 - [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://twitter.com/mgrczyk/status/2136614860826067238) · 58 points · [discussion](https://news.ycombinator.com/item?id=51081563)
-- [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) · 732 points · [discussion](https://news.ycombinator.com/item?id=51080837)
-- [Anthropic trying to hide submissions on HN wrt kill authority for Claude](https://news.ycombinator.com/item?id=51080871) · 286 points
-- [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) · 205 points · [discussion](https://news.ycombinator.com/item?id=51079241)
-- [Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'](https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934) · 151 points · [discussion](https://news.ycombinator.com/item?id=51080089)
-- [Anthropic engineer argues Claude should have conditional lethal authority](https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes) · 150 points · [discussion](https://news.ycombinator.com/item?id=51079731)
-- [AI in 2050: Three obsessions and a utopia](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/) · 84 points · [discussion](https://news.ycombinator.com/item?id=51079804)
-- [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028) · 68 points · [discussion](https://news.ycombinator.com/item?id=51078365)
-- [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) · 64 points · [discussion](https://news.ycombinator.com/item?id=51080492)
-- [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/) · 63 points · [discussion](https://news.ycombinator.com/item?id=51079811)
 
-## Frontend (1)
+### arXiv (10)
 
-### DEV Community (1)
+- [ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)
+- [Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](https://arxiv.org/abs/2612.41478)
+- [Penelope Chess: Two Paths to Victory](https://arxiv.org/abs/2612.41516)
+- [Compositional Gender Associations in Language Models](https://arxiv.org/abs/2612.41493)
+- [An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verification Kernel](https://arxiv.org/abs/2612.41536)
+- [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](https://arxiv.org/abs/2612.41495)
+- [AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health](https://arxiv.org/abs/2612.41541)
+- [Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition](https://arxiv.org/abs/2612.41526)
+- [Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)
+- [TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561)
 
+## Frontend (5)
+
+### Lobsters (2)
+
+- [Lite XL compiled into WebAssembly](https://lite-xl.com/playground/) · 7 points · [discussion](https://lobste.rs/s/cgvwh0/lite_xl_compiled_into_webassembly)
+- [HTML Cheat Sheet](https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html) · 13 points · [discussion](https://lobste.rs/s/jqfali/html_cheat_sheet)
+
+### Smashing Magazine (1)
+
+- [Manual Vs. Automated Accessibility Testing: Where Each One Failed Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/)
+
+### DEV Community (2)
+
+- [10 Dark Toggle Button Design in HTML & CSS](https://dev.to/startupcafe/10-dark-toggle-button-design-in-html-css-2355) · 71 reactions
 - [Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)](https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3) · 21 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 15 items |
+| Hacker News | ✅ 17 items |
 | Lobsters | ✅ 4 items |
 | Simon Willison's Weblog | ✅ 14 items |
 | Hugging Face Blog | ✅ 0 items |
-| arXiv | ✅ 0 items |
+| arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |
 | Frontend Focus | ✅ 0 items |
