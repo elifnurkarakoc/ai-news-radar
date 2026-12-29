@@ -362,6 +362,172 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-29T14:53:44.308Z"
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T14:26:54Z",
+      "score": 876,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51104148",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T18:35:08Z",
+      "score": 586,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51107845",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T15:45:09Z",
+      "score": 414,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51105330",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T16:30:26Z",
+      "score": 224,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51106023",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T15:18:47Z",
+      "score": 177,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51104907",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T16:08:33Z",
+      "score": 92,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51105698",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Trust in Claude Is Eroding",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T20:46:58Z",
+      "score": 78,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109718",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T19:02:16Z",
+      "score": 76,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51108219",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Ask HN: With cheap cracked LLMs – will jailbreaking \"freemium\" services bloom?",
+      "url": "https://news.ycombinator.com/item?id=51104172",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T14:28:09Z",
+      "score": 64,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51104172",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T20:40:52Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51109643",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T18:59:30Z",
+      "score": 54,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51108165",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-29T11:48:51.220-06:00",
+      "score": 1,
+      "discussionUrl": "https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "When a Google AI Overview sends you to Baidu URLs and… there's something “strange”",
+      "url": "https://www.mjcachon.com/en/blog/ai-overviews-baidu/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-29T11:59:41.959-06:00",
+      "score": 3,
+      "discussionUrl": "https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T23:25:41.471Z"
     }
   ]
 }

@@ -25,12 +25,23 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 29, 2026, 2:53 PM UTC · **Last 24 hours:** 39 items
+**Last updated:** Dec 29, 2026, 11:25 PM UTC · **Last 24 hours:** 46 items
 
-## AI (34)
+## AI (42)
 
-### Hacker News (24)
+### Hacker News (29)
 
+- [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) · 876 points · [discussion](https://news.ycombinator.com/item?id=51104148)
+- [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) · 586 points · [discussion](https://news.ycombinator.com/item?id=51107845)
+- [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) · 414 points · [discussion](https://news.ycombinator.com/item?id=51105330)
+- [Small, quirky, needy: building language models from scratch \[video\]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) · 224 points · [discussion](https://news.ycombinator.com/item?id=51106023)
+- [What is "Glistening Summit"? Evidence of more fingerprinting inside Claude?](https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/) · 177 points · [discussion](https://news.ycombinator.com/item?id=51104907)
+- [Anthropic ignores training opt-out if your account is flagged for safety review](https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy) · 92 points · [discussion](https://news.ycombinator.com/item?id=51105698)
+- [Trust in Claude Is Eroding](https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding) · 78 points · [discussion](https://news.ycombinator.com/item?id=51109718)
+- [Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag](https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability) · 76 points · [discussion](https://news.ycombinator.com/item?id=51108219)
+- [Ask HN: With cheap cracked LLMs – will jailbreaking "freemium" services bloom?](https://news.ycombinator.com/item?id=51104172) · 64 points
+- [AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic](https://news.ycombinator.com/item?id=51109643) · 55 points
+- [Ask HN: What is the end game of AI?](https://news.ycombinator.com/item?id=51108165) · 54 points
 - [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · 916 points · [discussion](https://news.ycombinator.com/item?id=51097445)
 - [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2/) · 403 points · [discussion](https://news.ycombinator.com/item?id=51098769)
 - [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) · 347 points · [discussion](https://news.ycombinator.com/item?id=51102198)
@@ -49,12 +60,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986) · 61 points
 - [Claude Desktop ran hidden system checks on users' PCs](https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/) · 59 points · [discussion](https://news.ycombinator.com/item?id=51092266)
 - [AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51087197)
-- [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211) · 611 points · [discussion](https://news.ycombinator.com/item?id=51086611)
-- [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) · 244 points · [discussion](https://news.ycombinator.com/item?id=51086663)
-- [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) · 80 points · [discussion](https://news.ycombinator.com/item?id=51086720)
-- [Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/) · 72 points · [discussion](https://news.ycombinator.com/item?id=51079145)
-- [Time for Anthropic to Build the Tower](https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/) · 60 points · [discussion](https://news.ycombinator.com/item?id=51081568)
-- [‘The elite who are in control do not need to be human,’ says Anthropic engineer](https://twitter.com/mgrczyk/status/2136614860826067238) · 58 points · [discussion](https://news.ycombinator.com/item?id=51081563)
+
+### Lobsters (2)
+
+- [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) · 1 point · [discussion](https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai)
+- [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/) · 3 points · [discussion](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu)
+
+### Simon Willison's Weblog (1)
+
+- [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
 
 ### arXiv (10)
 
@@ -69,7 +83,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)
 - [TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561)
 
-## Frontend (5)
+## Frontend (4)
 
 ### Lobsters (2)
 
@@ -80,18 +94,17 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 - [Manual Vs. Automated Accessibility Testing: Where Each One Failed Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/)
 
-### DEV Community (2)
+### DEV Community (1)
 
 - [10 Dark Toggle Button Design in HTML & CSS](https://dev.to/startupcafe/10-dark-toggle-button-design-in-html-css-2355) · 71 reactions
-- [Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)](https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3) · 21 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 17 items |
-| Lobsters | ✅ 4 items |
-| Simon Willison's Weblog | ✅ 14 items |
+| Hacker News | ✅ 21 items |
+| Lobsters | ✅ 7 items |
+| Simon Willison's Weblog | ✅ 15 items |
 | Hugging Face Blog | ✅ 0 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
