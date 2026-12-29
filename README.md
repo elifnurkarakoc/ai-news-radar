@@ -25,12 +25,19 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 28, 2026, 4:16 PM UTC · **Last 24 hours:** 20 items
+**Last updated:** Dec 29, 2026, 1:44 AM UTC · **Last 24 hours:** 23 items
 
-## AI (19)
+## AI (22)
 
-### Hacker News (19)
+### Hacker News (22)
 
+- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) · 671 points · [discussion](https://news.ycombinator.com/item?id=51093851)
+- [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) · 400 points · [discussion](https://news.ycombinator.com/item?id=51093899)
+- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · 280 points · [discussion](https://news.ycombinator.com/item?id=51093131)
+- [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) · 144 points · [discussion](https://news.ycombinator.com/item?id=51091536)
+- [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986) · 61 points
+- [Claude Desktop ran hidden system checks on users' PCs](https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/) · 59 points · [discussion](https://news.ycombinator.com/item?id=51092266)
+- [AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51087197)
 - [Anthropic is stealing researchers' work worldwide–and banning their accounts](https://twitter.com/centendwiz/status/2137249654743941211) · 611 points · [discussion](https://news.ycombinator.com/item?id=51086611)
 - [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) · 244 points · [discussion](https://news.ycombinator.com/item?id=51086663)
 - [FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/) · 80 points · [discussion](https://news.ycombinator.com/item?id=51086720)
@@ -46,10 +53,6 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028) · 68 points · [discussion](https://news.ycombinator.com/item?id=51078365)
 - [Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252) · 64 points · [discussion](https://news.ycombinator.com/item?id=51080492)
 - [Running neural nets in Super Mario Bros. via arbitrary code execution](https://echo.ls/smb1-ace/) · 63 points · [discussion](https://news.ycombinator.com/item?id=51079811)
-- [Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023](https://epoch.ai/data-insights/nvidia-euv-capacity-share) · 305 points · [discussion](https://news.ycombinator.com/item?id=51073598)
-- [Dedicated Cryptanalysis Safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/) · 160 points · [discussion](https://news.ycombinator.com/item?id=51074534)
-- [Things AI won't do in 2027](https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027) · 92 points · [discussion](https://news.ycombinator.com/item?id=51077159)
-- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de) · 91 points · [discussion](https://news.ycombinator.com/item?id=51077249)
 
 ## Frontend (1)
 
@@ -61,10 +64,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 17 items |
+| Hacker News | ✅ 15 items |
 | Lobsters | ✅ 4 items |
-| Simon Willison's Weblog | ✅ 17 items |
-| Hugging Face Blog | ✅ 2 items |
+| Simon Willison's Weblog | ✅ 14 items |
+| Hugging Face Blog | ✅ 0 items |
 | arXiv | ✅ 0 items |
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 1 item |

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T16:16:46.385Z",
+  "generatedAt": "2026-12-29T01:44:48.965Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 17
+      "itemCount": 15
     },
     {
       "sourceName": "Lobsters",
@@ -15,12 +15,12 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 17
+      "itemCount": 14
     },
     {
       "sourceName": "Hugging Face Blog",
       "succeeded": true,
-      "itemCount": 2
+      "itemCount": 0
     },
     {
       "sourceName": "arXiv",
@@ -49,6 +49,90 @@
     }
   ],
   "items": [
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T20:36:56Z",
+      "score": 671,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T20:39:57Z",
+      "score": 400,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T19:51:59Z",
+      "score": 280,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T18:06:20Z",
+      "score": 144,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Doomerism is more exhausting than AI",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T16:29:37Z",
+      "score": 61,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51089986",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T18:51:26Z",
+      "score": 59,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51092266",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "AI will go down as the worst invention by humankind",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T13:25:04Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51087197",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
     {
       "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
@@ -240,54 +324,6 @@
         "ai"
       ],
       "discoveredAt": "2026-12-28T05:58:04.787Z"
-    },
-    {
-      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T13:29:24Z",
-      "score": 305,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51073598",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T22:04:32.267Z"
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T15:01:07Z",
-      "score": 160,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51074534",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T22:04:32.267Z"
-    },
-    {
-      "title": "Things AI won't do in 2027",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T19:18:59Z",
-      "score": 92,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51077159",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T22:04:32.267Z"
-    },
-    {
-      "title": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-27T19:28:49Z",
-      "score": 91,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51077249",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-27T22:04:32.267Z"
     }
   ]
 }

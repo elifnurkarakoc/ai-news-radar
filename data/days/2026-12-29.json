@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-29",
+  "items": [
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T20:36:56Z",
+      "score": 671,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T20:39:57Z",
+      "score": 400,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T19:51:59Z",
+      "score": 280,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T18:06:20Z",
+      "score": 144,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Doomerism is more exhausting than AI",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T16:29:37Z",
+      "score": 61,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51089986",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "Claude Desktop ran hidden system checks on users' PCs",
+      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T18:51:26Z",
+      "score": 59,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51092266",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    },
+    {
+      "title": "AI will go down as the worst invention by humankind",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-28T13:25:04Z",
+      "score": 51,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51087197",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-29T01:44:48.965Z"
+    }
+  ]
+}
