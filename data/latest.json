@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T23:25:41.471Z",
+  "generatedAt": "2026-12-30T05:58:55.948Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 21
+      "itemCount": 20
     },
     {
       "sourceName": "Lobsters",
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 15
+      "itemCount": 13
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,174 @@
     }
   ],
   "items": [
+    {
+      "title": "ChatGPT is not your friend",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T01:09:28Z",
+      "score": 154,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T15:16:26Z",
+      "score": 133,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51104864",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-29T11:30:35Z",
+      "score": 88,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T02:47:06Z",
+      "score": 66,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-30T01:19:23.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
+      "url": "https://arxiv.org/abs/2612.45520",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
+      "url": "https://arxiv.org/abs/2612.45557",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
+      "url": "https://arxiv.org/abs/2612.45573",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+      "url": "https://arxiv.org/abs/2612.45603",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
+      "url": "https://arxiv.org/abs/2612.45621",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
     {
       "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
       "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
@@ -492,90 +660,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-29T14:53:44.308Z"
-    },
-    {
-      "title": "Check if Claude's trojan ran on your device",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T20:36:56Z",
-      "score": 671,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51093851",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
-    },
-    {
-      "title": "Fraude – Anthropic Wall of Shame",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T20:39:57Z",
-      "score": 400,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51093899",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
-    },
-    {
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T19:51:59Z",
-      "score": 280,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51093131",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
-    },
-    {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T18:06:20Z",
-      "score": 144,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51091536",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
-    },
-    {
-      "title": "Doomerism is more exhausting than AI",
-      "url": "https://news.ycombinator.com/item?id=51089986",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T16:29:37Z",
-      "score": 61,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51089986",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
-    },
-    {
-      "title": "Claude Desktop ran hidden system checks on users' PCs",
-      "url": "https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T18:51:26Z",
-      "score": 59,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51092266",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
-    },
-    {
-      "title": "AI will go down as the worst invention by humankind",
-      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-28T13:25:04Z",
-      "score": 51,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51087197",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-29T01:44:48.965Z"
     }
   ]
 }

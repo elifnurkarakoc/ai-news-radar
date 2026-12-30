@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 29, 2026, 11:25 PM UTC · **Last 24 hours:** 46 items
+**Last updated:** Dec 30, 2026, 5:58 AM UTC · **Last 24 hours:** 55 items
 
-## AI (42)
+## AI (50)
 
-### Hacker News (29)
+### Hacker News (25)
 
+- [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) · 154 points · [discussion](https://news.ycombinator.com/item?id=51112813)
+- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) · 88 points · [discussion](https://news.ycombinator.com/item?id=51102137)
+- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) · 66 points · [discussion](https://news.ycombinator.com/item?id=51113632)
 - [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) · 876 points · [discussion](https://news.ycombinator.com/item?id=51104148)
 - [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) · 586 points · [discussion](https://news.ycombinator.com/item?id=51107845)
 - [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) · 414 points · [discussion](https://news.ycombinator.com/item?id=51105330)
@@ -53,25 +56,30 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Ask HN: Did Anthropic succeed in their quest to become the most hated company?](https://news.ycombinator.com/item?id=51100230) · 63 points
 - [UK jobs being 'devoured' by AI](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) · 58 points · [discussion](https://news.ycombinator.com/item?id=51101734)
 - [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) · 52 points · [discussion](https://news.ycombinator.com/item?id=51101800)
-- [Check if Claude's trojan ran on your device](https://github.com/LayoutXML/Umber-Finch-check) · 671 points · [discussion](https://news.ycombinator.com/item?id=51093851)
-- [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude/?lang=en) · 400 points · [discussion](https://news.ycombinator.com/item?id=51093899)
-- [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) · 280 points · [discussion](https://news.ycombinator.com/item?id=51093131)
-- [Mistral AI discloses breach, asks users to rotate credentials](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) · 144 points · [discussion](https://news.ycombinator.com/item?id=51091536)
-- [Doomerism is more exhausting than AI](https://news.ycombinator.com/item?id=51089986) · 61 points
-- [Claude Desktop ran hidden system checks on users' PCs](https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/) · 59 points · [discussion](https://news.ycombinator.com/item?id=51092266)
-- [AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/) · 51 points · [discussion](https://news.ycombinator.com/item?id=51087197)
 
 ### Lobsters (2)
 
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) · 1 point · [discussion](https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai)
 - [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/) · 3 points · [discussion](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu)
 
-### Simon Willison's Weblog (1)
+### Simon Willison's Weblog (3)
 
+- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
+- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
 - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
 
-### arXiv (10)
+### arXiv (20)
 
+- [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)
+- [Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right](https://arxiv.org/abs/2612.45520)
+- [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)
+- [Steering with a Single Token Can Change a Language Model's Choice of Strategy](https://arxiv.org/abs/2612.45557)
+- [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)
+- [BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression](https://arxiv.org/abs/2612.45573)
+- [ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design](https://arxiv.org/abs/2612.45519)
+- [GATOR: What Makes Conversations Successful in Collaborative Navigation?](https://arxiv.org/abs/2612.45603)
+- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553)
+- [Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model](https://arxiv.org/abs/2612.45621)
 - [ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](https://arxiv.org/abs/2612.41482)
 - [Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](https://arxiv.org/abs/2612.41478)
 - [Penelope Chess: Two Paths to Victory](https://arxiv.org/abs/2612.41516)
@@ -83,7 +91,11 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)
 - [TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561)
 
-## Frontend (4)
+## Frontend (5)
+
+### Hacker News (1)
+
+- [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html) · 133 points · [discussion](https://news.ycombinator.com/item?id=51104864)
 
 ### Lobsters (2)
 
@@ -102,9 +114,9 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 21 items |
+| Hacker News | ✅ 20 items |
 | Lobsters | ✅ 7 items |
-| Simon Willison's Weblog | ✅ 15 items |
+| Simon Willison's Weblog | ✅ 13 items |
 | Hugging Face Blog | ✅ 0 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
