@@ -227,6 +227,90 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-30T14:01:58.340Z"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T16:38:29Z",
+      "score": 626,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120884",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
+    },
+    {
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T18:09:34Z",
+      "score": 405,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51121955",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
+    },
+    {
+      "title": "Nobody asked for this AI future",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T20:14:05Z",
+      "score": 159,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51123733",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
+    },
+    {
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T19:13:52Z",
+      "score": 109,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51122825",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
+    },
+    {
+      "title": "Claude is refusing to do a ton of math now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T12:10:02Z",
+      "score": 85,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51117896",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
+    },
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T15:42:51Z",
+      "score": 63,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51120164",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
+    },
+    {
+      "title": "Anthropic is building a program to get right wing medias on board",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T15:05:26Z",
+      "score": 55,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51119693",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T23:29:46.448Z"
     }
   ]
 }
