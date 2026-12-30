@@ -168,6 +168,65 @@
         "ai"
       ],
       "discoveredAt": "2026-12-30T05:58:55.948Z"
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T04:39:27Z",
+      "score": 801,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51114459",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T14:01:58.340Z"
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T06:35:19Z",
+      "score": 170,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51115249",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T14:01:58.340Z"
+    },
+    {
+      "title": "Anthropic's hidden tracking tool in Claude",
+      "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+      "sourceName": "Lobsters",
+      "publishedAt": "2026-12-30T02:09:29.522-06:00",
+      "score": 0,
+      "discussionUrl": "https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T14:01:58.340Z"
+    },
+    {
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-30T14:01:58.340Z"
+    },
+    {
+      "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+      "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-29T06:13:54Z",
+      "score": 18,
+      "scoreUnit": "reactions",
+      "topics": [
+        "ai",
+        "frontend"
+      ],
+      "discoveredAt": "2026-12-30T14:01:58.340Z"
     }
   ]
 }

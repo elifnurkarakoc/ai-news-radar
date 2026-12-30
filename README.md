@@ -25,12 +25,14 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 30, 2026, 5:58 AM UTC · **Last 24 hours:** 55 items
+**Last updated:** Dec 30, 2026, 2:01 PM UTC · **Last 24 hours:** 60 items
 
-## AI (50)
+## AI (55)
 
-### Hacker News (25)
+### Hacker News (27)
 
+- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) · 801 points · [discussion](https://news.ycombinator.com/item?id=51114459)
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) · 170 points · [discussion](https://news.ycombinator.com/item?id=51115249)
 - [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) · 154 points · [discussion](https://news.ycombinator.com/item?id=51112813)
 - [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) · 88 points · [discussion](https://news.ycombinator.com/item?id=51102137)
 - [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) · 66 points · [discussion](https://news.ycombinator.com/item?id=51113632)
@@ -57,13 +59,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [UK jobs being 'devoured' by AI](https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed) · 58 points · [discussion](https://news.ycombinator.com/item?id=51101734)
 - [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) · 52 points · [discussion](https://news.ycombinator.com/item?id=51101800)
 
-### Lobsters (2)
+### Lobsters (3)
 
+- [Anthropic's hidden tracking tool in Claude](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) · 0 points · [discussion](https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude)
 - [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/) · 1 point · [discussion](https://lobste.rs/s/4tosum/niels_provos_on_bcrypt_honeypots_ai)
 - [When a Google AI Overview sends you to Baidu URLs and… there's something “strange”](https://www.mjcachon.com/en/blog/ai-overviews-baidu/) · 3 points · [discussion](https://lobste.rs/s/vsnifk/when_google_ai_overview_sends_you_baidu)
 
-### Simon Willison's Weblog (3)
+### Simon Willison's Weblog (4)
 
+- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)
 - [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
 - [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
 - [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
@@ -91,7 +95,11 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework](https://arxiv.org/abs/2612.41563)
 - [TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561)
 
-## Frontend (5)
+### DEV Community (1)
+
+- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l) · 18 reactions
+
+## Frontend (6)
 
 ### Hacker News (1)
 
@@ -106,16 +114,17 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 - [Manual Vs. Automated Accessibility Testing: Where Each One Failed Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/)
 
-### DEV Community (1)
+### DEV Community (2)
 
+- [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l) · 18 reactions
 - [10 Dark Toggle Button Design in HTML & CSS](https://dev.to/startupcafe/10-dark-toggle-button-design-in-html-css-2355) · 71 reactions
 
 ## Source status in the last run
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 20 items |
-| Lobsters | ✅ 7 items |
+| Hacker News | ✅ 16 items |
+| Lobsters | ✅ 8 items |
 | Simon Willison's Weblog | ✅ 13 items |
 | Hugging Face Blog | ✅ 0 items |
 | arXiv | ✅ 10 items |
