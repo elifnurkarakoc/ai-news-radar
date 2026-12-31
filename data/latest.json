@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:29:46.448Z",
+  "generatedAt": "2026-12-31T05:59:56.261Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 13
+      "itemCount": 12
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,142 @@
     }
   ],
   "items": [
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-31T01:14:32Z",
+      "score": 347,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51127182",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-31T04:22:03Z",
+      "score": 134,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51128612",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "The Most Important Question of the Post-AI Era",
+      "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-30T23:16:43Z",
+      "score": 58,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51126021",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/abs/2612.47202",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://arxiv.org/abs/2612.47240",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "url": "https://arxiv.org/abs/2612.47203",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction",
+      "url": "https://arxiv.org/abs/2612.47326",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "url": "https://arxiv.org/abs/2612.47207",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech",
+      "url": "https://arxiv.org/abs/2612.47343",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/abs/2612.47254",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Less Is More: Grounding Patient Simulators in Real Conversations",
+      "url": "https://arxiv.org/abs/2612.47347",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "url": "https://arxiv.org/abs/2612.47265",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
+    {
+      "title": "ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights",
+      "url": "https://arxiv.org/abs/2612.47363",
+      "sourceName": "arXiv",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2026-12-31T05:59:56.261Z"
+    },
     {
       "title": "How LLMs work, an intuitive and visual guide",
       "url": "https://www.jonathanlhuang.com/llms/",
@@ -191,174 +327,6 @@
         "frontend"
       ],
       "discoveredAt": "2026-12-30T14:01:58.340Z"
-    },
-    {
-      "title": "ChatGPT is not your friend",
-      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-30T01:09:28Z",
-      "score": 154,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51112813",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-      "url": "https://john-leitch.github.io/win31.html",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-29T15:16:26Z",
-      "score": 133,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51104864",
-      "topics": [
-        "frontend"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "url": "https://github.com/colombo-77/trapman",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-29T11:30:35Z",
-      "score": 88,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51102137",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-30T02:47:06Z",
-      "score": 66,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51113632",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Jarvis",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-30T01:28:11.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-30T01:19:23.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
-      "url": "https://arxiv.org/abs/2612.45468",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right",
-      "url": "https://arxiv.org/abs/2612.45520",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-      "url": "https://arxiv.org/abs/2612.45484",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Steering with a Single Token Can Change a Language Model's Choice of Strategy",
-      "url": "https://arxiv.org/abs/2612.45557",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-      "url": "https://arxiv.org/abs/2612.45506",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression",
-      "url": "https://arxiv.org/abs/2612.45573",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-      "url": "https://arxiv.org/abs/2612.45519",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
-      "url": "https://arxiv.org/abs/2612.45603",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
-      "url": "https://arxiv.org/abs/2612.45553",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
-    },
-    {
-      "title": "Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model",
-      "url": "https://arxiv.org/abs/2612.45621",
-      "sourceName": "arXiv",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-30T05:58:55.948Z"
     }
   ]
 }

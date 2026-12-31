@@ -25,12 +25,15 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Dec 30, 2026, 11:29 PM UTC · **Last 24 hours:** 28 items
+**Last updated:** Dec 31, 2026, 5:59 AM UTC · **Last 24 hours:** 25 items
 
-## AI (27)
+## AI (25)
 
 ### Hacker News (12)
 
+- [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/) · 347 points · [discussion](https://news.ycombinator.com/item?id=51127182)
+- [Request Your Claude Data](https://declauding.org/) · 134 points · [discussion](https://news.ycombinator.com/item?id=51128612)
+- [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote) · 58 points · [discussion](https://news.ycombinator.com/item?id=51126021)
 - [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/) · 626 points · [discussion](https://news.ycombinator.com/item?id=51120884)
 - [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) · 405 points · [discussion](https://news.ycombinator.com/item?id=51121955)
 - [Nobody asked for this AI future](https://www.natesilver.net/p/nobody-asked-for-this-ai-future) · 159 points · [discussion](https://news.ycombinator.com/item?id=51123733)
@@ -40,42 +43,33 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [Anthropic is building a program to get right wing medias on board](https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/) · 55 points · [discussion](https://news.ycombinator.com/item?id=51119693)
 - [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) · 801 points · [discussion](https://news.ycombinator.com/item?id=51114459)
 - [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/) · 170 points · [discussion](https://news.ycombinator.com/item?id=51115249)
-- [ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html) · 154 points · [discussion](https://news.ycombinator.com/item?id=51112813)
-- [Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX](https://github.com/colombo-77/trapman) · 88 points · [discussion](https://news.ycombinator.com/item?id=51102137)
-- [AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026) · 66 points · [discussion](https://news.ycombinator.com/item?id=51113632)
 
 ### Lobsters (1)
 
 - [Anthropic's hidden tracking tool in Claude](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) · 0 points · [discussion](https://lobste.rs/s/qxr6vd/anthropic_s_hidden_tracking_tool_claude)
 
-### Simon Willison's Weblog (3)
+### Simon Willison's Weblog (1)
 
 - [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)
-- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
-- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
 
 ### arXiv (10)
 
-- [Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network](https://arxiv.org/abs/2612.45468)
-- [Gifted Education for Capable LLMs: What Sparse Teaching Improves When Every Answer Is Right](https://arxiv.org/abs/2612.45520)
-- [How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System](https://arxiv.org/abs/2612.45484)
-- [Steering with a Single Token Can Change a Language Model's Choice of Strategy](https://arxiv.org/abs/2612.45557)
-- [The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents](https://arxiv.org/abs/2612.45506)
-- [BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression](https://arxiv.org/abs/2612.45573)
-- [ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design](https://arxiv.org/abs/2612.45519)
-- [GATOR: What Makes Conversations Successful in Collaborative Navigation?](https://arxiv.org/abs/2612.45603)
-- [An AI-Augmented Holistic Approach to Building Maintenance](https://arxiv.org/abs/2612.45553)
-- [Context-Slot Priors in AI Source Selection for AEO and GEO: Controlled Measurements on One Model](https://arxiv.org/abs/2612.45621)
+- [Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations](https://arxiv.org/abs/2612.47202)
+- [Dory2.0 4B: A Looped Language Model That Teaches Itself](https://arxiv.org/abs/2612.47240)
+- [Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making](https://arxiv.org/abs/2612.47203)
+- [LLM Extractor Errors Are Not Random: Protagonist Bias in Knowledge Graph Extraction](https://arxiv.org/abs/2612.47326)
+- [Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](https://arxiv.org/abs/2612.47207)
+- [Updated Facts Answer the Wrong Questions: Knowledge Editing Across Text and Speech](https://arxiv.org/abs/2612.47343)
+- [Machine Studying](https://arxiv.org/abs/2612.47254)
+- [Less Is More: Grounding Patient Simulators in Real Conversations](https://arxiv.org/abs/2612.47347)
+- [Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts](https://arxiv.org/abs/2612.47265)
+- [ATLAS - Actionable Topic Learning At Scale: Distilling LLM Expertise into Actionable Insights](https://arxiv.org/abs/2612.47363)
 
 ### DEV Community (1)
 
 - [Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React](https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l) · 18 reactions
 
-## Frontend (2)
-
-### Hacker News (1)
-
-- [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html) · 133 points · [discussion](https://news.ycombinator.com/item?id=51104864)
+## Frontend (1)
 
 ### DEV Community (1)
 
@@ -87,7 +81,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 | --- | --- |
 | Hacker News | ✅ 11 items |
 | Lobsters | ✅ 8 items |
-| Simon Willison's Weblog | ✅ 13 items |
+| Simon Willison's Weblog | ✅ 12 items |
 | Hugging Face Blog | ✅ 0 items |
 | arXiv | ✅ 10 items |
 | React Blog | ✅ 0 items |
