@@ -2,6 +2,10 @@
 
 [← Home](../README.md)
 
+## January 2027
+
+- [January 1, 2027](2027-01-01.md) · 17 items
+
 ## December 2026
 
 - [December 31, 2026](2026-12-31.md) · 31 items
