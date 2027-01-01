@@ -178,6 +178,124 @@
         "ai"
       ],
       "discoveredAt": "2027-01-01T06:32:23.098Z"
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T12:02:37Z",
+      "score": 389,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51145835",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T15:04:49Z",
+      "score": 360,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147543",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T15:42:20Z",
+      "score": 182,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147905",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T13:04:49Z",
+      "score": 172,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51146328",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T16:38:30Z",
+      "score": 131,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148557",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "sourceName": "Hacker News",
+      "publishedAt": "2026-12-31T22:05:00Z",
+      "score": 69,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51139410",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Crusader Kings III and AI Use",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T16:24:32Z",
+      "score": 67,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51148392",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Doing more with less in the age of AI",
+      "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
+      "sourceName": "Lobsters",
+      "publishedAt": "2027-01-01T12:20:05.758-06:00",
+      "score": 3,
+      "discussionUrl": "https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+      "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+      "sourceName": "Smashing Magazine",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
+    },
+    {
+      "title": "Show DEV: Forxé Cozy Cabin (PART 7) — Schrödinger's Secret Santa Quantum Gift Box 🎄🎁",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-7-schrodingers-secret-santa-quantum-gift-box-1835",
+      "sourceName": "DEV Community",
+      "publishedAt": "2026-12-26T09:42:31Z",
+      "score": 47,
+      "scoreUnit": "reactions",
+      "topics": [
+        "frontend"
+      ],
+      "discoveredAt": "2027-01-01T19:44:14.275Z"
     }
   ]
 }
