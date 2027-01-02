@@ -98,6 +98,40 @@
         "ai"
       ],
       "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T11:58:16Z",
+      "score": 97,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51159124",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T13:28:43.347Z"
+    },
+    {
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "url": "https://www.nerfcheck.com",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T01:39:18Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51155017",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T13:28:43.347Z"
+    },
+    {
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2027-01-02T09:01:52.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T13:28:43.347Z"
     }
   ]
 }

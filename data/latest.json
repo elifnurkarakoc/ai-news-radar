@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:52:23.989Z",
+  "generatedAt": "2027-01-02T13:28:43.347Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
@@ -15,7 +15,7 @@
     {
       "sourceName": "Simon Willison's Weblog",
       "succeeded": true,
-      "itemCount": 11
+      "itemCount": 12
     },
     {
       "sourceName": "Hugging Face Blog",
@@ -49,6 +49,40 @@
     }
   ],
   "items": [
+    {
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "url": "https://data.pewdiepie.com/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T11:58:16Z",
+      "score": 97,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51159124",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T13:28:43.347Z"
+    },
+    {
+      "title": "Gemini 4 Neon is in a sustained nerf",
+      "url": "https://www.nerfcheck.com",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T01:39:18Z",
+      "score": 52,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51155017",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T13:28:43.347Z"
+    },
+    {
+      "title": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "sourceName": "Simon Willison's Weblog",
+      "publishedAt": "2027-01-02T09:01:52.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T13:28:43.347Z"
+    },
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
       "url": "https://news.ycombinator.com/item?id=51147014",
@@ -264,184 +298,6 @@
         "frontend"
       ],
       "discoveredAt": "2027-01-01T19:44:14.275Z"
-    },
-    {
-      "title": "Ask HN: Good alternatives to Claude?",
-      "url": "https://news.ycombinator.com/item?id=51139409",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T22:05:00Z",
-      "score": 261,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51139409",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "AI isn't out of control. Its CEOs are",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "sourceName": "Hacker News",
-      "publishedAt": "2027-01-01T01:20:18Z",
-      "score": 156,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51141318",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T23:58:38Z",
-      "score": 117,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51140488",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "sourceName": "Hacker News",
-      "publishedAt": "2027-01-01T02:27:19Z",
-      "score": 60,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51141956",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Quoting Ben Collins",
-      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2027-01-01T01:39:12.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "unkernel",
-      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-31T23:47:39.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Grok 5 and River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
-      "sourceName": "Simon Willison's Weblog",
-      "publishedAt": "2026-12-31T23:33:36.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-      "url": "https://arxiv.org/abs/2612.49216",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
-      "url": "https://arxiv.org/abs/2612.49225",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
-      "url": "https://arxiv.org/abs/2612.49247",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "TokenDSP: Training-Free Prompt Compression via Spectral Residual and Information-Theoretic Analysis of Token Embeddings",
-      "url": "https://arxiv.org/abs/2612.49230",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-      "url": "https://arxiv.org/abs/2612.49257",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis",
-      "url": "https://arxiv.org/abs/2612.49266",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
-      "url": "https://arxiv.org/abs/2612.49295",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "Self-Critic Reinforcement Learning: Learning to Critique Transfers to Generation",
-      "url": "https://arxiv.org/abs/2612.49345",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "On the reliability of introspective self-reports in language models",
-      "url": "https://arxiv.org/abs/2612.49305",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models",
-      "url": "https://arxiv.org/abs/2612.49349",
-      "sourceName": "arXiv",
-      "publishedAt": "2027-01-01T05:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2027-01-01T06:32:23.098Z"
     }
   ]
 }
