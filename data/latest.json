@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T19:44:14.275Z",
+  "generatedAt": "2027-01-02T05:52:23.989Z",
   "windowHours": 24,
   "sourceOutcomes": [
     {
       "sourceName": "Hacker News",
       "succeeded": true,
-      "itemCount": 13
+      "itemCount": 10
     },
     {
       "sourceName": "Lobsters",
@@ -45,10 +45,108 @@
     {
       "sourceName": "DEV Community",
       "succeeded": true,
-      "itemCount": 4
+      "itemCount": 3
     }
   ],
   "items": [
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T14:12:19Z",
+      "score": 430,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147014",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T20:54:03Z",
+      "score": 191,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51152038",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T01:14:47Z",
+      "score": 145,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51154827",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T17:20:37Z",
+      "score": 65,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51149095",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
     {
       "title": "Tell HN: You can't ever change your Anthropic email",
       "url": "https://news.ycombinator.com/item?id=51145835",
@@ -344,136 +442,6 @@
         "ai"
       ],
       "discoveredAt": "2027-01-01T06:32:23.098Z"
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T15:01:25Z",
-      "score": 1240,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51133672",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T19:00:34Z",
-      "score": 297,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51137223",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T15:09:24Z",
-      "score": 245,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51133791",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T21:12:35Z",
-      "score": 230,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51138850",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Unrequested \"safety\" changes by Claude",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T13:49:01Z",
-      "score": 116,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51132673",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
-      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T19:27:22Z",
-      "score": 92,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51137617",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-      "url": "https://news.ycombinator.com/item?id=51130664",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T09:58:59Z",
-      "score": 68,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51130664",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Microsoft's AI Chief: 15 predictions for 2027",
-      "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T16:34:00Z",
-      "score": 66,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51135083",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "sourceName": "Hacker News",
-      "publishedAt": "2026-12-31T22:05:10Z",
-      "score": 52,
-      "discussionUrl": "https://news.ycombinator.com/item?id=51139415",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett",
-      "url": "https://www.youtube.com/watch?v=ec9bL6xDotI",
-      "sourceName": "Lobsters",
-      "publishedAt": "2026-12-31T10:59:06.664-06:00",
-      "score": 6,
-      "discussionUrl": "https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
-    },
-    {
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "sourceName": "Hugging Face Blog",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "topics": [
-        "ai"
-      ],
-      "discoveredAt": "2026-12-31T23:25:20.243Z"
     }
   ]
 }

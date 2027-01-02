@@ -25,12 +25,16 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 </details>
 
-**Last updated:** Jan 1, 2027, 7:44 PM UTC · **Last 24 hours:** 38 items
+**Last updated:** Jan 2, 2027, 5:52 AM UTC · **Last 24 hours:** 36 items
 
-## AI (36)
+## AI (34)
 
-### Hacker News (20)
+### Hacker News (15)
 
+- [Ask HN: What tools are you using to avoid AI lock in?](https://news.ycombinator.com/item?id=51147014) · 430 points
+- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265) · 191 points · [discussion](https://news.ycombinator.com/item?id=51152038)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) · 145 points · [discussion](https://news.ycombinator.com/item?id=51154827)
+- [Anthropic says it 'unintentionally' sent chat and location data to a third party](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift) · 65 points · [discussion](https://news.ycombinator.com/item?id=51149095)
 - [Tell HN: You can't ever change your Anthropic email](https://news.ycombinator.com/item?id=51145835) · 389 points
 - [Silicon Valley's obsession with AI looks a lot like religion (2024)](https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/) · 360 points · [discussion](https://news.ycombinator.com/item?id=51147543)
 - [The frustrations of Show HN in the AI age](https://timjansen.id/p/feed/post/21) · 182 points · [discussion](https://news.ycombinator.com/item?id=51147905)
@@ -42,20 +46,10 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [AI isn't out of control. Its CEOs are](https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are) · 156 points · [discussion](https://news.ycombinator.com/item?id=51141318)
 - [Ask HN: What explains Anthropic's recent string of unpopular decisions?](https://news.ycombinator.com/item?id=51140488) · 117 points
 - [Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks](https://pathguided.com/reports/workhorses) · 60 points · [discussion](https://news.ycombinator.com/item?id=51141956)
-- [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) · 1240 points · [discussion](https://news.ycombinator.com/item?id=51133672)
-- [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) · 297 points · [discussion](https://news.ycombinator.com/item?id=51137223)
-- [OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History](https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/) · 245 points · [discussion](https://news.ycombinator.com/item?id=51133791)
-- [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212) · 230 points · [discussion](https://news.ycombinator.com/item?id=51138850)
-- [Unrequested "safety" changes by Claude](https://claude-safety-audit.hambonethewise.workers.dev) · 116 points · [discussion](https://news.ycombinator.com/item?id=51132673)
-- [Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent) · 92 points · [discussion](https://news.ycombinator.com/item?id=51137617)
-- [2027 inflation comes early: Gemini Flash API prices double Jan 1](https://news.ycombinator.com/item?id=51130664) · 68 points
-- [Microsoft's AI Chief: 15 predictions for 2027](https://twitter.com/mustafasuleyman/status/2137942334503370810) · 66 points · [discussion](https://news.ycombinator.com/item?id=51135083)
-- [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions) · 52 points · [discussion](https://news.ycombinator.com/item?id=51139415)
 
-### Lobsters (2)
+### Lobsters (1)
 
 - [Doing more with less in the age of AI](https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/) · 3 points · [discussion](https://lobste.rs/s/uhjlwk/doing_more_with_less_age_ai)
-- [FOSSY 2026: Copyright is bad, actually, and maybe not all the LLMs are by Matthew Garrett](https://www.youtube.com/watch?v=ec9bL6xDotI) · 6 points · [discussion](https://lobste.rs/s/dfykch/fossy_2026_copyright_is_bad_actually)
 
 ### Simon Willison's Weblog (3)
 
@@ -63,12 +57,13 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 - [unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
 - [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
 
-### Hugging Face Blog (1)
+### arXiv (15)
 
-- [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](https://huggingface.co/blog/agentic-resource-discovery)
-
-### arXiv (10)
-
+- [Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs](https://arxiv.org/abs/2612.49306)
+- [Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)](https://arxiv.org/abs/2612.49312)
+- [Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices](https://arxiv.org/abs/2612.49335)
+- [Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss](https://arxiv.org/abs/2612.49351)
+- [Discovering Covert Group-Conditional Behavior in LLMs](https://arxiv.org/abs/2612.49353)
 - [SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference](https://arxiv.org/abs/2612.49216)
 - [Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study](https://arxiv.org/abs/2612.49225)
 - [An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR](https://arxiv.org/abs/2612.49247)
@@ -94,7 +89,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 
 | Source | Status |
 | --- | --- |
-| Hacker News | ✅ 13 items |
+| Hacker News | ✅ 10 items |
 | Lobsters | ✅ 8 items |
 | Simon Willison's Weblog | ✅ 11 items |
 | Hugging Face Blog | ✅ 1 item |
@@ -102,7 +97,7 @@ An automated digest of AI and frontend news from Hacker News, Lobsters, arXiv, t
 | React Blog | ✅ 0 items |
 | Smashing Magazine | ✅ 2 items |
 | Frontend Focus | ✅ 0 items |
-| DEV Community | ✅ 4 items |
+| DEV Community | ✅ 3 items |
 
 ## Setup
 

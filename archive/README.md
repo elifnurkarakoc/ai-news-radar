@@ -4,6 +4,7 @@
 
 ## January 2027
 
+- [January 2, 2027](2027-01-02.md) · 9 items
 - [January 1, 2027](2027-01-01.md) · 27 items
 
 ## December 2026

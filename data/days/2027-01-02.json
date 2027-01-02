@@ -1,0 +1,103 @@
+{
+  "date": "2027-01-02",
+  "items": [
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T14:12:19Z",
+      "score": 430,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51147014",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T20:54:03Z",
+      "score": 191,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51152038",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-02T01:14:47Z",
+      "score": 145,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51154827",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceName": "Hacker News",
+      "publishedAt": "2027-01-01T17:20:37Z",
+      "score": 65,
+      "discussionUrl": "https://news.ycombinator.com/item?id=51149095",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "sourceName": "arXiv",
+      "publishedAt": "2027-01-02T05:00:00.000Z",
+      "topics": [
+        "ai"
+      ],
+      "discoveredAt": "2027-01-02T05:52:23.989Z"
+    }
+  ]
+}
